@@ -193,10 +193,10 @@ const ServiceProjects = ({
                       </div>
                     </figure>
 
-                    <div className="flex">
+                    <div className="flex max-sm:w-full">
                       <Button
                         href={href}
-                        className="mt-[30px] rounded-full bg-black px-[20px] py-[12px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[24px] max-sm:text-[15px]"
+                        className="mt-[30px] rounded-full bg-black px-[20px] py-[12px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[24px] max-sm:px-[14px] max-sm:text-[14px] max-sm:whitespace-nowrap"
                       >
                         {ctaLabel}
                       </Button>

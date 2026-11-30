@@ -62,7 +62,7 @@ const Shopify = () => {
         id="shopify-faqs"
         title={
           <>
-            Shopify <br />
+            Shopify <br className="max-sm:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -78,7 +78,7 @@ const Shopify = () => {
                   Let’s talk
                 </span>{" "}
                 <br />
-                about your <br />
+                about your <br className="max-sm:hidden" />
                 store
               </>
             }

@@ -2,83 +2,95 @@ import { woocommerceFit } from "@/config/common";
 import Link from "next/link";
 import { LuCircleCheckBig } from "react-icons/lu";
 import Button from "../ui/Button";
+import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+
+const cards = woocommerceFit.map(
+  ({ id, icon: Icon, title, points, dark, showNote }) => (
+    <div
+      key={id}
+      className={`flex h-full min-h-[489px] flex-col items-start rounded-[30px] p-[45px] shadow-[16px_16px_150px_0px_#0000003B] max-sm:min-h-0 max-sm:rounded-[20px] max-sm:p-[24px] max-sm:shadow-none ${
+        dark ? "bg-black text-white" : "bg-white text-black"
+      }`}
+    >
+      <Icon size={56} className="ml-[-4px] shrink-0 max-sm:size-[44px]" />
+
+      <h3 className="mt-[38px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] max-sm:mt-[24px] max-sm:text-[26px] max-sm:leading-[30px]">
+        {title}
+      </h3>
+
+      <ul className="mt-[25px] flex flex-col gap-[18px] max-sm:mt-[18px] max-sm:gap-[12px]">
+        {points.map((point) => (
+          <li
+            key={point}
+            className="flex items-start gap-[12px] text-[18px] leading-[25px] font-medium tracking-[-0.02em] max-sm:gap-[10px] max-sm:text-[16px] max-sm:leading-[22px]"
+          >
+            <LuCircleCheckBig
+              size={20}
+              className="text-blue mt-[2px] shrink-0"
+            />
+
+            {point}
+          </li>
+        ))}
+      </ul>
+
+      {showNote && (
+        <p className="mt-[40px] w-full rounded-full bg-white/35 px-[20px] py-[12px] text-[14px] leading-[21px] tracking-[-0.02em] whitespace-nowrap max-sm:mt-[24px] max-sm:rounded-[14px] max-sm:px-[16px] max-sm:text-[13px] max-sm:leading-[19px] max-sm:whitespace-normal">
+          We build both. See{" "}
+          <Link
+            href="/services/shopify"
+            className="text-[#34D17B] hover:underline"
+          >
+            Shopify
+          </Link>{" "}
+          or the comparison on the{" "}
+          <Link
+            href="/services/ecommerce#ecommerce-platforms"
+            className="text-orange hover:underline"
+          >
+            Ecommerce
+          </Link>{" "}
+          page.
+        </p>
+      )}
+    </div>
+  ),
+);
 
 const WoocommerceFit = () => {
   return (
     <>
       <Section
         id="woocommerce-fit"
-        className="bg-grey/40 overflow-hidden py-[120px]"
+        className="bg-grey/40 overflow-hidden py-[120px] max-sm:py-[80px]"
       >
-        <Container>
+        <Container className="max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title="WooCommerce, or shopify"
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance"
           />
 
-          <ul className="mt-[60px] grid grid-cols-2 gap-[30px]">
-            {woocommerceFit.map(
-              ({ id, icon: Icon, title, points, dark, showNote }) => (
-                <li
-                  key={id}
-                  className={`flex min-h-[489px] flex-col items-start rounded-[30px] p-[45px] shadow-[16px_16px_150px_0px_#0000003B] first:z-10 ${
-                    dark ? "bg-black text-white" : "bg-white text-black"
-                  }`}
-                >
-                  <Icon size={56} className="ml-[-4px] shrink-0" />
-
-                  <h3 className="mt-[38px] text-[35px] leading-[42px] font-bold tracking-[-0.06em]">
-                    {title}
-                  </h3>
-
-                  <ul className="mt-[25px] flex flex-col gap-[18px]">
-                    {points.map((point) => (
-                      <li
-                        key={point}
-                        className="flex items-start gap-[12px] text-[18px] leading-[25px] font-medium tracking-[-0.02em]"
-                      >
-                        <LuCircleCheckBig
-                          size={20}
-                          className="text-blue mt-[2px] shrink-0"
-                        />
-
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
-
-                  {showNote && (
-                    <p className="mt-[40px] w-full rounded-full bg-white/35 px-[20px] py-[12px] text-[14px] leading-[21px] tracking-[-0.02em] whitespace-nowrap">
-                      We build both. See{" "}
-                      <Link
-                        href="/services/shopify"
-                        className="text-[#34D17B] hover:underline"
-                      >
-                        Shopify
-                      </Link>{" "}
-                      or the comparison on the{" "}
-                      <Link
-                        href="/services/ecommerce#ecommerce-platforms"
-                        className="text-orange hover:underline"
-                      >
-                        Ecommerce
-                      </Link>{" "}
-                      page.
-                    </p>
-                  )}
-                </li>
-              ),
-            )}
+          <ul className="mt-[60px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+            {cards.map((card, index) => (
+              <li key={card.key} className={index === 0 ? "z-10" : ""}>
+                {card}
+              </li>
+            ))}
           </ul>
 
-          <div className="mt-[50px] flex justify-center">
+          {/* Phones: one card at a time. */}
+          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+            {cards}
+          </PhoneSlider>
+
+          <div className="mt-[50px] flex justify-center max-sm:mt-[10px]">
             <Button
               href="/contact"
-              className="w-[494px] rounded-full bg-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase"
+              className="w-[494px] rounded-full bg-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:w-full max-sm:py-[12px] max-sm:text-[15px]"
             >
               Talk through your store
             </Button>

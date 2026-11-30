@@ -32,7 +32,7 @@ const Woocommerce = () => {
         title={
           <>
             How much does a <br />
-            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
+            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent max-sm:inline-block max-sm:text-balance">
               WooCommerce store cost?
             </span>
           </>
@@ -48,7 +48,7 @@ const Woocommerce = () => {
         title={
           <>
             Woo <br />
-            Commerce <br />
+            Commerce <br className="max-sm:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -60,7 +60,7 @@ const Woocommerce = () => {
           <ServiceFooterCta
             title={
               <>
-                A product <br />
+                A product <br className="max-sm:hidden" />
                 that doesn’t <br />
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   fit a standard
@@ -75,6 +75,7 @@ const Woocommerce = () => {
             quote="Made-to-measure products with prices that change by size."
             submitLabel="Send my store details"
             services={woocommerceFormServices}
+            phoneTitleClassName="max-sm:text-[32px] max-sm:leading-[34px]"
           />
         }
       />

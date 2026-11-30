@@ -8,48 +8,48 @@ import SectionHeading from "../ui/SectionHeading";
 const WoocommerceCheck = () => {
   return (
     <>
-      <Section id="woocommerce-check" className="py-[120px]">
-        <Container>
-          <div className="bg-orange rounded-[30px] px-[57px] py-[52px]">
-            <div className="flex items-start justify-between">
+      <Section id="woocommerce-check" className="py-[120px] max-sm:py-[80px]">
+        <Container className="max-sm:px-[20px]">
+          <div className="bg-orange rounded-[30px] px-[57px] py-[52px] max-sm:rounded-[20px] max-sm:px-[16px] max-sm:py-[40px]">
+            <div className="flex items-start justify-between max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px]">
               <SectionHeading
-                className="pt-[42px]"
+                className="pt-[42px] max-sm:pt-0 max-sm:text-center"
                 title={
                   <>
-                    Show us your hardest <br />
+                    Show us your hardest <br className="max-sm:hidden" />
                     product to sell.
                   </>
                 }
-                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white"
+                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance max-sm:whitespace-normal"
                 subtitle="Send us your store URL and tell us which product is hardest to sell online. We’ll show you what we’d build to make it work."
-                subtitleClassName="mt-[20px] max-w-[430px] text-[22px] leading-[33px] tracking-[-0.02em] text-white"
+                subtitleClassName="mt-[20px] max-w-[430px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mx-auto max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
-              <div className="flex items-start">
+              <div className="flex items-start max-sm:flex-col max-sm:items-stretch max-sm:gap-[20px]">
                 <Image
                   src="/images/services/browser-woocommerce-check.png"
                   alt="Example made-to-measure product page in a browser"
                   width={362}
                   height={303}
-                  className="h-[303px] w-[362px] shrink-0 object-contain"
+                  className="h-[303px] w-[362px] shrink-0 object-contain max-sm:mx-auto max-sm:h-auto max-sm:w-[260px]"
                 />
 
-                <ul className="flex flex-col gap-[29px] pt-[61px]">
+                <ul className="flex flex-col gap-[29px] pt-[61px] max-sm:gap-[10px] max-sm:pt-0">
                   {woocommerceChecks.map(
                     ({ id, icon: Icon, iconClassName, title }) => (
                       <li key={id} className="flex items-center">
-                        <span className="w-[47px] border-t border-dashed border-white" />
+                        <span className="w-[47px] border-t border-dashed border-white max-sm:hidden" />
 
-                        <span className="z-10 mr-[-4px] ml-[-4px] size-[8px] shrink-0 rounded-full bg-white" />
+                        <span className="z-10 mr-[-4px] ml-[-4px] size-[8px] shrink-0 rounded-full bg-white max-sm:hidden" />
 
-                        <div className="flex h-[76px] w-[192px] items-center gap-[13px] rounded-[15px] bg-white px-[14px]">
+                        <div className="flex h-[76px] w-[192px] items-center gap-[13px] rounded-[15px] bg-white px-[14px] max-sm:h-[60px] max-sm:w-full max-sm:gap-[12px] max-sm:rounded-[12px] max-sm:px-[10px]">
                           <span
-                            className={`flex size-[48px] shrink-0 items-center justify-center rounded-full text-white ${iconClassName}`}
+                            className={`flex size-[48px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[40px] ${iconClassName}`}
                           >
                             <Icon size={22} />
                           </span>
 
-                          <span className="text-[14px] leading-[17px] font-medium tracking-[-0.02em] whitespace-pre-line text-black">
+                          <span className="text-[14px] leading-[17px] font-medium tracking-[-0.02em] whitespace-pre-line text-black max-sm:text-[15px] max-sm:leading-[18px] max-sm:whitespace-normal">
                             {title}
                           </span>
                         </div>
@@ -60,7 +60,7 @@ const WoocommerceCheck = () => {
               </div>
             </div>
 
-            <div className="mt-[41px]">
+            <div className="mt-[41px] max-sm:mt-[30px]">
               <ProductCheckForm />
             </div>
           </div>

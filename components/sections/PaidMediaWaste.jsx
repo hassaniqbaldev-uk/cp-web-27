@@ -11,6 +11,7 @@ import {
 import { SiGoogleanalytics } from "react-icons/si";
 import { Container } from "../ui/Container";
 import GoogleAdsLogo from "../ui/GoogleAdsLogo";
+import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
@@ -29,12 +30,42 @@ const icons = {
   budget: { icon: HiCurrencyEuro, className: "text-blue" },
 };
 
+const cards = paidMediaWaste.map(({ id, icons: names, title, description }) => (
+  <div
+    key={id}
+    className="flex min-h-[311px] flex-1 flex-col items-start rounded-[20px] bg-white p-[30px] pt-[40px] max-sm:h-full max-sm:min-h-0 max-sm:p-[24px] max-sm:pt-[30px]"
+  >
+    <div className="flex gap-[11px] max-sm:gap-[10px]">
+      {names.map((name) => {
+        const { icon: Icon, className = "" } = icons[name];
+
+        return (
+          <span
+            key={name}
+            className="bg-grey/50 flex size-[59px] items-center justify-center rounded-full max-sm:size-[52px]"
+          >
+            <Icon size={32} className={`max-sm:size-[28px] ${className}`} />
+          </span>
+        );
+      })}
+    </div>
+
+    <h3 className="mt-[40px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-sm:mt-[26px] max-sm:text-[26px] max-sm:leading-[30px] max-sm:whitespace-normal">
+      {title}
+    </h3>
+
+    <p className="text-text-body mt-[14px] text-[16px] leading-[23px] tracking-[-0.02em] max-sm:mt-[10px] max-sm:leading-[24px]">
+      {description}
+    </p>
+  </div>
+));
+
 const PaidMediaWaste = () => {
   return (
     <>
       <Section
         id="paid-media-waste"
-        className="relative overflow-hidden py-[120px]"
+        className="relative overflow-hidden py-[120px] max-sm:py-[80px]"
       >
         <Image
           src="/images/services/gradient-bg-web-design-case-studies.png"
@@ -44,49 +75,30 @@ const PaidMediaWaste = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10">
+        <Container className="relative z-10 max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                What wastes your ad spend, <br />
+                What wastes your ad spend, <br className="max-sm:hidden" />
                 <span className="text-black/50">and how we prevent it.</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px] max-sm:text-balance"
           />
 
-          <ul className="mt-[65px] grid grid-cols-3 gap-[30px]">
-            {paidMediaWaste.map(({ id, icons: names, title, description }) => (
-              <li
-                key={id}
-                className="flex min-h-[311px] flex-col items-start rounded-[20px] bg-white p-[30px] pt-[40px]"
-              >
-                <div className="flex gap-[11px]">
-                  {names.map((name) => {
-                    const { icon: Icon, className = "" } = icons[name];
-
-                    return (
-                      <span
-                        key={name}
-                        className="bg-grey/50 flex size-[59px] items-center justify-center rounded-full"
-                      >
-                        <Icon size={32} className={className} />
-                      </span>
-                    );
-                  })}
-                </div>
-
-                <h3 className="mt-[40px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black">
-                  {title}
-                </h3>
-
-                <p className="text-text-body mt-[14px] text-[16px] leading-[23px] tracking-[-0.02em]">
-                  {description}
-                </p>
+          <ul className="mt-[65px] grid grid-cols-3 gap-[30px] max-sm:hidden">
+            {cards.map((card) => (
+              <li key={card.key} className="flex flex-col">
+                {card}
               </li>
             ))}
           </ul>
+
+          {/* Phones: one card at a time. */}
+          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+            {cards}
+          </PhoneSlider>
         </Container>
       </Section>
     </>

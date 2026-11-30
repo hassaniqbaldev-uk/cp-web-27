@@ -34,7 +34,7 @@ const Ecommerce = () => {
         title={
           <>
             How much does an <br />
-            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
+            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent max-sm:inline-block max-sm:text-balance">
               ecommerce website cost?
             </span>
           </>
@@ -48,7 +48,7 @@ const Ecommerce = () => {
         id="ecommerce-faqs"
         title={
           <>
-            Ecommerce <br />
+            Ecommerce <br className="max-sm:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }

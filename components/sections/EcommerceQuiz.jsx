@@ -8,12 +8,15 @@ import Starfield from "../ui/Starfield";
 const EcommerceQuiz = () => {
   return (
     <>
-      <Section id="ecommerce-quiz" className="pt-[120px] pb-[180px]">
-        <Container>
-          <div className="bg-orange relative flex items-start justify-between overflow-hidden rounded-[30px] py-[30px] pr-[30px] pl-[60px]">
-            <Starfield className="absolute bottom-[-30px] left-[0px] z-0 h-[147px] w-[508px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
+      <Section
+        id="ecommerce-quiz"
+        className="pt-[120px] pb-[180px] max-sm:pt-0 max-sm:pb-[80px]"
+      >
+        <Container className="max-sm:px-[20px]">
+          <div className="bg-orange relative flex items-start justify-between overflow-hidden rounded-[30px] py-[30px] pr-[30px] pl-[60px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:px-[16px] max-sm:pt-[40px] max-sm:pb-[16px]">
+            <Starfield className="absolute bottom-[-30px] left-[0px] z-0 h-[147px] w-[508px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:top-[-30px] max-sm:bottom-auto max-sm:w-full" />
 
-            <div className="relative z-10 flex w-[400px] flex-col items-start pt-[30px]">
+            <div className="relative z-10 flex w-[400px] flex-col items-start pt-[30px] max-sm:w-full max-sm:items-center max-sm:pt-0 max-sm:text-center">
               <SectionHeading
                 title={
                   <>
@@ -21,22 +24,22 @@ const EcommerceQuiz = () => {
                     platform fits?
                   </>
                 }
-                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] text-white"
+                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[30px] max-sm:leading-[32px]"
                 subtitle="Answer 4 quick questions and we’ll point you in the right direction."
-                subtitleClassName="mt-[20px] max-w-[350px] text-[22px] leading-[33px] tracking-[-0.02em] text-white"
+                subtitleClassName="mt-[20px] max-w-[350px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mx-auto max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
                 <Button
                   href="/contact"
-                  className="mt-[40px] rounded-full bg-white px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase"
+                  className="mt-[40px] rounded-full bg-white px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:mt-[24px] max-sm:px-[20px] max-sm:py-[12px] max-sm:text-[14px]"
                 >
                   Show us the campaign and page
                 </Button>
               </div>
             </div>
 
-            <div className="relative z-10 w-[637px] rounded-[25px] bg-white p-[25px]">
+            <div className="relative z-10 w-[637px] rounded-[25px] bg-white p-[25px] max-sm:w-full max-sm:rounded-[16px] max-sm:p-[18px]">
               <PlatformQuiz />
             </div>
           </div>

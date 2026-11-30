@@ -33,22 +33,25 @@ const PlatformQuiz = () => {
     return (
       <div
         role="status"
-        className="flex min-h-[376px] flex-col items-center text-center"
+        className="flex min-h-[376px] flex-col items-center text-center max-sm:min-h-[340px]"
       >
-        <Icon size={75} className={`mt-[25px] ${iconClassName}`} />
+        <Icon
+          size={75}
+          className={`mt-[25px] max-sm:mt-[10px] max-sm:size-[56px] ${iconClassName}`}
+        />
 
-        <h3 className="mt-[25px] text-[28px] leading-[34px] font-bold tracking-[-0.06em] text-black">
+        <h3 className="mt-[25px] text-[28px] leading-[34px] font-bold tracking-[-0.06em] text-black max-sm:mt-[18px] max-sm:text-[24px] max-sm:leading-[28px]">
           {title}
         </h3>
 
-        <p className="text-text-body mt-[18px] max-w-[440px] text-[18px] leading-[24px] font-medium tracking-[-0.02em]">
+        <p className="text-text-body mt-[18px] max-w-[440px] text-[18px] leading-[24px] font-medium tracking-[-0.02em] max-sm:mt-[12px] max-sm:text-[16px] max-sm:leading-[22px]">
           {text}
         </p>
 
         <div className="mt-auto flex w-full pt-[25px]">
           <Button
             href={cta.href}
-            className="w-full rounded-full bg-black px-[20px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase"
+            className="w-full rounded-full bg-black px-[20px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:py-[12px] max-sm:text-[15px]"
           >
             {cta.label}
           </Button>
@@ -66,8 +69,11 @@ const PlatformQuiz = () => {
   };
 
   return (
-    <form onSubmit={onSubmit} className="flex min-h-[376px] flex-col">
-      <div className="flex items-center gap-[18px]">
+    <form
+      onSubmit={onSubmit}
+      className="flex min-h-[376px] flex-col max-sm:min-h-0"
+    >
+      <div className="flex items-center gap-[18px] max-sm:gap-[12px]">
         {index > 0 && (
           <button
             type="button"
@@ -83,12 +89,12 @@ const PlatformQuiz = () => {
           <div className="flex items-center justify-between gap-[20px]">
             <p
               aria-live="polite"
-              className="text-dark-pink text-[16px] leading-[22px] tracking-[-0.02em]"
+              className="text-dark-pink text-[16px] leading-[22px] tracking-[-0.02em] max-sm:text-[14px]"
             >
               Step {index + 1} of {total}
             </p>
 
-            <p className="text-[13px] leading-[22px] tracking-[-0.02em] text-black/50">
+            <p className="text-[13px] leading-[22px] tracking-[-0.02em] text-black/50 max-sm:text-[12px]">
               About {(total - index) * SECONDS_PER_STEP} seconds left
             </p>
           </div>
@@ -102,16 +108,18 @@ const PlatformQuiz = () => {
         </div>
       </div>
 
-      <fieldset key={id} className="mt-[25px]">
-        <legend className="text-[28px] leading-[34px] font-bold tracking-[-0.06em] whitespace-pre-line text-black">
+      <fieldset key={id} className="mt-[25px] max-sm:mt-[20px]">
+        <legend className="text-[28px] leading-[34px] font-bold tracking-[-0.06em] whitespace-pre-line text-black max-sm:text-[22px] max-sm:leading-[27px] max-sm:whitespace-normal">
           {question}
         </legend>
 
-        <div className={`mt-[18px] flex gap-[10px] ${optionsClassName}`}>
+        <div
+          className={`mt-[18px] flex gap-[10px] ${optionsClassName} max-sm:mt-[14px] max-sm:flex-col max-sm:gap-[8px]`}
+        >
           {options.map(({ id: optionId, label, className = "" }) => (
             <label
               key={optionId}
-              className={`has-checked:bg-grey bg-grey/40 hover:bg-grey/70 has-focus-visible:outline-dark-pink flex h-[55px] flex-1 cursor-pointer items-center gap-[10px] rounded-full px-[12px] text-[18px] font-medium tracking-[-0.02em] text-black transition-colors duration-300 has-focus-visible:outline-2 ${className}`}
+              className={`has-checked:bg-grey bg-grey/40 hover:bg-grey/70 has-focus-visible:outline-dark-pink flex h-[55px] flex-1 cursor-pointer items-center gap-[10px] rounded-full px-[12px] text-[18px] font-medium tracking-[-0.02em] text-black transition-colors duration-300 has-focus-visible:outline-2 max-sm:h-[50px] max-sm:flex-none max-sm:px-[10px] max-sm:text-[16px] ${className}`}
             >
               <input
                 type="radio"
@@ -124,7 +132,7 @@ const PlatformQuiz = () => {
                 className="peer sr-only"
               />
 
-              <span className="flex size-[30px] shrink-0 items-center justify-center rounded-full bg-white before:size-[13px] before:scale-0 before:rounded-full before:bg-black before:transition-transform before:duration-200 peer-checked:before:scale-100" />
+              <span className="flex size-[30px] shrink-0 items-center justify-center rounded-full bg-white before:size-[13px] before:scale-0 before:rounded-full before:bg-black before:transition-transform before:duration-200 peer-checked:before:scale-100 max-sm:size-[28px]" />
 
               {label}
             </label>
@@ -136,7 +144,7 @@ const PlatformQuiz = () => {
         <button
           type="submit"
           disabled={!selected}
-          className="flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-black text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase transition-opacity duration-300 disabled:cursor-not-allowed disabled:opacity-40"
+          className="flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-black text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase transition-opacity duration-300 disabled:cursor-not-allowed disabled:opacity-40 max-sm:h-[50px] max-sm:text-[15px]"
         >
           Next
           <ArrowUpRight size={18} strokeWidth={2.5} />

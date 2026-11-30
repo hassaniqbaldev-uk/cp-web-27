@@ -58,7 +58,7 @@ const GrowthSupport = () => {
         cta={
           <ServiceFooterCta
             title={
-              <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] whitespace-nowrap text-transparent">
+              <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] whitespace-nowrap text-transparent max-sm:mx-auto">
                 <span className="text-white">
                   Describe <br />
                   the

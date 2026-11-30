@@ -1,15 +1,63 @@
 import { printEventsProcess } from "@/config/common";
 import Image from "next/image";
 import { Container } from "../ui/Container";
+import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+
+const steps = printEventsProcess.map(
+  ({
+    id,
+    title,
+    description,
+    image,
+    imageAlt,
+    width,
+    height,
+    imageFirst,
+    className,
+  }) => (
+    <div
+      key={id}
+      className={`flex rounded-[20px] bg-white pr-[25px] pl-[50px] ${
+        imageFirst
+          ? "min-h-[412px] flex-col-reverse justify-end gap-[36px] pt-[37px] pb-[45px]"
+          : "min-h-[464px] flex-col justify-between gap-[30px] pt-[50px] pb-[49px]"
+      } ${className} max-sm:h-full max-sm:min-h-0 max-sm:w-full max-sm:flex-col max-sm:justify-start max-sm:gap-[24px] max-sm:px-[22px] max-sm:py-[28px]`}
+    >
+      <div>
+        <h3 className="text-[45px] leading-[50px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-sm:text-[26px] max-sm:leading-[30px] max-sm:whitespace-normal">
+          {title}
+        </h3>
+
+        <p className="text-text-body mt-[20px] max-w-[590px] text-[18px] leading-[28px] tracking-[-0.02em] max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[24px]">
+          {description}
+        </p>
+      </div>
+
+      <div
+        className={`flex items-center max-sm:h-[120px] ${
+          imageFirst ? "h-[170px]" : "h-[190px]"
+        }`}
+      >
+        <Image
+          src={image}
+          alt={imageAlt}
+          width={width}
+          height={height}
+          className="h-auto max-h-full object-contain object-center"
+        />
+      </div>
+    </div>
+  ),
+);
 
 const PrintEventsProcess = () => {
   return (
     <>
       <Section
         id="print-events-process"
-        className="bg-orange/10 relative overflow-hidden py-[120px]"
+        className="bg-orange/10 relative overflow-hidden py-[120px] max-sm:py-[80px]"
       >
         <Image
           src="/images/services/gradient-bg-ai-automate.png"
@@ -19,68 +67,32 @@ const PrintEventsProcess = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10">
+        <Container className="relative z-10 max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             label="Process"
-            labelClassName="text-[22px] leading-[28px] tracking-[-0.02em] text-black uppercase"
+            labelClassName="text-[22px] leading-[28px] tracking-[-0.02em] text-black uppercase max-sm:text-[15px] max-sm:leading-[20px]"
             title={
               <>
                 Brief to <span className="text-black/50">print-ready.</span>
               </>
             }
-            titleClassName="mt-[10px] text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+            titleClassName="mt-[10px] text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
           {/* The narrow and wide cards swap sides on the second row. */}
-          <ol className="mt-[60px] flex flex-wrap gap-x-[33px] gap-y-[41px]">
-            {printEventsProcess.map(
-              ({
-                id,
-                title,
-                description,
-                image,
-                imageAlt,
-                width,
-                height,
-                imageFirst,
-                className,
-              }) => (
-                <li
-                  key={id}
-                  className={`flex rounded-[20px] bg-white pr-[25px] pl-[50px] ${
-                    imageFirst
-                      ? "min-h-[412px] flex-col-reverse justify-end gap-[36px] pt-[37px] pb-[45px]"
-                      : "min-h-[464px] flex-col justify-between gap-[30px] pt-[50px] pb-[49px]"
-                  } ${className}`}
-                >
-                  <div>
-                    <h3 className="text-[45px] leading-[50px] font-bold tracking-[-0.06em] whitespace-nowrap text-black">
-                      {title}
-                    </h3>
-
-                    <p className="text-text-body mt-[20px] max-w-[590px] text-[18px] leading-[28px] tracking-[-0.02em]">
-                      {description}
-                    </p>
-                  </div>
-
-                  <div
-                    className={`flex items-center ${
-                      imageFirst ? "h-[170px]" : "h-[190px]"
-                    }`}
-                  >
-                    <Image
-                      src={image}
-                      alt={imageAlt}
-                      width={width}
-                      height={height}
-                      className="h-auto max-h-full object-contain object-left"
-                    />
-                  </div>
-                </li>
-              ),
-            )}
+          <ol className="mt-[60px] flex flex-wrap gap-x-[33px] gap-y-[41px] max-sm:hidden">
+            {steps.map((step) => (
+              <li key={step.key} className="contents">
+                {step}
+              </li>
+            ))}
           </ol>
+
+          {/* Phones: one step at a time. */}
+          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+            {steps}
+          </PhoneSlider>
         </Container>
       </Section>
     </>

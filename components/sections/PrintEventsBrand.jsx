@@ -11,7 +11,7 @@ const tiles = [
     imageClassName: "size-full rounded-full object-cover",
     name: "Hassan Iqbal",
     nameClassName:
-      "bg-dark-pink mt-[20px] ml-[-111px] rounded-full rounded-br-none",
+      "bg-dark-pink mt-[20px] ml-[-111px] rounded-full rounded-br-none ",
   },
   {
     id: "illustrator",
@@ -31,17 +31,18 @@ const tiles = [
     alt: "John Smith",
     imageClassName: "size-full rounded-full object-cover",
     name: "John Smith",
-    nameClassName: "bg-blue mt-[59px] ml-[111px] rounded-full rounded-tl-none",
+    nameClassName: "bg-blue mt-[59px] ml-[111px] rounded-full rounded-tl-none ",
   },
 ];
 
 const PrintEventsBrand = () => {
   return (
     <>
-      <Section id="print-events-brand" className="py-[120px]">
-        <Container>
-          <div className="bg-blue/10 flex min-h-[418px] items-center justify-between rounded-[20px] pr-[156px] pl-[60px]">
+      <Section id="print-events-brand" className="py-[120px] max-sm:py-[80px]">
+        <Container className="max-sm:px-[20px]">
+          <div className="bg-blue/10 flex min-h-[418px] items-center justify-between rounded-[20px] pr-[156px] pl-[60px] max-sm:min-h-0 max-sm:flex-col max-sm:items-stretch max-sm:gap-[40px] max-sm:px-[16px] max-sm:pt-[45px] max-sm:pb-[45px]">
             <SectionHeading
+              className="max-sm:text-center"
               title={
                 <>
                   Print is where an <br />
@@ -51,13 +52,14 @@ const PrintEventsBrand = () => {
                   </span>
                 </>
               }
-              titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-black"
+              titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-black max-sm:text-[36px] max-sm:leading-[38px]"
               subtitle="A website can be fixed quietly. A box of 5,000 flyers with the wrong blue cannot. We design print from the same guidelines as the site, proof it properly and talk to the printer about stock, finish and colour before anything goes to press."
-              subtitleClassName="text-text-body mt-[25px] max-w-[515px] text-[18px] leading-[23px] tracking-[-0.02em]"
+              subtitleClassName="text-text-body mt-[25px] max-w-[515px] text-[18px] leading-[23px] tracking-[-0.02em] max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
             />
 
-            {/* Each name label shares its circle's grid cell. */}
-            <ul className="grid shrink-0 grid-cols-2 gap-x-[8px] gap-y-[20px]">
+            {/* Each name label shares its circle's grid cell. Phones zoom the grid
+                down and pull the labels in so they stay inside the panel. */}
+            <ul className="grid shrink-0 grid-cols-2 gap-x-[8px] gap-y-[20px] max-sm:mx-auto max-sm:[zoom:0.75]">
               {tiles.map(
                 ({ id, image, alt, imageClassName, name, nameClassName }) => (
                   <li key={id} className="grid size-[141px]">

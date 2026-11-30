@@ -1,15 +1,41 @@
 import { printEventsPricing } from "@/config/common";
 import { Container } from "../ui/Container";
+import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const columns = ["Piece", "Price", "Notes"];
 
+// Phones swap the table for one card per piece, in a slider.
+const cards = printEventsPricing.map(({ id, piece, price, suffix, notes }) => (
+  <div
+    key={id}
+    className="h-full overflow-hidden rounded-[20px] border border-black/10 bg-white"
+  >
+    <h3 className="bg-[linear-gradient(90deg,#000000_0%,#5F5F5F_100%)] px-[20px] py-[16px] text-[20px] leading-[26px] font-bold tracking-[-0.02em] text-white">
+      {piece}
+    </h3>
+
+    <div className="px-[20px] pt-[20px] pb-[24px]">
+      <p className="text-[24px] leading-[30px] tracking-[-0.02em] text-black">
+        From <span className="text-blue">{price}</span> {suffix}
+      </p>
+
+      <p className="text-text-body mt-[8px] text-[16px] leading-[24px] tracking-[-0.02em]">
+        {notes}
+      </p>
+    </div>
+  </div>
+));
+
 const PrintEventsPricing = () => {
   return (
     <>
-      <Section id="print-events-pricing" className="overflow-hidden pt-[120px]">
-        <Container>
+      <Section
+        id="print-events-pricing"
+        className="overflow-hidden pt-[120px] max-sm:pt-[80px]"
+      >
+        <Container className="max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -20,12 +46,12 @@ const PrintEventsPricing = () => {
                 </span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
             subtitle="Print design from £150 a piece, or monthly from £300."
-            subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em]"
+            subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
-          <div className="mt-[60px] rounded-[30px] bg-white p-[20px] shadow-[16px_16px_150px_0px_#00000017]">
+          <div className="mt-[60px] rounded-[30px] bg-white p-[20px] shadow-[16px_16px_150px_0px_#00000017] max-sm:hidden">
             <table className="w-full table-fixed border-separate border-spacing-0 text-left">
               <colgroup>
                 <col className="w-[395px]" />
@@ -76,7 +102,12 @@ const PrintEventsPricing = () => {
             </table>
           </div>
 
-          <p className="text-text-body mt-[60px] text-center text-[22px] leading-[28px] tracking-[-0.02em]">
+          {/* Phones: one piece at a time. */}
+          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+            {cards}
+          </PhoneSlider>
+
+          <p className="text-text-body mt-[60px] text-center text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[24px] max-sm:text-balance">
             UK agencies charge £75 to £150+ an hour for design. Our prices are
             fixed per piece.
           </p>

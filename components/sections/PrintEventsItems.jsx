@@ -10,10 +10,14 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
 
-// A card plus its gap, and how far a card drops for each one it is from the middle.
+// A card plus its gap, and how far a card drops for each one it is from the
+// middle. Phones have smaller cards and a shallower curve.
 const STEP_WIDTH = 400;
 const STEP_DROP = 60;
 const MAX_DROP = 120;
+const PHONE_STEP_WIDTH = 276;
+const PHONE_STEP_DROP = 40;
+const PHONE_MAX_DROP = 80;
 
 // Repeated so the marquee always has cards past the right edge of the screen.
 const cards = [...printEventsItems, ...printEventsItems];
@@ -30,6 +34,7 @@ const PrintEventsItems = () => {
       if (!marquee) return;
 
       const elements = marquee.getElementsByClassName("print-item");
+      const phone = window.matchMedia("(max-width: 479px)");
 
       const update = () => {
         const { left, width, top, bottom } = marquee.getBoundingClientRect();
@@ -37,12 +42,15 @@ const PrintEventsItems = () => {
         if (bottom < 0 || top > window.innerHeight) return;
 
         const middle = left + width / 2;
+        const [stepWidth, stepDrop, maxDrop] = phone.matches
+          ? [PHONE_STEP_WIDTH, PHONE_STEP_DROP, PHONE_MAX_DROP]
+          : [STEP_WIDTH, STEP_DROP, MAX_DROP];
 
         const drops = Array.from(elements, (card) => {
           const rect = card.getBoundingClientRect();
           const distance = Math.abs(rect.left + rect.width / 2 - middle);
 
-          return Math.min((distance / STEP_WIDTH) * STEP_DROP, MAX_DROP);
+          return Math.min((distance / stepWidth) * stepDrop, maxDrop);
         });
 
         drops.forEach((drop, index) => {
@@ -61,36 +69,37 @@ const PrintEventsItems = () => {
     <>
       <Section
         id="print-events-items"
-        className="relative overflow-hidden bg-black pt-[120px] pb-[95px]"
+        className="relative overflow-hidden bg-black pt-[120px] pb-[95px] max-sm:pt-[80px] max-sm:pb-[50px]"
       >
-        <Starfield className="absolute bottom-[-60px] left-1/2 z-0 h-[340px] w-[1170px] -translate-x-1/2 mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
+        <Starfield className="absolute bottom-[-60px] left-1/2 z-0 h-[340px] w-[1170px] -translate-x-1/2 mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:h-[240px] max-sm:w-[500px]" />
 
-        <Container className="relative z-10">
+        <Container className="relative z-10 max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                Everything you hand to <br />
+                Everything you hand to <br className="max-sm:hidden" />
                 <span className="text-white/60">
-                  someone, put in front of them, <br />
+                  someone, put in front of them,{" "}
+                  <br className="max-sm:hidden" />
                   or stand next to.
                 </span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance"
             subtitle="We design every touchpoint with purpose, keeping your brand clear, consistent and memorable."
-            subtitleClassName="mt-[30px] text-[22px] leading-[33px] tracking-[-0.02em] text-white"
+            subtitleClassName="mt-[30px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
         </Container>
 
         <div
           ref={marqueeRef}
-          className="relative z-10 mt-[80px] mask-[linear-gradient(to_right,transparent_0%,#000_16%,#000_84%,transparent_100%)]"
+          className="relative z-10 mt-[80px] mask-[linear-gradient(to_right,transparent_0%,#000_16%,#000_84%,transparent_100%)] max-sm:mt-[40px]"
         >
           <DragMarquee
             pauseOnHover
-            trackClassName="flex w-max items-start pb-[120px]"
-            slideClassName="shrink-0 pr-[24px]"
+            trackClassName="flex w-max items-start pb-[120px] max-sm:pb-[80px]"
+            slideClassName="shrink-0 pr-[24px] max-sm:pr-[16px]"
           >
             {cards.map(
               (
@@ -99,19 +108,23 @@ const PrintEventsItems = () => {
               ) => (
                 <div
                   key={`${id}-${index}`}
-                  className="print-item flex min-h-[425px] w-[376px] flex-col items-start rounded-[20px] bg-white p-[40px]"
+                  className="print-item flex min-h-[425px] w-[376px] flex-col items-start rounded-[20px] bg-white p-[40px] max-sm:min-h-[300px] max-sm:w-[260px] max-sm:p-[24px]"
                 >
                   <span
-                    className={`flex size-[104px] shrink-0 items-center justify-center rounded-full text-white ${iconClassName}`}
+                    className={`flex size-[104px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[72px] ${iconClassName}`}
                   >
-                    <Icon size={50} strokeWidth={1.5} />
+                    <Icon
+                      size={50}
+                      strokeWidth={1.5}
+                      className="max-sm:size-[34px]"
+                    />
                   </span>
 
-                  <h3 className="mt-[30px] text-[35px] leading-[46px] font-bold tracking-[-0.06em] whitespace-pre-line text-black">
+                  <h3 className="mt-[30px] text-[35px] leading-[46px] font-bold tracking-[-0.06em] whitespace-pre-line text-black max-sm:mt-[20px] max-sm:text-[24px] max-sm:leading-[30px]">
                     {title}
                   </h3>
 
-                  <p className="text-text-body mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em]">
+                  <p className="text-text-body mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:mt-[12px] max-sm:text-[16px] max-sm:leading-[24px]">
                     {description}
                   </p>
                 </div>

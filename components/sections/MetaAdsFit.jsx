@@ -6,9 +6,9 @@ import SectionHeading from "../ui/SectionHeading";
 const MetaAdsFit = () => {
   return (
     <>
-      <Section id="meta-ads-fit" className="py-[120px]">
-        <Container>
-          <div className="bg-grey/40 overflow-hidden rounded-[20px] px-[70px] pt-[80px] pb-[70px]">
+      <Section id="meta-ads-fit" className="py-[120px] max-sm:py-[80px]">
+        <Container className="max-sm:px-[20px]">
+          <div className="bg-grey/40 overflow-hidden rounded-[20px] px-[70px] pt-[80px] pb-[70px] max-sm:px-[12px] max-sm:pt-[45px] max-sm:pb-[12px]">
             <SectionHeading
               className="text-center"
               title={
@@ -19,31 +19,31 @@ const MetaAdsFit = () => {
                   </span>
                 </>
               }
-              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
             />
 
-            <div className="mt-[60px] flex items-start rounded-[20px] bg-white py-[25px] pl-[25px] shadow-[16px_16px_150px_0px_#00000017]">
+            <div className="mt-[60px] flex items-start rounded-[20px] bg-white py-[25px] pl-[25px] shadow-[16px_16px_150px_0px_#00000017] max-sm:mt-[30px] max-sm:flex-col max-sm:items-stretch max-sm:rounded-[16px] max-sm:p-[8px]">
               {metaAdsFit.map(({ id, title, points, note, featured }) => (
                 <div
                   key={id}
-                  className={`p-[45px] ${
+                  className={`p-[45px] max-sm:px-[18px] max-sm:py-[24px] ${
                     featured
-                      ? "bg-orange min-h-[456px] w-[521px] shrink-0 rounded-[20px] text-white"
+                      ? "bg-orange min-h-[456px] w-[521px] shrink-0 rounded-[20px] text-white max-sm:min-h-0 max-sm:w-full max-sm:rounded-[12px]"
                       : "flex-1 text-black"
                   }`}
                 >
-                  <h3 className="text-[35px] leading-[42px] font-bold tracking-[-0.06em]">
+                  <h3 className="text-[35px] leading-[42px] font-bold tracking-[-0.06em] max-sm:text-[26px] max-sm:leading-[30px]">
                     {title}
                   </h3>
 
-                  <ul className="mt-[12px] list-disc pl-[27px] text-[18px] leading-[39px] tracking-[-0.02em]">
+                  <ul className="mt-[12px] list-disc pl-[27px] text-[18px] leading-[39px] tracking-[-0.02em] max-sm:pl-[20px] max-sm:text-[16px] max-sm:leading-[24px] max-sm:[&>li]:mt-[10px]">
                     {points.map((point) => (
                       <li key={point}>{point}</li>
                     ))}
                   </ul>
 
                   {note && (
-                    <p className="mt-[15px] text-[16px] leading-[24px] tracking-[-0.02em] text-black/50">
+                    <p className="mt-[15px] text-[16px] leading-[24px] tracking-[-0.02em] text-black/50 max-sm:mt-[16px]">
                       {note}
                     </p>
                   )}

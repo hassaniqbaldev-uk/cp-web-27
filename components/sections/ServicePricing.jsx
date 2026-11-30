@@ -176,7 +176,7 @@ const ServicePricing = ({
           </PhoneSlider>
 
           {note && (
-            <p className="text-text-body mt-[60px] text-center text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[30px] max-sm:text-[16px] max-sm:leading-[24px]">
+            <p className="text-text-body mt-[60px] text-center text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[30px] max-sm:text-[16px] max-sm:leading-[24px] max-sm:text-balance">
               {note}
             </p>
           )}

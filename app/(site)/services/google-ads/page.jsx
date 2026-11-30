@@ -60,7 +60,7 @@ const GoogleAds = () => {
         note={
           <>
             UK agencies typically charge £750 to £3,000 a month to manage Google
-            Ads. <br />
+            Ads. <br className="max-sm:hidden" />
             Ours start from £500.
           </>
         }
@@ -71,7 +71,7 @@ const GoogleAds = () => {
         id="google-ads-faqs"
         title={
           <>
-            Google Ads <br />
+            Google Ads <br className="max-sm:hidden" />
             <span className="text-black/50">questions</span>
           </>
         }
@@ -86,15 +86,17 @@ const GoogleAds = () => {
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   Running
                 </span>{" "}
-                <br />
+                <br className="max-sm:hidden" />
                 <span className="mr-[-0.07em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   search ads
                 </span>{" "}
-                to <br />a homepage?
+                to <br className="max-sm:hidden" />
+                <br className="sm:hidden" />a homepage?
               </>
             }
             subtitle="Send us the account and the page. We will show you where the budget is going and what a proper landing page would change."
             quote="Lots of clicks but few enquiries, no tracking, ads going to the homepage."
+            phoneTitleClassName="max-sm:text-[32px] max-sm:leading-[34px]"
             submitLabel="Send my account details"
             services={googleAdsFormServices}
           />

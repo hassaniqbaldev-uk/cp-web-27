@@ -1,15 +1,37 @@
 import { googleAdsProcess } from "@/config/common";
 import Image from "next/image";
 import { Container } from "../ui/Container";
+import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+
+const cards = googleAdsProcess.map(({ id, icon: Icon, title, description }) => (
+  <div
+    key={id}
+    className="flex min-h-[349px] flex-col items-start rounded-[20px] bg-white p-[30px] max-sm:h-full max-sm:min-h-0 max-sm:p-[24px]"
+  >
+    <Icon
+      size={70}
+      strokeWidth={1.25}
+      className="text-blue ml-[-6px] shrink-0 max-sm:size-[56px]"
+    />
+
+    <h3 className="mt-[40px] text-[25px] leading-[33px] font-bold tracking-[-0.06em] whitespace-pre-line text-black max-sm:mt-[24px] max-sm:text-[24px] max-sm:leading-[30px]">
+      {title}
+    </h3>
+
+    <p className="text-text-body mt-[14px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:mt-[10px]">
+      {description}
+    </p>
+  </div>
+));
 
 const GoogleAdsProcess = () => {
   return (
     <>
       <Section
         id="google-ads-process"
-        className="bg-orange/10 relative overflow-hidden py-[120px]"
+        className="bg-orange/10 relative overflow-hidden py-[120px] max-sm:py-[80px]"
       >
         <Image
           src="/images/services/gradient-bg-ai-automate.png"
@@ -19,40 +41,30 @@ const GoogleAdsProcess = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10">
+        <Container className="relative z-10 max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                Keywords, ads, landing page, <br />
+                Keywords, ads, landing page, <br className="max-sm:hidden" />
                 <span className="text-black/50">conversion tracking.</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px] max-sm:text-balance"
           />
 
-          <ul className="mt-[70px] grid grid-cols-4 gap-[13px]">
-            {googleAdsProcess.map(({ id, icon: Icon, title, description }) => (
-              <li
-                key={id}
-                className="flex min-h-[349px] flex-col items-start rounded-[20px] bg-white p-[30px]"
-              >
-                <Icon
-                  size={70}
-                  strokeWidth={1.25}
-                  className="text-blue ml-[-6px] shrink-0"
-                />
-
-                <h3 className="mt-[40px] text-[25px] leading-[33px] font-bold tracking-[-0.06em] whitespace-pre-line text-black">
-                  {title}
-                </h3>
-
-                <p className="text-text-body mt-[14px] text-[16px] leading-[24px] tracking-[-0.02em]">
-                  {description}
-                </p>
+          <ul className="mt-[70px] grid grid-cols-4 gap-[13px] max-sm:hidden">
+            {cards.map((card) => (
+              <li key={card.key} className="flex flex-col">
+                {card}
               </li>
             ))}
           </ul>
+
+          {/* Phones: one step at a time. */}
+          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+            {cards}
+          </PhoneSlider>
         </Container>
       </Section>
     </>

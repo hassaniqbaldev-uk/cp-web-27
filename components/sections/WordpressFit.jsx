@@ -1,16 +1,61 @@
 import { wordpressFit } from "@/config/common";
 import Image from "next/image";
 import Button from "../ui/Button";
+import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+
+const cards = wordpressFit.map(
+  ({ id, icon: Icon, title, points, note, cta, featured }) => (
+    <div
+      key={id}
+      className={`flex h-full min-h-[555px] flex-col items-start rounded-[20px] p-[45px] shadow-[0px_4px_74px_0px_#00000014] max-sm:min-h-0 max-sm:p-[24px] max-sm:shadow-none ${
+        featured ? "bg-orange text-white" : "bg-white text-black"
+      }`}
+    >
+      <Icon size={56} className="ml-[-4px] shrink-0 max-sm:size-[44px]" />
+
+      <h3 className="mt-[45px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] max-sm:mt-[24px] max-sm:text-[26px] max-sm:leading-[30px]">
+        {title}
+      </h3>
+
+      <ul
+        className={`mt-[12px] list-disc pl-[33px] text-[22px] leading-[41px] tracking-[-0.02em] max-sm:pl-[20px] max-sm:text-[16px] max-sm:leading-[26px] ${
+          featured ? "" : "text-text-body"
+        }`}
+      >
+        {points.map((point) => (
+          <li key={point}>{point}</li>
+        ))}
+      </ul>
+
+      {note && (
+        <p className="text-text-body mt-[15px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:text-[15px] max-sm:leading-[22px]">
+          {note}
+        </p>
+      )}
+
+      <div className="mt-auto flex w-full pt-[40px] max-sm:pt-[28px]">
+        <Button
+          href={cta.href}
+          className={`w-full rounded-full px-[20px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] uppercase max-sm:py-[12px] max-sm:text-[15px] ${
+            featured ? "bg-white text-black" : "bg-black text-white"
+          }`}
+        >
+          {cta.label}
+        </Button>
+      </div>
+    </div>
+  ),
+);
 
 const WordpressFit = () => {
   return (
     <>
       <Section
         id="wordpress-fit"
-        className="bg-orange/10 relative overflow-hidden py-[120px]"
+        className="bg-orange/10 relative overflow-hidden py-[120px] max-sm:py-[80px]"
       >
         <Image
           src="/images/services/gradient-bg-ai-automate.png"
@@ -20,7 +65,7 @@ const WordpressFit = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10">
+        <Container className="relative z-10 max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -29,54 +74,19 @@ const WordpressFit = () => {
                 <span className="text-black/50">and when it’s not</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
           />
 
-          <ul className="mt-[70px] grid grid-cols-2 gap-[30px]">
-            {wordpressFit.map(
-              ({ id, icon: Icon, title, points, note, cta, featured }) => (
-                <li
-                  key={id}
-                  className={`flex min-h-[555px] flex-col items-start rounded-[20px] p-[45px] shadow-[0px_4px_74px_0px_#00000014] ${
-                    featured ? "bg-orange text-white" : "bg-white text-black"
-                  }`}
-                >
-                  <Icon size={56} className="ml-[-4px] shrink-0" />
-
-                  <h3 className="mt-[45px] text-[35px] leading-[42px] font-bold tracking-[-0.06em]">
-                    {title}
-                  </h3>
-
-                  <ul
-                    className={`mt-[12px] list-disc pl-[33px] text-[22px] leading-[41px] tracking-[-0.02em] ${
-                      featured ? "" : "text-text-body"
-                    }`}
-                  >
-                    {points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-
-                  {note && (
-                    <p className="text-text-body mt-[15px] text-[16px] leading-[24px] tracking-[-0.02em]">
-                      {note}
-                    </p>
-                  )}
-
-                  <div className="mt-auto flex w-full pt-[40px]">
-                    <Button
-                      href={cta.href}
-                      className={`w-full rounded-full px-[20px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] uppercase ${
-                        featured ? "bg-white text-black" : "bg-black text-white"
-                      }`}
-                    >
-                      {cta.label}
-                    </Button>
-                  </div>
-                </li>
-              ),
-            )}
+          <ul className="mt-[70px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+            {cards.map((card) => (
+              <li key={card.key}>{card}</li>
+            ))}
           </ul>
+
+          {/* Phones: one card at a time. */}
+          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+            {cards}
+          </PhoneSlider>
         </Container>
       </Section>
     </>

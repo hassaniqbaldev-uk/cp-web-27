@@ -60,7 +60,7 @@ const Wordpress = () => {
         id="wordpress-faqs"
         title={
           <>
-            Wordpress <br />
+            Wordpress <br className="max-sm:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -80,7 +80,7 @@ const Wordpress = () => {
                   migrating
                 </span>{" "}
                 or <br />
-                stuck with a <br />
+                stuck with a <br className="max-sm:hidden" />
                 theme?
               </>
             }

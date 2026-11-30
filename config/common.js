@@ -2284,7 +2284,7 @@ export const croHeroCards = [
     title: "Higher\nConversions",
     value: "+46%",
     valueClassName: "text-dark-pink",
-    className: "top-[-16px] left-0",
+    className: "top-[-16px] left-0 max-sm:top-[-4%] max-sm:left-[-8px]",
   },
   {
     id: "sales",
@@ -2292,7 +2292,7 @@ export const croHeroCards = [
     title: "More sales\nand traffic",
     value: "+32%",
     valueClassName: "text-orange",
-    className: "top-[303px] left-[39px]",
+    className: "top-[303px] left-[39px] max-sm:top-[64%] max-sm:left-[2%]",
   },
   {
     id: "drop-off",
@@ -2300,7 +2300,8 @@ export const croHeroCards = [
     title: "Lower\nDrop off",
     value: "−28%",
     valueClassName: "text-blue",
-    className: "top-[270px] left-[413px]",
+    className:
+      "top-[270px] left-[413px] max-sm:top-[52%] max-sm:right-[-8px] max-sm:left-auto",
   },
 ];
 

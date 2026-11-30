@@ -26,7 +26,7 @@ const Cro = () => {
         id="cro-pricing"
         title={
           <>
-            How much does{" "}
+            How much does <br className="sm:hidden" />
             <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
               CRO cost?
             </span>
@@ -40,7 +40,7 @@ const Cro = () => {
         id="cro-faqs"
         title={
           <>
-            CRO <br />
+            CRO <br className="max-sm:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }

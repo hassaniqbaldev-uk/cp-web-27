@@ -50,9 +50,9 @@ const Hero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 pt-[150px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[60px]">
-          <div className="flex items-end justify-between gap-[45px] max-sm:flex-col max-sm:items-center max-sm:gap-[50px]">
-            <div className="flex w-[550px] flex-col items-start pb-[20px] max-sm:w-full max-sm:items-center max-sm:pb-0 max-sm:text-center">
+        <Container className="relative z-10 pt-[150px] pb-[64px] max-xl:px-[40px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[60px]">
+          <div className="flex items-end justify-between gap-[45px] max-xl:flex-col max-xl:items-center max-xl:gap-[50px]">
+            <div className="flex w-[550px] flex-col items-start pb-[20px] max-xl:items-center max-xl:pb-0 max-xl:text-center max-sm:w-full">
               <ul className="flex items-center gap-[20px] max-sm:gap-[12px]">
                 {heroBadges.map(({ id, src, alt, width, height }, index) => (
                   <li
@@ -145,7 +145,7 @@ const Hero = () => {
             </div>
           </div>
 
-          <ul className="mt-[100px] flex items-center justify-between gap-[40px] max-sm:hidden">
+          <ul className="mt-[100px] flex items-center justify-between gap-[40px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -153,7 +153,7 @@ const Hero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[100px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

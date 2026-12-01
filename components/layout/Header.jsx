@@ -86,13 +86,13 @@ const Header = () => {
   const textClassName = isDark ? "text-black" : "text-white";
 
   return (
-    <header className="fixed top-0 left-0 z-999 w-full pt-[20px] [--logo-w:145px] [--mark-w:56px] max-sm:px-[12px] max-sm:pt-[12px]">
+    <header className="fixed top-0 left-0 z-999 w-full pt-[20px] [--logo-w:145px] [--mark-w:56px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]">
       <Container
         className={`flex items-center justify-between rounded-[60px] border transition-all duration-300 ${
           isScrolled
             ? "border-black/10 bg-white px-[20px] py-[15px] shadow-[0_4px_24px_rgba(0,0,0,0.08)]"
             : "border-transparent bg-transparent p-0 shadow-none"
-        } max-sm:border-black/10 max-sm:bg-white max-sm:py-[6px] max-sm:pr-[6px] max-sm:pl-[16px] max-sm:shadow-[0_4px_24px_rgba(0,0,0,0.08)]`}
+        } max-xl:border-black/10 max-xl:bg-white max-xl:py-[8px] max-xl:pr-[8px] max-xl:pl-[24px] max-xl:shadow-[0_4px_24px_rgba(0,0,0,0.08)] max-sm:py-[6px] max-sm:pr-[6px] max-sm:pl-[16px]`}
       >
         <div className="flex items-center gap-[30px]">
           <Link href="/" aria-label="Creative Pixels home">
@@ -102,7 +102,7 @@ const Header = () => {
               width={171}
               height={65}
               priority
-              className="hidden h-[40px] w-auto max-sm:block"
+              className="hidden h-[48px] w-auto max-xl:block max-sm:h-[40px]"
             />
 
             <span
@@ -111,7 +111,7 @@ const Header = () => {
                   ? LOGO_WIDTH
                   : `calc(${LOGO_WIDTH} - ${MARK_WIDTH})`,
               }}
-              className="block overflow-hidden transition-[width] duration-500 max-sm:hidden"
+              className="block overflow-hidden transition-[width] duration-500 max-xl:hidden"
             >
               <Image
                 src={
@@ -133,12 +133,12 @@ const Header = () => {
           </Link>
 
           <span
-            className={`h-[50px] w-px transition-colors duration-300 max-sm:hidden ${
+            className={`h-[50px] w-px transition-colors duration-300 max-xl:hidden ${
               isDark ? "bg-black/20" : "bg-text-body"
             }`}
           />
 
-          <nav className="max-sm:hidden">
+          <nav className="max-xl:hidden">
             <ul className="group/nav flex items-center gap-[30px]">
               {mainNavigation.map((item) =>
                 item.children ? (
@@ -187,7 +187,7 @@ const Header = () => {
           </nav>
         </div>
 
-        <div className="flex items-center gap-[10px] max-sm:hidden">
+        <div className="flex items-center gap-[10px] max-xl:hidden">
           <DropdownMenu modal={false}>
             <DropdownMenuTrigger className="bg-dark-pink inline-flex size-[53px] cursor-pointer items-center justify-center rounded-full text-white">
               <Phone size={24} strokeWidth={2} />
@@ -218,22 +218,33 @@ const Header = () => {
           </Button>
         </div>
 
-        <button
-          type="button"
-          aria-label="Open menu"
-          aria-expanded={open}
-          onClick={() => setOpen(true)}
-          className="bg-dark-pink hidden size-[42px] shrink-0 cursor-pointer items-center justify-center rounded-full text-white max-sm:flex"
-        >
-          <HiOutlineBars3BottomRight size={22} />
-        </button>
+        <div className="hidden items-center gap-[10px] max-xl:flex">
+          {/* Tablet only: tap-to-call next to the menu button. */}
+          <a
+            href={contactPhone.href}
+            aria-label={`Call ${contactPhone.label}`}
+            className="bg-dark-pink flex size-[50px] shrink-0 items-center justify-center rounded-full text-white max-sm:hidden"
+          >
+            <Phone size={22} strokeWidth={2} />
+          </a>
+
+          <button
+            type="button"
+            aria-label="Open menu"
+            aria-expanded={open}
+            onClick={() => setOpen(true)}
+            className="bg-dark-pink flex size-[50px] shrink-0 cursor-pointer items-center justify-center rounded-full text-white max-sm:size-[42px]"
+          >
+            <HiOutlineBars3BottomRight size={22} />
+          </button>
+        </div>
       </Container>
 
       <div
         aria-hidden={!open}
         inert={!open}
         data-lenis-prevent
-        className={`fixed inset-0 z-[100] flex flex-col overflow-y-auto overscroll-contain bg-black px-[20px] pt-[18px] pb-[30px] transition-[opacity,transform] duration-300 ease-out sm:hidden ${
+        className={`fixed inset-0 z-[100] flex flex-col overflow-y-auto overscroll-contain bg-black px-[48px] pt-[28px] pb-[40px] transition-[opacity,transform] duration-300 ease-out max-sm:px-[20px] max-sm:pt-[18px] max-sm:pb-[30px] xl:hidden ${
           open
             ? "pointer-events-auto scale-100 opacity-100"
             : "pointer-events-none scale-[0.98] opacity-0"
@@ -249,7 +260,7 @@ const Header = () => {
                 alt=""
                 width={171}
                 height={65}
-                className="h-[40px] w-auto"
+                className="h-[48px] w-auto max-sm:h-[40px]"
               />
             </Link>
 
@@ -257,7 +268,7 @@ const Header = () => {
               type="button"
               aria-label="Close menu"
               onClick={close}
-              className="bg-dark-pink flex size-[42px] cursor-pointer items-center justify-center rounded-full text-white"
+              className="bg-dark-pink flex size-[50px] cursor-pointer items-center justify-center rounded-full text-white max-sm:size-[42px]"
             >
               <HiOutlineXMark size={22} />
             </button>

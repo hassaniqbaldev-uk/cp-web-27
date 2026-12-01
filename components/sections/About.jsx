@@ -10,7 +10,7 @@ const About = () => {
   return (
     <>
       <Section className="pt-[120px] max-sm:pt-[80px]">
-        <Container className="bg-grey/40 rounded-[20px] px-[80px] py-[80px] max-sm:w-[calc(100%-40px)] max-sm:px-[20px] max-sm:pt-[40px] max-sm:pb-[20px]">
+        <Container className="bg-grey/40 rounded-[20px] px-[80px] py-[80px] max-xl:w-[calc(100%-80px)] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:w-[calc(100%-40px)] max-sm:px-[20px] max-sm:pt-[40px] max-sm:pb-[20px]">
           <SectionHeading
             title="Strategy first always."
             subtitle={
@@ -20,8 +20,8 @@ const About = () => {
             subtitleClassName="text-[18px] text-center leading-[28px] text-text-body max-w-[930px] tracking-[-0.02em] max-sm:text-[15px] max-sm:leading-[22px]"
           />
 
-          <div className="mt-[60px] flex items-start justify-between gap-[20px] max-sm:mt-[30px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[24px]">
-            <ul className="flex w-[330px] flex-col gap-[28px] rounded-[20px] bg-white p-[30px] max-sm:w-full max-sm:gap-[24px] max-sm:bg-transparent max-sm:p-0">
+          <div className="mt-[60px] flex items-start justify-between gap-[20px] max-xl:items-stretch max-sm:mt-[30px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[24px]">
+            <ul className="flex w-[330px] flex-col gap-[28px] rounded-[20px] bg-white p-[30px] max-xl:w-auto max-xl:flex-1 max-xl:justify-center max-sm:w-full max-sm:gap-[24px] max-sm:bg-transparent max-sm:p-0">
               <li className="flex gap-[15px] max-sm:flex-col max-sm:items-center max-sm:gap-[10px] max-sm:text-center">
                 <Image
                   src="/images/home/lock-icon.svg"
@@ -54,7 +54,7 @@ const About = () => {
               </li>
             </ul>
 
-            <blockquote className="flex w-[385px] flex-col items-start gap-[20px] rounded-[20px] bg-white px-[30px] py-[35px] max-sm:w-full max-sm:gap-[14px] max-sm:p-[24px]">
+            <blockquote className="flex w-[385px] flex-col items-start gap-[20px] rounded-[20px] bg-white px-[30px] py-[35px] max-xl:w-auto max-xl:flex-1 max-sm:w-full max-sm:gap-[14px] max-sm:p-[24px]">
               <Image
                 src="/icons/quote-icon.svg"
                 alt=""
@@ -68,14 +68,14 @@ const About = () => {
             </blockquote>
           </div>
 
-          <div className="relative mt-[70px] max-sm:mt-[30px]">
-            <div className="pointer-events-none absolute bottom-0 left-1/2 z-[10] w-max -translate-x-1/2 max-sm:static max-sm:mx-auto max-sm:w-[240px] max-sm:translate-x-0">
+          <div className="relative mt-[70px] max-xl:mt-[40px] max-sm:mt-[30px]">
+            <div className="pointer-events-none absolute bottom-0 left-1/2 z-[10] w-max -translate-x-1/2 max-xl:static max-xl:mx-auto max-xl:w-[360px] max-xl:translate-x-0 max-sm:w-[240px]">
               <Image
                 src="/images/home/hassan-about-img.png"
                 alt=""
                 width={473}
                 height={509}
-                className="block max-sm:h-auto max-sm:w-full"
+                className="block max-xl:h-auto max-xl:w-full"
               />
             </div>
 

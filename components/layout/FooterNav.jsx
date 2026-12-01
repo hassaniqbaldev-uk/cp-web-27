@@ -25,7 +25,7 @@ const LinkList = ({ links }) => (
 const FooterNav = () => {
   return (
     <>
-      <nav className="flex gap-[60px] max-sm:hidden">
+      <nav className="flex gap-[60px] max-xl:w-full max-xl:justify-between max-xl:gap-[30px] max-sm:hidden">
         {footerNavigation.map(({ id, title, links }) => (
           <div key={id}>
             <h3 className="sr-only">{title}</h3>

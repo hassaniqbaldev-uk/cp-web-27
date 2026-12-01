@@ -34,9 +34,9 @@ const CaseStudy = ({
     <Section className={className}>
       {background}
 
-      <Container className="relative z-10 max-sm:px-[20px]">
-        <div className="flex items-center justify-between gap-[17px] max-sm:flex-col max-sm:items-center max-sm:gap-[40px]">
-          <div className="flex w-[600px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+      <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
+        <div className="flex items-center justify-between gap-[17px] max-xl:flex-col max-xl:items-center max-xl:gap-[50px] max-sm:gap-[40px]">
+          <div className="flex w-[600px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
             <SectionHeading
               title={
                 <>
@@ -47,9 +47,9 @@ const CaseStudy = ({
                   in a week
                 </>
               }
-              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[32px] max-sm:leading-[34px]"
+              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
               subtitle="A family-run maker of handmade dog beds. 4 in 5 visitors shopped on a phone, but phones converted at about a third of the desktop rate."
-              subtitleClassName="mt-[24px] max-w-[560px] text-[22px] leading-[28px] font-normal tracking-[-0.02em] text-white max-sm:mt-[16px] max-sm:text-[18px] max-sm:leading-[26px]"
+              subtitleClassName="mt-[24px] max-w-[560px] max-xl:mx-auto text-[22px] leading-[28px] font-normal tracking-[-0.02em] text-white max-sm:mt-[16px] max-sm:text-[18px] max-sm:leading-[26px]"
             />
 
             <div className="mt-[40px] flex items-center gap-[17px] max-sm:mt-[30px] max-sm:w-full max-sm:flex-col max-sm:gap-[12px]">
@@ -72,13 +72,13 @@ const CaseStudy = ({
           {media}
         </div>
 
-        <ul className="my-[50px] flex items-stretch max-sm:my-[40px] max-sm:flex-col">
+        <ul className="my-[50px] flex items-stretch max-xl:flex-col max-sm:my-[40px]">
           {caseStudyMetrics.map(
             (
               { id, label, labelClassName, value, valueClassName, description },
               index,
             ) => (
-              <li key={id} className="flex flex-1 items-center max-sm:flex-col">
+              <li key={id} className="flex flex-1 items-center max-xl:flex-col">
                 <div className="bg-text-body flex h-full w-full flex-col rounded-[20px] p-[30px] max-sm:p-[20px]">
                   <div className="flex items-center justify-between gap-[20px]">
                     <span
@@ -100,7 +100,7 @@ const CaseStudy = ({
                 </div>
 
                 {index < caseStudyMetrics.length - 1 && (
-                  <span className="bg-text-body relative left-[-1px] flex h-[40px] w-[25px] shrink-0 items-center [clip-path:polygon(0_0,100%_50%,0_100%)] max-sm:left-0 max-sm:-my-[8px] max-sm:rotate-90">
+                  <span className="bg-text-body relative left-[-1px] flex h-[40px] w-[25px] shrink-0 items-center [clip-path:polygon(0_0,100%_50%,0_100%)] max-xl:left-0 max-xl:-my-[8px] max-xl:rotate-90">
                     <ChevronRight
                       size={14}
                       strokeWidth={3}
@@ -113,7 +113,7 @@ const CaseStudy = ({
           )}
         </ul>
 
-        <ul className="flex items-center justify-between gap-[40px] max-sm:flex-col max-sm:items-start max-sm:gap-[24px]">
+        <ul className="flex items-center justify-between gap-[40px] max-lg:flex-col max-lg:items-start max-lg:gap-[24px]">
           {stats.map(
             (
               {
@@ -148,7 +148,7 @@ const CaseStudy = ({
                   </span>
 
                   <div className="flex flex-col">
-                    <span className="text-[30px] font-bold tracking-[-0.07em] text-white max-sm:text-[26px]">
+                    <span className="text-[30px] font-bold tracking-[-0.07em] whitespace-nowrap text-white max-sm:text-[26px]">
                       {value}
                     </span>
 
@@ -159,7 +159,7 @@ const CaseStudy = ({
                 </div>
 
                 {index < stats.length - 1 && (
-                  <span className="ml-auto h-[60px] w-px shrink-0 bg-white/30 max-sm:hidden" />
+                  <span className="ml-auto h-[60px] w-px shrink-0 bg-white/30 max-lg:hidden" />
                 )}
               </li>
             ),

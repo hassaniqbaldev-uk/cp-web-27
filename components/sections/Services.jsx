@@ -44,7 +44,7 @@ const disciplineItems = serviceDisciplines.map(
           {title}
         </span>
 
-        <span className="flex max-w-[600px] items-center gap-[20px] overflow-hidden opacity-100 transition-all duration-500 ease-out group-data-panel-open/accordion-trigger:ml-[-20px] group-data-panel-open/accordion-trigger:max-w-0 group-data-panel-open/accordion-trigger:opacity-0 max-sm:hidden">
+        <span className="flex max-w-[600px] items-center gap-[20px] overflow-hidden opacity-100 transition-all duration-500 ease-out group-data-panel-open/accordion-trigger:ml-[-20px] group-data-panel-open/accordion-trigger:max-w-0 group-data-panel-open/accordion-trigger:opacity-0 max-lg:hidden">
           <span className="bg-grey h-[30px] w-px shrink-0" />
 
           <span className="text-text-body inline-flex shrink-0 items-center text-[14px] font-normal tracking-[-0.02em] whitespace-nowrap">
@@ -63,9 +63,9 @@ const disciplineItems = serviceDisciplines.map(
     content: (
       <div
         key={id}
-        className={`${bgClassName} flex items-center justify-between gap-[45px] rounded-[20px] p-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px] max-sm:p-[20px]`}
+        className={`${bgClassName} flex items-center justify-between gap-[45px] rounded-[20px] p-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:gap-[30px] max-sm:p-[20px]`}
       >
-        <div className="w-[625px] max-sm:w-full">
+        <div className="w-[625px] max-xl:w-full">
           <ul className="flex items-center gap-[20px] max-sm:flex-wrap max-sm:gap-x-[16px] max-sm:gap-y-[8px]">
             {detail.highlights.map(({ id: highlightId, text }, index) => {
               const HighlightIcon = index === 1 ? ShieldCheck : CreditCard;
@@ -158,7 +158,7 @@ const disciplineItems = serviceDisciplines.map(
           </Link>
         </div>
 
-        <div className="relative h-[536px] w-[440px] overflow-hidden rounded-[20px] max-sm:h-[400px] max-sm:w-full">
+        <div className="relative h-[536px] w-[440px] overflow-hidden rounded-[20px] max-xl:w-full max-sm:h-[400px]">
           <Image
             src={featured.image}
             alt={featured.imageAlt}
@@ -238,8 +238,8 @@ const Services = () => {
   return (
     <>
       <Section className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
-          <div className="flex items-end justify-between gap-[20px] max-sm:flex-col max-sm:items-center max-sm:gap-[24px] max-sm:text-center">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-end justify-between gap-[20px] max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-xl:text-center max-sm:gap-[24px]">
             <SectionHeading
               title={
                 <>

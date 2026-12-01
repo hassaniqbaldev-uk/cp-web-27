@@ -24,7 +24,7 @@ const WhoWeHelp = () => {
 
         <Starfield className="absolute top-0 right-[-50px] z-0 h-full w-[260px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:w-[140px]" />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             title={
               <>
@@ -87,7 +87,7 @@ const WhoWeHelp = () => {
             alt="Smokey Carter website on a laptop"
             width={1920}
             height={722}
-            className="h-auto w-full max-sm:hidden"
+            className="h-auto w-full max-xl:hidden"
           />
 
           <Image
@@ -95,10 +95,10 @@ const WhoWeHelp = () => {
             alt="Smokey Carter website on a laptop"
             width={780}
             height={553}
-            className="hidden h-auto w-full max-sm:block"
+            className="hidden h-auto w-full max-xl:block"
           />
 
-          <div className="absolute top-[80px] right-[450px] max-2xl:top-[5%] max-2xl:right-[21.5%] max-sm:top-[-24px] max-sm:right-[20px]">
+          <div className="absolute top-[80px] right-[450px] max-2xl:top-[5%] max-2xl:right-[21.5%] max-xl:top-[-40px] max-xl:right-[40px] max-sm:top-[-24px] max-sm:right-[20px]">
             <CircularTextButton
               href="/work"
               image="/images/home/circular-text-projects-light.png"

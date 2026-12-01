@@ -11,8 +11,8 @@ const HowWeWork = () => {
   return (
     <>
       <Section className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
-          <div className="flex items-end justify-between gap-[20px] max-sm:flex-col max-sm:items-center max-sm:gap-[24px] max-sm:text-center">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-end justify-between gap-[20px] max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-xl:text-center max-sm:gap-[24px]">
             <SectionHeading
               title="How we work"
               titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
@@ -28,7 +28,7 @@ const HowWeWork = () => {
             </div>
           </div>
 
-          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-sm:mt-[30px] max-sm:grid-cols-1">
+          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-xl:grid-cols-2 max-sm:mt-[30px] max-sm:grid-cols-1">
             {howWeWorkItems.map(({ id, title, description }) => (
               <div
                 key={id}
@@ -44,12 +44,12 @@ const HowWeWork = () => {
               </div>
             ))}
 
-            <div className="relative overflow-hidden rounded-[20px] max-sm:h-[300px]">
+            <div className="relative overflow-hidden rounded-[20px] max-xl:col-span-2 max-xl:h-[360px] max-sm:col-span-1 max-sm:h-[300px]">
               <Image
                 src={howWeWorkCaseStudy.image}
                 alt={howWeWorkCaseStudy.imageAlt}
                 fill
-                sizes="(max-width: 479px) 100vw, 300px"
+                sizes="(max-width: 1279px) 100vw, 300px"
                 className="object-cover"
               />
 

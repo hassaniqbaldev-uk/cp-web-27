@@ -9,7 +9,7 @@ import SectionHeading from "../ui/SectionHeading";
 
 const HomeFooterCta = () => {
   return (
-    <Container className="relative z-10 pt-[120px] pb-[150px] max-sm:px-[20px] max-sm:pt-[80px] max-sm:pb-[100px]">
+    <Container className="relative z-10 pt-[120px] pb-[150px] max-xl:px-[40px] max-sm:px-[20px] max-sm:pt-[80px] max-sm:pb-[100px]">
       <SectionHeading
         className="text-center"
         title={
@@ -26,12 +26,12 @@ const HomeFooterCta = () => {
         subtitleClassName="mt-[20px] text-[16px] tracking-[-0.02em] text-white"
       />
 
-      <div className="mt-[45px] flex items-stretch justify-center gap-[30px] max-sm:mt-[35px] max-sm:flex-col max-sm:gap-[20px]">
-        <div className="w-[740px] rounded-[20px] bg-white p-[45px] max-sm:w-full max-sm:p-[20px]">
+      <div className="mt-[45px] flex items-stretch justify-center gap-[30px] max-xl:flex-col max-xl:gap-[20px] max-sm:mt-[35px]">
+        <div className="w-[740px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:p-[20px]">
           <ContactForm />
         </div>
 
-        <div className="gradient-border flex w-[430px] flex-col items-start rounded-[20px] bg-white/20 p-[45px] backdrop-blur-[10px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:w-full max-sm:p-[24px]">
+        <div className="gradient-border flex w-[430px] flex-col items-start rounded-[20px] bg-white/20 p-[45px] backdrop-blur-[10px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-xl:w-full max-sm:p-[24px]">
           <div className="flex items-center">
             <Image
               src="/images/home/hassan-contact-avatar.png"

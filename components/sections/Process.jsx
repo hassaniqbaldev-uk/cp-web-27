@@ -99,8 +99,8 @@ const Process = () => {
   return (
     <>
       <Section className="pb-[120px] max-sm:pb-[80px]">
-        <Container className="bg-grey/40 flex justify-between gap-[40px] rounded-[20px] pt-[60px] pr-[60px] pl-[80px] max-sm:w-[calc(100%-40px)] max-sm:flex-col max-sm:gap-[30px] max-sm:px-[20px] max-sm:pt-[40px]">
-          <div className="flex w-[530px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="bg-grey/40 flex justify-between gap-[40px] rounded-[20px] pt-[60px] pr-[60px] pl-[80px] max-xl:w-[calc(100%-80px)] max-xl:flex-col max-xl:gap-[40px] max-xl:px-[40px] max-xl:pt-[50px] max-sm:w-[calc(100%-40px)] max-sm:gap-[30px] max-sm:px-[20px] max-sm:pt-[40px]">
+          <div className="flex w-[530px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
             <SectionHeading
               title={
                 <>
@@ -113,8 +113,8 @@ const Process = () => {
               subtitle={
                 "We've refined our delivery process over 10 years to minimize risk and maximize speed to market."
               }
-              titleClassName="text-[65px] mt-[10px] font-extrabold tracking-[-0.06em] text-black leading-[65px] max-sm:mt-0 max-sm:text-[32px] max-sm:leading-[34px]"
-              subtitleClassName="text-[18px] max-w-[400px] text-text-body mt-[20px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+              titleClassName="text-[65px] mt-[10px] font-extrabold tracking-[-0.06em] text-black leading-[65px] max-xl:mt-0 max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
+              subtitleClassName="text-[18px] max-w-[400px] max-xl:mx-auto text-text-body mt-[20px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
             />
 
             <div className="flex">
@@ -127,7 +127,7 @@ const Process = () => {
             </div>
           </div>
 
-          <div className="relative w-[480px] max-sm:w-full">
+          <div className="relative w-[480px] max-xl:w-full">
             <div
               ref={scrollRef}
               data-lenis-prevent

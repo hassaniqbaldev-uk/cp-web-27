@@ -27,12 +27,12 @@ const Faqs = ({
   return (
     <>
       <Section id={id} className={className}>
-        <Container className="max-sm:px-[20px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px]">
-            <div className="w-[525px] shrink-0 max-sm:w-full">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:gap-[30px]">
+            <div className="w-[525px] shrink-0 max-xl:w-full">
               <SectionHeading
                 title={title}
-                titleClassName="text-[65px] max-w-[410px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:mx-auto max-sm:text-center max-sm:text-[36px] max-sm:leading-[38px]"
+                titleClassName="text-[65px] max-w-[410px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:mx-auto max-xl:max-w-none max-xl:text-center max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
               />
 
               <div className="bg-blue mt-[35px] flex items-center gap-[30px] rounded-[20px] p-[20px] max-sm:mt-[30px] max-sm:gap-[16px] max-sm:p-[14px]">
@@ -92,7 +92,7 @@ const Faqs = ({
               </div>
             </div>
 
-            <div className="w-[585px] max-sm:w-full">
+            <div className="w-[585px] max-xl:w-full">
               <Accordion className="gap-[10px]">
                 {items.map(({ id: faqId, question, answer }) => (
                   <AccordionItem

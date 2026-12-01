@@ -20,7 +20,7 @@ const WorkCard = ({ image, imageAlt, tag, title, ctaLabel, href }) => (
         src={image}
         alt={imageAlt}
         fill
-        sizes="(max-width: 479px) 100vw, 585px"
+        sizes="(max-width: 479px) 100vw, (max-width: 1279px) 50vw, 585px"
         className="object-cover"
       />
 
@@ -29,7 +29,7 @@ const WorkCard = ({ image, imageAlt, tag, title, ctaLabel, href }) => (
       </span>
     </div>
 
-    <div className="flex items-center justify-between gap-[20px] pt-[20px] max-sm:flex-col max-sm:items-start max-sm:gap-[14px] max-sm:pt-[16px]">
+    <div className="flex items-center justify-between gap-[20px] pt-[20px] max-xl:flex-col max-xl:items-start max-xl:gap-[14px] max-sm:pt-[16px]">
       <h3 className="max-w-[360px] text-[25px] leading-[31px] font-bold tracking-[-0.05em] text-black max-sm:text-[20px] max-sm:leading-[26px]">
         {title}
       </h3>
@@ -48,14 +48,14 @@ const Work = () => {
   return (
     <>
       <Section id="work" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
-          <div className="relative flex justify-center text-center max-sm:flex-col max-sm:items-center max-sm:gap-[24px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="relative flex justify-center text-center max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-sm:gap-[24px]">
             <SectionHeading
               title="Work with a job to do"
               titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[34px] max-sm:leading-[36px]"
             />
 
-            <div className="absolute top-[-70px] right-[190px] max-sm:static">
+            <div className="absolute top-[-70px] right-[190px] max-xl:static">
               <CircularTextButton
                 href="/work"
                 image="/images/home/circular-text-projects.png"
@@ -73,7 +73,7 @@ const Work = () => {
             </div>
           </div>
 
-          <ul className="mt-[80px] grid grid-cols-2 items-start gap-[30px] max-sm:hidden">
+          <ul className="mt-[80px] grid grid-cols-2 items-start gap-[30px] max-xl:hidden">
             {homeWorkProjects.map((project) => (
               <li key={project.id} className="overflow-hidden even:mt-[45px]">
                 <WorkCard {...project} />
@@ -81,14 +81,15 @@ const Work = () => {
             ))}
           </ul>
 
-          {/* Phones: one full card at a time. */}
-          <div className="mt-[40px] hidden max-sm:block">
+          {/* Phones: one full card at a time; tablets: two. */}
+          <div className="mt-[50px] hidden max-xl:block max-sm:mt-[40px]">
             <Swiper
               modules={[Autoplay, Pagination]}
               loop
               autoplay={{ delay: 4000, disableOnInteraction: false }}
               slidesPerView={1}
               spaceBetween={16}
+              breakpoints={{ 480: { slidesPerView: 2, spaceBetween: 20 } }}
               pagination={{ clickable: true }}
               style={{
                 "--swiper-pagination-color": "#1A1A1A",

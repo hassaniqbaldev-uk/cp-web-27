@@ -35,7 +35,7 @@ const Testimonials = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 flex flex-col items-center max-sm:px-[20px]">
+        <Container className="relative z-10 flex flex-col items-center max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             title="What clients say"
             titleClassName="text-[65px] text-center leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
@@ -68,7 +68,7 @@ const Testimonials = () => {
           </div>
         </Container>
 
-        <div className="relative z-10 mt-[60px] ml-[max(0px,calc((100%-1200px)/2))] flex items-stretch gap-[30px] max-sm:mt-[40px] max-sm:ml-0 max-sm:flex-col max-sm:gap-[20px]">
+        <div className="relative z-10 mt-[60px] ml-[max(0px,calc((100%-1200px)/2))] flex items-stretch gap-[30px] max-xl:ml-[40px] max-sm:mt-[40px] max-sm:ml-0 max-sm:flex-col max-sm:gap-[20px]">
           <div className="relative w-[370px] shrink-0 overflow-hidden rounded-[20px] max-sm:mx-[20px] max-sm:h-[440px] max-sm:w-auto">
             <video
               ref={videoRef}
@@ -200,9 +200,9 @@ const Testimonials = () => {
           </div>
         </div>
 
-        <Container className="relative z-10 mt-[50px] max-sm:mt-[40px] max-sm:px-[20px]">
-          <div className="bg-blue relative flex items-center justify-between gap-[30px] rounded-[20px] px-[50px] py-[30px] max-sm:flex-col max-sm:gap-[24px] max-sm:p-[24px] max-sm:text-center">
-            <div className="flex items-center gap-[30px] max-sm:flex-col max-sm:gap-[16px]">
+        <Container className="relative z-10 mt-[50px] max-xl:px-[40px] max-sm:mt-[40px] max-sm:px-[20px]">
+          <div className="bg-blue relative flex items-center justify-between gap-[30px] rounded-[20px] px-[50px] py-[30px] max-xl:flex-col max-xl:gap-[30px] max-xl:p-[40px] max-xl:text-center max-sm:gap-[24px] max-sm:p-[24px]">
+            <div className="flex items-center gap-[30px] max-xl:flex-col max-xl:gap-[20px] max-sm:gap-[16px]">
               <Image
                 src="/images/home/testimonials-banner-rocket.png"
                 alt=""
@@ -211,9 +211,9 @@ const Testimonials = () => {
                 className="h-[122px] w-auto max-sm:h-[90px]"
               />
 
-              <p className="text-[35px] leading-[41px] font-extrabold tracking-[-0.07em] text-white max-sm:text-[24px] max-sm:leading-[30px]">
+              <p className="text-[35px] leading-[41px] font-extrabold tracking-[-0.07em] text-white max-xl:text-balance max-sm:text-[24px] max-sm:leading-[30px]">
                 Launched isn&apos;t finished. Care from £300 a month,{" "}
-                <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
                 Grow from £750 a month. Rolling, no lock-in.
               </p>
             </div>

@@ -118,6 +118,7 @@ const Testimonials = () => {
                 ({
                   id,
                   avatar,
+                  initials,
                   logo,
                   logoAlt,
                   logoWidth,
@@ -132,24 +133,35 @@ const Testimonials = () => {
                     className="flex w-[370px] flex-col rounded-[20px] bg-white p-[30px] max-sm:w-[290px] max-sm:p-[22px]"
                   >
                     <div className="flex items-center justify-between gap-[20px]">
-                      <Image
-                        src={avatar}
-                        alt=""
-                        draggable={false}
-                        width={66}
-                        height={66}
-                        className="size-[66px] shrink-0 rounded-full object-cover max-sm:size-[52px]"
-                      />
-
-                      <span className="flex shrink-0 items-center rounded-[30px] border border-[#E9EBEF] bg-white px-[20px] py-[10px] max-sm:px-[14px] max-sm:py-[8px]">
+                      {avatar ? (
                         <Image
-                          src={logo}
-                          alt={logoAlt}
-                          width={logoWidth}
-                          height={logoHeight}
-                          className="h-[20px] w-auto"
+                          src={avatar}
+                          alt=""
+                          draggable={false}
+                          width={66}
+                          height={66}
+                          className="size-[66px] shrink-0 rounded-full object-cover max-sm:size-[52px]"
                         />
-                      </span>
+                      ) : (
+                        <span
+                          aria-hidden="true"
+                          className="bg-blue flex size-[66px] shrink-0 items-center justify-center rounded-full text-[22px] font-bold tracking-[-0.04em] text-white max-sm:size-[52px] max-sm:text-[18px]"
+                        >
+                          {initials}
+                        </span>
+                      )}
+
+                      {logo && (
+                        <span className="flex shrink-0 items-center rounded-[30px] border border-[#E9EBEF] bg-white px-[20px] py-[10px] max-sm:px-[14px] max-sm:py-[8px]">
+                          <Image
+                            src={logo}
+                            alt={logoAlt}
+                            width={logoWidth}
+                            height={logoHeight}
+                            className="h-[20px] w-auto"
+                          />
+                        </span>
+                      )}
                     </div>
 
                     <ImQuotesLeft
@@ -168,9 +180,11 @@ const Testimonials = () => {
                           {name}
                         </p>
 
-                        <p className="text-text-body text-[14px] tracking-[-0.02em]">
-                          {role}
-                        </p>
+                        {role && (
+                          <p className="text-text-body text-[14px] tracking-[-0.02em]">
+                            {role}
+                          </p>
+                        )}
                       </div>
 
                       <div className="flex flex-col items-end">

@@ -900,10 +900,45 @@ export const consultationBenefits = [
   },
 ];
 
+// Reviews without a photo yet show the reviewer's initials; logo and role
+// are optional. Long reviews are trimmed to fit the card design.
 export const testimonials = [
+  {
+    id: "alert-force",
+    avatar: "/images/home/alertforce-testimonials-avatar.png",
+    initials: "BT",
+    logo: "/images/home/loop-testimonials-logo.png",
+    logoAlt: "Alert Force",
+    logoWidth: 192,
+    logoHeight: 93,
+    quote:
+      "CreativePixels are a real professional and an absolute pleasure to work with. Great guiding advice, exceeded my expectations.",
+    name: "Brendan Torazzi",
+    role: "Alert Force, Founder",
+    rating: 5,
+  },
+  {
+    id: "ben",
+    avatar: null,
+    initials: "B",
+    quote:
+      "Fantastic! One of the best! Hassan and his team are really very talented and built an outstanding website",
+    name: "Ben",
+    rating: 5,
+  },
+  {
+    id: "sandra",
+    avatar: null,
+    initials: "S",
+    quote:
+      "It was a pleasure working with CreativePixels on designing our brand new website. I highly recommend his service.",
+    name: "Sandra",
+    rating: 5,
+  },
   {
     id: "loop",
     avatar: "/images/home/loop-testimonials-avatar.png",
+    initials: "A",
     logo: "/images/home/loop-testimonials-logo.png",
     logoAlt: "Loop",
     logoWidth: 192,
@@ -917,6 +952,7 @@ export const testimonials = [
   {
     id: "ayoa",
     avatar: "/images/home/ayoa-testimonials-avatar.png",
+    initials: "JB",
     logo: "/images/home/ayoa-testimonials-logo.png",
     logoAlt: "Ayoa",
     logoWidth: 276,
@@ -928,16 +964,53 @@ export const testimonials = [
     rating: 5,
   },
   {
-    id: "alert-force",
-    avatar: "/images/home/alertforce-testimonials-avatar.png",
-    logo: "/images/home/loop-testimonials-logo.png",
-    logoAlt: "Alert Force",
-    logoWidth: 192,
-    logoHeight: 93,
+    id: "anthony",
+    avatar: null,
+    initials: "A",
     quote:
-      "CreativePixels are a real professional and an absolute pleasure to work with.",
-    name: "Brendan Torazzi",
-    role: "Alert Force, Founder",
+      "CreativePixels have been exceptional. They followed a less than ideal brief so well and came up with exactly what we had in mind.",
+    name: "Anthony",
+    rating: 5,
+  },
+  {
+    id: "tim",
+    avatar: null,
+    initials: "T",
+    quote:
+      "We couldn't be happier with the work CreativePixels produced. They took our brief and elevated it to the next level.",
+    name: "Tim",
+    rating: 5,
+  },
+  {
+    id: "abdul",
+    avatar: null,
+    initials: "A",
+    quote:
+      "The team were incredibly helpful, friendly, and professional. Their attention to detail really stood out. I highly recommend CreativePixels!",
+    name: "Abdul",
+    rating: 5,
+  },
+  {
+    id: "casa-botanica",
+    avatar: null,
+    initials: "SB",
+    logo: "/images/home/casabotanica-logo-dark.png",
+    logoAlt: "Casa Botanica",
+    logoWidth: 567,
+    logoHeight: 121,
+    quote:
+      "CreativePixels were fantastic to work with. Nothing ever felt like too much trouble, and they delivered the website on time and within budget.",
+    name: "Scott Burkhardt",
+    role: "Casa Botanica",
+    rating: 5,
+  },
+  {
+    id: "gareth",
+    avatar: null,
+    initials: "G",
+    quote:
+      "CreativePixels are the best website developers I have ever worked with! We got a new enquiry the day the site went live.",
+    name: "Gareth",
     rating: 5,
   },
 ];

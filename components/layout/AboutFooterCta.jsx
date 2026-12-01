@@ -12,9 +12,9 @@ const AboutFooterCta = () => {
       id="about-footer-cta"
       className="relative z-10 pt-[120px] pb-[150px] max-sm:pt-[80px] max-sm:pb-[60px]"
     >
-      <Container className="max-sm:px-[20px]">
-        <div className="flex items-center gap-[45px] max-sm:flex-col max-sm:gap-[40px]">
-          <div className="flex w-[453px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+      <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+        <div className="flex items-center gap-[45px] max-xl:flex-col max-xl:gap-[40px]">
+          <div className="flex w-[453px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
             <SectionHeading
               title={
                 <>
@@ -26,8 +26,8 @@ const AboutFooterCta = () => {
                 </>
               }
               subtitle="Scoping, payments, reviews, launch and what happens after. Written down, so there are no surprises."
-              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[36px] max-sm:leading-[38px]"
-              subtitleClassName="text-[22px] text-grey mt-[20px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[17px] max-sm:leading-[25px]"
+              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
+              subtitleClassName="text-[22px] text-grey mt-[20px] max-xl:mx-auto max-xl:max-w-[600px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[17px] max-sm:leading-[25px]"
             />
 
             <div className="flex">
@@ -40,7 +40,7 @@ const AboutFooterCta = () => {
             </div>
           </div>
 
-          <div className="relative w-[680px] max-sm:w-full">
+          <div className="relative w-[680px] max-xl:w-[600px] max-xl:max-w-full max-sm:w-full">
             <ParticleLogo
               svgSrc="/images/about/hand-particle.svg"
               className="aspect-square w-full"

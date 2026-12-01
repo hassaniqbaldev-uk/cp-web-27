@@ -21,10 +21,10 @@ const AboutStory = () => {
   return (
     <>
       <Section id="origin-story" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
-          {/* Phones: heading, then the film, then the quote. */}
-          <div className="flex gap-[45px] max-sm:flex-col max-sm:gap-[30px]">
-            <div className="relative h-[700px] w-[540px] overflow-hidden rounded-[20px] bg-[#D9D9D9] max-sm:order-2 max-sm:h-[460px] max-sm:w-full">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          {/* Tablets and phones: heading, then the film, then the quote. */}
+          <div className="flex gap-[45px] max-xl:flex-col max-xl:gap-[40px] max-sm:gap-[30px]">
+            <div className="relative h-[700px] w-[540px] overflow-hidden rounded-[20px] bg-[#D9D9D9] max-xl:order-2 max-xl:h-[600px] max-xl:w-full max-sm:h-[460px]">
               <video
                 ref={videoRef}
                 playsInline
@@ -65,9 +65,9 @@ const AboutStory = () => {
               )}
             </div>
 
-            <div className="w-[550px] flex-col items-center max-sm:contents">
+            <div className="w-[550px] flex-col items-center max-xl:contents">
               <SectionHeading
-                className="max-sm:order-1 max-sm:text-center"
+                className="max-xl:order-1 max-xl:text-center"
                 title={
                   <>
                     Started young.{" "}
@@ -77,11 +77,11 @@ const AboutStory = () => {
                   </>
                 }
                 subtitle="I started building websites at 13. That early obsession eventually became CreativePixels, and the same idea still drives the agency now: understand the problem, make the work useful, and care about what happens after launch."
-                titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.07em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
-                subtitleClassName="text-[22px] text-text-body mt-[20px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[17px] max-sm:leading-[25px]"
+                titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.07em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
+                subtitleClassName="text-[22px] text-text-body mt-[20px] max-xl:mx-auto max-xl:max-w-[760px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[17px] max-sm:leading-[25px]"
               />
 
-              <figure className="bg-orange/10 mt-[45px] rounded-[20px] p-[30px] max-sm:order-3 max-sm:mt-0 max-sm:p-[24px]">
+              <figure className="bg-orange/10 mt-[45px] rounded-[20px] p-[30px] max-xl:order-3 max-xl:mt-0 max-sm:p-[24px]">
                 <ImQuotesLeft
                   size={30}
                   aria-hidden="true"

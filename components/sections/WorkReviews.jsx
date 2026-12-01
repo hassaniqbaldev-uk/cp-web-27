@@ -32,8 +32,8 @@ const WorkReviews = ({
   return (
     <>
       <Section id={id} className={className}>
-        <Container className="max-sm:px-[20px]">
-          <div className="flex items-end justify-between gap-[45px] max-sm:flex-col max-sm:items-center max-sm:gap-[24px] max-sm:text-center">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-end justify-between gap-[45px] max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-xl:text-center max-sm:gap-[24px]">
             <SectionHeading
               label={label}
               title={title}
@@ -59,14 +59,14 @@ const WorkReviews = ({
             </div>
           </div>
 
-          <div className="mt-[65px] flex gap-[30px] max-sm:mt-[30px] max-sm:flex-col max-sm:gap-[16px]">
-            <div className="w-[790px] rounded-[20px] bg-white p-[30px] max-sm:w-full max-sm:p-[16px]">
-              <div className="relative h-[424px] w-full overflow-hidden rounded-[20px] max-sm:aspect-[1462/850] max-sm:h-auto max-sm:rounded-[14px]">
+          <div className="mt-[65px] flex gap-[30px] max-xl:mt-[50px] max-xl:flex-col max-xl:gap-[20px] max-sm:mt-[30px] max-sm:gap-[16px]">
+            <div className="w-[790px] rounded-[20px] bg-white p-[30px] max-xl:w-full max-sm:p-[16px]">
+              <div className="relative h-[424px] w-full overflow-hidden rounded-[20px] max-xl:aspect-[1462/850] max-xl:h-auto max-sm:rounded-[14px]">
                 <Image
                   src={project.image}
                   alt={project.imageAlt}
                   fill
-                  sizes="(max-width: 479px) 100vw, 790px"
+                  sizes="(max-width: 1279px) 100vw, 790px"
                   className="object-cover"
                 />
               </div>
@@ -91,7 +91,7 @@ const WorkReviews = ({
               </div>
             </div>
 
-            <div className="flex w-[370px] shrink-0 flex-col items-stretch max-sm:w-full">
+            <div className="flex w-[370px] shrink-0 flex-col items-stretch max-xl:w-full">
               <figure className="h-full rounded-[20px] bg-white p-[30px] max-sm:p-[24px]">
                 <div className="flex items-center justify-between gap-[20px]">
                   {review.avatar ? (

@@ -37,7 +37,7 @@ const AboutJourney = () => {
     <>
       <Section
         id="journey"
-        className="relative flex h-[560px] items-center overflow-hidden bg-black max-sm:h-auto max-sm:flex-col max-sm:py-[80px]"
+        className="relative flex h-[560px] items-center overflow-hidden bg-black max-xl:h-auto max-xl:flex-col max-xl:py-[100px] max-sm:py-[80px]"
       >
         <Image
           src="/images/about/gradient-bg-about-journey.png"
@@ -52,7 +52,7 @@ const AboutJourney = () => {
           <Starfield className="absolute right-0 bottom-0 bottom-[-50px] z-0 h-[160px] w-[600px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
         </div>
 
-        <div className="group absolute top-1/2 left-1/2 z-20 h-full w-[380px] -translate-x-1/2 -translate-y-1/2 overflow-hidden max-sm:hidden">
+        <div className="group absolute top-1/2 left-1/2 z-20 h-full w-[380px] -translate-x-1/2 -translate-y-1/2 overflow-hidden max-xl:hidden">
           <VerticalDragMarquee
             pauseOnHover
             className="h-full"
@@ -67,9 +67,9 @@ const AboutJourney = () => {
           </VerticalDragMarquee>
         </div>
 
-        <Container className="relative z-10 max-sm:contents">
-          <div className="flex items-center justify-between gap-[45px] max-sm:contents">
-            <div className="flex w-[380px] flex-col items-start max-sm:relative max-sm:z-10 max-sm:order-1 max-sm:w-full max-sm:items-center max-sm:px-[20px] max-sm:text-center">
+        <Container className="relative z-10 max-xl:contents">
+          <div className="flex items-center justify-between gap-[45px] max-xl:contents">
+            <div className="flex w-[380px] flex-col items-start max-xl:relative max-xl:z-10 max-xl:order-1 max-xl:w-full max-xl:items-center max-xl:px-[40px] max-xl:text-center max-sm:px-[20px]">
               <SectionHeading
                 label="12+ Years"
                 title={
@@ -82,7 +82,7 @@ const AboutJourney = () => {
               />
             </div>
 
-            <p className="w-[380px] text-end text-[90px] leading-[100px] font-bold tracking-[-0.07em] text-white max-sm:relative max-sm:z-10 max-sm:order-2 max-sm:w-full max-sm:px-[20px] max-sm:text-center max-sm:text-[48px] max-sm:leading-[54px]">
+            <p className="w-[380px] text-end text-[90px] leading-[100px] font-bold tracking-[-0.07em] text-white max-xl:relative max-xl:z-10 max-xl:order-2 max-xl:w-full max-xl:px-[40px] max-xl:text-center max-sm:px-[20px] max-sm:text-[48px] max-sm:leading-[54px]">
               Kept Building
             </p>
           </div>
@@ -90,14 +90,14 @@ const AboutJourney = () => {
 
         <DragMarquee
           pauseOnHover
-          className="relative z-10 order-3 mt-[40px] hidden w-full max-sm:block"
+          className="relative z-10 order-3 mt-[50px] hidden w-full max-xl:block max-sm:mt-[40px]"
           trackClassName="flex w-max items-stretch"
           slideClassName="flex shrink-0 pr-[12px]"
         >
           {journeySteps.map((journeyStep) => (
             <div
               key={journeyStep.id}
-              className="flex w-[280px] flex-col rounded-[20px] bg-white p-[24px]"
+              className="flex w-[360px] flex-col rounded-[20px] bg-white p-[45px] max-sm:w-[280px] max-sm:p-[24px]"
             >
               <JourneyCardBody {...journeyStep} />
             </div>

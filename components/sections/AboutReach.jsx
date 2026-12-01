@@ -32,7 +32,7 @@ const AboutReach = () => {
   return (
     <>
       <Section id="reach" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             label="INTERNATIONAL WORK, UK ACCOUNTABILITY"
             title={
@@ -45,7 +45,7 @@ const AboutReach = () => {
                   alt=""
                   width={90}
                   height={72}
-                  className="inline-block align-middle max-sm:hidden"
+                  className="inline-block align-middle max-lg:hidden"
                 />
                 <br />
                 Built by our own team.
@@ -57,7 +57,7 @@ const AboutReach = () => {
             subtitleClassName="text-[16px] text-text-body mt-[20px] mx-auto max-w-[960px] text-center tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[15px] max-sm:leading-[23px]"
           />
 
-          <div className="relative mt-[65px] h-[600px] w-full max-sm:mt-[30px] max-sm:h-auto">
+          <div className="relative mt-[65px] h-[600px] w-full max-xl:mt-[50px] max-xl:h-auto max-sm:mt-[30px]">
             <div className="h-full w-full">
               <Image
                 src="/images/about/dot-map.png"
@@ -68,7 +68,7 @@ const AboutReach = () => {
               />
             </div>
 
-            <ul className="max-sm:hidden">
+            <ul className="max-xl:hidden">
               {reachLocations.map(({ id, className, ...location }) => (
                 <li
                   key={id}
@@ -81,10 +81,10 @@ const AboutReach = () => {
           </div>
         </Container>
 
-        {/* Phones: the location cards run in a drag marquee under the map. */}
+        {/* Tablets and phones: the location cards run in a drag marquee under the map. */}
         <DragMarquee
           pauseOnHover
-          className="mt-[24px] hidden max-sm:block"
+          className="mt-[40px] hidden max-xl:block max-sm:mt-[24px]"
           trackClassName="flex w-max items-stretch"
           slideClassName="flex shrink-0 pr-[10px]"
         >

@@ -1,4 +1,5 @@
 import { webDesignProcess } from "@/config/common";
+import Image from "next/image";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -25,7 +26,15 @@ const WebDesignProcess = () => {
                 label stays visible. */}
             <ul className="mt-[80px] flex justify-center max-sm:mt-[44px] max-sm:flex-col max-sm:items-start">
               {webDesignProcess.map(
-                ({ id, icon: Icon, label, title, description }) => (
+                ({
+                  id,
+                  icon,
+                  iconWidth,
+                  iconHeight,
+                  label,
+                  title,
+                  description,
+                }) => (
                   <li
                     key={id}
                     className="flex size-[283px] shrink-0 flex-col items-center rounded-full bg-white text-center not-first:-ml-[35px] even:z-10 even:bg-white/50 even:backdrop-blur-[10px] max-sm:relative max-sm:size-[240px] max-sm:not-first:-mt-[30px] max-sm:not-first:ml-0 max-sm:even:z-auto max-sm:even:self-end"
@@ -34,9 +43,12 @@ const WebDesignProcess = () => {
                       {label}
                     </span>
 
-                    <Icon
-                      size={32}
-                      className="mt-[44px] shrink-0 text-black max-sm:mt-[36px] max-sm:size-[28px]"
+                    <Image
+                      src={icon}
+                      alt=""
+                      width={iconWidth}
+                      height={iconHeight}
+                      className="mt-[44px] h-[36px] w-auto shrink-0 max-sm:mt-[36px] max-sm:h-[30px]"
                     />
 
                     <h3 className="mt-[18px] text-[25px] leading-[30px] font-bold tracking-[-0.05em] text-black max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">

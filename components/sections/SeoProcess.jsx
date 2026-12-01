@@ -41,14 +41,26 @@ const SeoProcess = () => {
               down in the flow instead, each one over the one above. */}
           <ul className="mt-[-115px] flex items-start justify-center max-sm:mt-[40px] max-sm:flex-col">
             {seoProcess.map(
-              ({ id, icon: Icon, title, description, label, className }) => (
+              ({
+                id,
+                icon,
+                iconWidth,
+                iconHeight,
+                title,
+                description,
+                label,
+                className,
+              }) => (
                 <li
                   key={id}
                   className={`flex size-[348px] shrink-0 flex-col items-center rounded-full bg-white pt-[55px] text-center even:z-10 even:border even:border-white/50 even:bg-white/40 even:backdrop-blur-[10px] ${className} max-sm:relative max-sm:ml-0! max-sm:size-[260px] max-sm:pt-[36px] max-sm:not-first:-mt-[30px]! max-sm:first:mt-0! max-sm:even:z-auto max-sm:even:self-end`}
                 >
-                  <Icon
-                    size={36}
-                    className="shrink-0 text-black max-sm:size-[28px]"
+                  <Image
+                    src={icon}
+                    alt=""
+                    width={iconWidth}
+                    height={iconHeight}
+                    className="h-[38px] w-auto shrink-0 max-sm:h-[30px]"
                   />
 
                   <h3 className="mt-[22px] text-[25px] leading-[30px] font-bold tracking-[-0.05em] text-black max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">

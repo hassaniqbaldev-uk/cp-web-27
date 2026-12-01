@@ -9,14 +9,21 @@ import SectionHeading from "../ui/SectionHeading";
 
 // Desktop shows these in a row; phones scroll them in a drag marquee.
 const cards = uiUxProcess.map(
-  ({ id, icon: Icon, label, title, description }) => (
+  ({ id, icon, iconWidth, iconHeight, label, title, description }) => (
     <div
       key={id}
       className="flex min-h-[279px] w-full flex-col rounded-[20px] bg-white p-[30px] max-sm:min-h-0 max-sm:w-[270px] max-sm:p-[20px]"
     >
       <div className="flex items-start justify-between gap-[10px]">
         <span className="bg-grey flex size-[76px] shrink-0 items-center justify-center rounded-full text-black max-sm:size-[60px]">
-          <Icon size={35} className="max-sm:size-[28px]" />
+          <Image
+            src={icon}
+            alt=""
+            width={iconWidth}
+            height={iconHeight}
+            draggable={false}
+            className="h-[32px] w-auto max-sm:h-[26px]"
+          />
         </span>
 
         <span className="bg-blue rounded-full px-[16px] py-[2px] text-[14px] leading-[24px] tracking-[-0.02em] whitespace-nowrap text-white">

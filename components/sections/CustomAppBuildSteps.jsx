@@ -1,6 +1,5 @@
 import { customAppBuildSteps } from "@/config/common";
 import Image from "next/image";
-import { HiOutlineChatBubbleBottomCenterText } from "react-icons/hi2";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -56,7 +55,19 @@ const CustomAppBuildSteps = () => {
 
           <ol className="mt-[55px] grid grid-cols-2 gap-x-[100px] max-sm:mt-[30px] max-sm:grid-cols-1 max-sm:gap-y-[40px]">
             {customAppBuildSteps.map(
-              ({ id, week, title, description, pillClassName }, index) => {
+              (
+                {
+                  id,
+                  week,
+                  icon,
+                  iconWidth,
+                  iconHeight,
+                  title,
+                  description,
+                  pillClassName,
+                },
+                index,
+              ) => {
                 const isLeft = index % 2 === 0;
                 const isLast = index === customAppBuildSteps.length - 1;
 
@@ -76,9 +87,12 @@ const CustomAppBuildSteps = () => {
                     </span>
 
                     <div className="flex flex-col justify-center max-sm:py-[10px]">
-                      <HiOutlineChatBubbleBottomCenterText
-                        size={45}
-                        className="shrink-0 text-black max-sm:size-[34px]"
+                      <Image
+                        src={icon}
+                        alt=""
+                        width={iconWidth}
+                        height={iconHeight}
+                        className="h-[45px] w-auto shrink-0 self-start max-sm:h-[34px]"
                       />
 
                       <h3 className="mt-[40px] text-[25px] font-bold tracking-[-0.07em] text-black max-sm:mt-[16px] max-sm:text-[22px] max-sm:leading-[26px]">

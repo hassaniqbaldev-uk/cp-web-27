@@ -5,6 +5,14 @@ import FooterNav from "./FooterNav";
 import HomeFooterCta from "./HomeFooterCta";
 import { Container } from "../ui/Container";
 
+// The footer uses its own white icon files; other places keep the shared
+// contactLinks icons.
+const contactIcons = {
+  email: "/icons/email-icon.svg",
+  phone: "/icons/phone-icon.svg",
+  schedule: "/icons/schedule-icon.svg",
+};
+
 const Footer = ({ cta = <HomeFooterCta /> }) => {
   return (
     <footer className="relative overflow-hidden bg-black">
@@ -34,16 +42,18 @@ const Footer = ({ cta = <HomeFooterCta /> }) => {
 
           <div className="flex items-end justify-between gap-[45px] max-sm:flex-col max-sm:items-start max-sm:gap-[40px]">
             <ul className="flex flex-col gap-[20px] max-sm:gap-[14px]">
-              {contactLinks.map(({ id, icon: Icon, label, href }) => (
+              {contactLinks.map(({ id, label, href }) => (
                 <li key={id}>
                   <Link
                     href={href}
                     className="flex items-center gap-[15px] text-white"
                   >
-                    <Icon
-                      size={28}
-                      strokeWidth={2}
-                      className="shrink-0 max-sm:size-[22px]"
+                    <Image
+                      src={contactIcons[id]}
+                      alt=""
+                      width={30}
+                      height={30}
+                      className="size-[28px] shrink-0 max-sm:size-[22px]"
                     />
 
                     <span className="text-[35px] tracking-[-0.05em] max-sm:text-[24px]">

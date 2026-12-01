@@ -37,14 +37,25 @@ const BrandingProcess = () => {
 
           <ul className="max-sm:mt-[40px] max-sm:flex max-sm:flex-col">
             {brandingProcess.map(
-              ({ id, icon: Icon, title, description, className }) => (
+              ({
+                id,
+                icon,
+                iconWidth,
+                iconHeight,
+                title,
+                description,
+                className,
+              }) => (
                 <li
                   key={id}
                   className={`absolute flex size-[360px] flex-col items-center justify-center rounded-full bg-white/80 px-[60px] text-center shadow-[16px_16px_124px_0px_#00000012] backdrop-blur-[20px] max-sm:relative max-sm:inset-auto max-sm:size-[260px] max-sm:self-start max-sm:px-[40px] max-sm:not-first:-mt-[40px] max-sm:even:self-end ${className}`}
                 >
-                  <Icon
-                    size={28}
-                    className="shrink-0 text-black max-sm:size-[24px]"
+                  <Image
+                    src={icon}
+                    alt=""
+                    width={iconWidth}
+                    height={iconHeight}
+                    className="h-[38px] w-auto shrink-0 max-sm:h-[30px]"
                   />
 
                   <h3 className="mt-[24px] text-[25px] leading-[30px] font-bold tracking-[-0.05em] text-black max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">

@@ -1,9 +1,4 @@
 import Image from "next/image";
-import {
-  HiOutlineClock,
-  HiOutlineDocumentText,
-  HiOutlineUserGroup,
-} from "react-icons/hi2";
 import Button from "../ui/Button";
 import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
@@ -11,9 +6,21 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const defaultDetails = [
-  { key: "timeline", label: "Timeline", icon: HiOutlineClock },
-  { key: "youGet", label: "You get", icon: HiOutlineDocumentText },
-  { key: "bestFor", label: "Best for", icon: HiOutlineUserGroup },
+  {
+    key: "timeline",
+    label: "Timeline",
+    icon: "/images/services/timeline-icon-pricing.svg",
+  },
+  {
+    key: "youGet",
+    label: "You get",
+    icon: "/images/services/you-get-icon-pricing.svg",
+  },
+  {
+    key: "bestFor",
+    label: "Best for",
+    icon: "/images/services/best-for-icon-pricing.svg",
+  },
 ];
 
 // Shared pricing section (2 or 3 plans) for service pages. Each page passes its own
@@ -102,7 +109,18 @@ const ServicePricing = ({
                   featured ? "text-white" : "text-black"
                 }`}
               >
-                <Icon size={20} className="text-blue mt-[2px] shrink-0" />
+                {/* Most rows use the pricing icon files; a few pages pass a react-icon. */}
+                {typeof Icon === "string" ? (
+                  <Image
+                    src={Icon}
+                    alt=""
+                    width={18}
+                    height={20}
+                    className="mt-[2px] h-[20px] w-[18px] shrink-0 object-contain"
+                  />
+                ) : (
+                  <Icon size={20} className="text-blue mt-[2px] shrink-0" />
+                )}
                 {label}
               </dt>
 

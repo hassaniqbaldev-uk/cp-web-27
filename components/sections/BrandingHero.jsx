@@ -2,7 +2,6 @@ import { brandingHeroStats, customAppHeroHighlights } from "@/config/common";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { HiOutlineUserGroup } from "react-icons/hi2";
 import BackgroundVideo from "../ui/BackgroundVideo";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
@@ -121,7 +120,13 @@ const BrandingHero = () => {
                 className={`${glassCardClassName} bottom-[-35px] left-[-75px] w-[140px] px-[15px] py-[20px] max-sm:bottom-[-30px] max-sm:left-[-10px] max-sm:w-[115px] max-sm:px-[12px] max-sm:py-[14px]`}
               >
                 <span className="bg-orange flex size-[40px] items-center justify-center rounded-full text-white max-sm:size-[34px]">
-                  <HiOutlineUserGroup size={20} />
+                  <Image
+                    src="/images/services/team-icon-branding-hero.svg"
+                    alt=""
+                    width={17}
+                    height={13}
+                    className="h-auto w-[17px] max-sm:w-[15px]"
+                  />
                 </span>
 
                 <span className="mt-[10px] text-[16px] leading-[20px] font-bold tracking-[-0.05em] text-white max-sm:mt-[8px] max-sm:text-[14px] max-sm:leading-[17px]">

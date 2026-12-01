@@ -11,7 +11,6 @@ import {
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
-import WhatsappIcon from "../ui/WhatsappIcon";
 
 const defaultTitle = (
   <>
@@ -51,9 +50,15 @@ const Faqs = ({
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Message Hassan on WhatsApp"
-                    className="absolute right-[10px] bottom-[10px] flex size-[25px] items-center justify-center rounded-full bg-[#25D366] text-white"
+                    className="absolute right-[10px] bottom-[10px] flex size-[25px]"
                   >
-                    <WhatsappIcon className="size-[18px]" />
+                    <Image
+                      src="/icons/whatsapp-icon.svg"
+                      alt=""
+                      width={25}
+                      height={25}
+                      className="size-full"
+                    />
                   </Link>
                 </div>
 

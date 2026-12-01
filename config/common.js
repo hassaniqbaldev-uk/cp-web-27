@@ -23,28 +23,14 @@ import {
   HiChartBar,
   HiChatBubbleOvalLeftEllipsis,
   HiCircleStack,
-  HiOutlineBookOpen,
   HiOutlineBriefcase,
   HiOutlineCalendarDays,
   HiOutlineCheckCircle,
   HiOutlineClock,
-  HiOutlineCloud,
-  HiOutlineCog6Tooth,
-  HiOutlineComputerDesktop,
   HiOutlineCurrencyPound,
-  HiOutlineDocumentChartBar,
-  HiOutlineDocumentDuplicate,
   HiOutlineDocumentText,
-  HiOutlineEnvelopeOpen,
-  HiOutlineFolder,
-  HiOutlineIdentification,
   HiOutlineMapPin,
-  HiOutlineNewspaper,
-  HiOutlinePrinter,
-  HiOutlineShoppingCart,
-  HiOutlineSignal,
   HiOutlineUserGroup,
-  HiOutlineWrenchScrewdriver,
   HiOutlineXCircle,
   HiShoppingBag,
   HiShoppingCart,
@@ -73,7 +59,6 @@ import {
   LuNotebookText,
   LuPanelBottom,
   LuPanelsTopLeft,
-  LuPlug,
   LuRoute,
   LuScrollText,
   LuSearchCheck,
@@ -87,17 +72,11 @@ import {
   LuZap,
 } from "react-icons/lu";
 import { SiWoo } from "react-icons/si";
-import {
-  RiFileEditFill,
-  RiShieldUserLine,
-  RiSuitcaseLine,
-} from "react-icons/ri";
+import { RiFileEditFill, RiSuitcaseLine } from "react-icons/ri";
 import {
   TbArrowAutofitHeight,
   TbChartBarPopular,
-  TbCircleSquare,
   TbLayoutDashboardFilled,
-  TbMessageCircleStar,
   TbMessageStar,
   TbProgressCheck,
   TbRobot,
@@ -1219,7 +1198,9 @@ export const webDesignIncluded = [
 export const webDesignProcess = [
   {
     id: "understand",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/understand-icon-web-design-process.svg",
+    iconWidth: 28,
+    iconHeight: 42,
     label: "Week 1",
     title: "Understand",
     description:
@@ -1227,14 +1208,18 @@ export const webDesignProcess = [
   },
   {
     id: "shape",
-    icon: HiOutlineSignal,
+    icon: "/images/services/shape-icon-web-design-process.svg",
+    iconWidth: 35,
+    iconHeight: 35,
     label: "Week 1 to 2",
     title: "Shape",
     description: "Page structure and wireframes, agreed before any design.",
   },
   {
     id: "design-build",
-    icon: HiOutlineWrenchScrewdriver,
+    icon: "/images/services/design-build-icon-web-design-process.svg",
+    iconWidth: 33,
+    iconHeight: 33,
     label: "Weeks 2 to 6",
     title: "Design & build",
     description:
@@ -1242,7 +1227,9 @@ export const webDesignProcess = [
   },
   {
     id: "launch",
-    icon: HiOutlineBookOpen,
+    icon: "/images/services/launch-icon-web-design-process.svg",
+    iconWidth: 31,
+    iconHeight: 35,
     label: "Week 6 to 8",
     title: "Launch",
     description: "Content moved, redirects set, team trained, site live.",
@@ -1440,7 +1427,9 @@ export const uiUxIncluded = [
 export const uiUxProcess = [
   {
     id: "review",
-    icon: TbMessageCircleStar,
+    icon: "/images/services/review-icon-ui-ux-process.svg",
+    iconWidth: 38,
+    iconHeight: 38,
     label: "Week 1",
     title: "Review",
     description:
@@ -1448,21 +1437,27 @@ export const uiUxProcess = [
   },
   {
     id: "map",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/map-icon-ui-ux-process.svg",
+    iconWidth: 32,
+    iconHeight: 32,
     label: "Week 1",
     title: "Map",
     description: "We map the current journey and agree the new one with you.",
   },
   {
     id: "wireframe",
-    icon: RiShieldUserLine,
+    icon: "/images/services/wireframe-icon-ui-ux-process.svg",
+    iconWidth: 39,
+    iconHeight: 30,
     label: "Week 2",
     title: "Wireframe",
     description: "The new flow in grey boxes, approved before visual design.",
   },
   {
     id: "design",
-    icon: TbCircleSquare,
+    icon: "/images/services/design-icon-ui-ux-process.svg",
+    iconWidth: 31,
+    iconHeight: 31,
     label: "Weeks 3 to 4",
     title: "Design & hand over",
     description:
@@ -1641,7 +1636,9 @@ export const seoMonthly = [
 export const seoProcess = [
   {
     id: "demand",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/demand-icon-seo-process.svg",
+    iconWidth: 39,
+    iconHeight: 40,
     title: "Demand",
     description:
       "What people search for, how much, and which searches actually turn into work.",
@@ -1650,7 +1647,9 @@ export const seoProcess = [
   },
   {
     id: "architecture",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/architecture-icon-seo-process.svg",
+    iconWidth: 36,
+    iconHeight: 36,
     title: "Architecture",
     description:
       "One page per search, with the site structure and internal links to match.",
@@ -1659,7 +1658,9 @@ export const seoProcess = [
   },
   {
     id: "content",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/content-icon-seo-process.svg",
+    iconWidth: 41,
+    iconHeight: 43,
     title: "Content",
     description:
       "New and improved pages written to answer each search properly.",
@@ -1668,7 +1669,9 @@ export const seoProcess = [
   },
   {
     id: "measurement",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/measurement-icon-seo-process.svg",
+    iconWidth: 43,
+    iconHeight: 43,
     title: "Measurement",
     description:
       "Enquiries and sales from search, tracked against the baseline.",
@@ -2188,9 +2191,21 @@ export const growthTimeline = [
 ];
 
 export const growthPricingDetails = [
-  { key: "hours", label: "Hours", icon: HiOutlineClock },
-  { key: "covered", label: "What’s covered", icon: HiOutlineDocumentText },
-  { key: "extras", label: "Extras", icon: HiOutlineUserGroup },
+  {
+    key: "hours",
+    label: "Hours",
+    icon: "/images/services/timeline-icon-pricing.svg",
+  },
+  {
+    key: "covered",
+    label: "What’s covered",
+    icon: "/images/services/you-get-icon-pricing.svg",
+  },
+  {
+    key: "extras",
+    label: "Extras",
+    icon: "/images/services/best-for-icon-pricing.svg",
+  },
   { key: "response", label: "Urgent response", icon: LuSiren },
 ];
 
@@ -3065,8 +3080,16 @@ export const woocommerceFormServices = [
 ];
 
 export const woocommercePricingDetails = [
-  { key: "timeline", label: "Timeline", icon: HiOutlineClock },
-  { key: "youGet", label: "You get", icon: HiOutlineDocumentText },
+  {
+    key: "timeline",
+    label: "Timeline",
+    icon: "/images/services/timeline-icon-pricing.svg",
+  },
+  {
+    key: "youGet",
+    label: "You get",
+    icon: "/images/services/you-get-icon-pricing.svg",
+  },
 ];
 
 export const woocommercePricingPlans = [
@@ -3282,9 +3305,21 @@ export const shopifyProjects = [
 ];
 
 export const shopifyPricingDetails = [
-  { key: "timeline", label: "Timeline", icon: HiOutlineClock },
-  { key: "bestFor", label: "For", icon: HiOutlineDocumentText },
-  { key: "includes", label: "Includes", icon: HiOutlineUserGroup },
+  {
+    key: "timeline",
+    label: "Timeline",
+    icon: "/images/services/timeline-icon-pricing.svg",
+  },
+  {
+    key: "bestFor",
+    label: "For",
+    icon: "/images/services/you-get-icon-pricing.svg",
+  },
+  {
+    key: "includes",
+    label: "Includes",
+    icon: "/images/services/best-for-icon-pricing.svg",
+  },
 ];
 
 export const shopifyPricingPlans = [
@@ -3508,9 +3543,21 @@ export const googleAdsChecks = [
 ];
 
 export const googleAdsPricingDetails = [
-  { key: "adSpend", label: "Ad spend", icon: HiOutlineClock },
-  { key: "bestFor", label: "For", icon: HiOutlineDocumentText },
-  { key: "includes", label: "Includes", icon: HiOutlineUserGroup },
+  {
+    key: "adSpend",
+    label: "Ad spend",
+    icon: "/images/services/timeline-icon-pricing.svg",
+  },
+  {
+    key: "bestFor",
+    label: "For",
+    icon: "/images/services/you-get-icon-pricing.svg",
+  },
+  {
+    key: "includes",
+    label: "Includes",
+    icon: "/images/services/best-for-icon-pricing.svg",
+  },
 ];
 
 export const googleAdsPricingPlans = [
@@ -4424,9 +4471,21 @@ export const paidMediaPages = [
 ];
 
 export const paidMediaPricingDetails = [
-  { key: "timeline", label: "Timeline", icon: HiOutlineClock },
-  { key: "bestFor", label: "Best for", icon: HiOutlineDocumentText },
-  { key: "includes", label: "Includes", icon: HiOutlineUserGroup },
+  {
+    key: "timeline",
+    label: "Timeline",
+    icon: "/images/services/timeline-icon-pricing.svg",
+  },
+  {
+    key: "bestFor",
+    label: "Best for",
+    icon: "/images/services/you-get-icon-pricing.svg",
+  },
+  {
+    key: "includes",
+    label: "Includes",
+    icon: "/images/services/best-for-icon-pricing.svg",
+  },
 ];
 
 export const paidMediaPricingPlans = [
@@ -4532,7 +4591,9 @@ export const brandingNeeds = [
 export const brandingProcess = [
   {
     id: "positioning",
-    icon: HiOutlineMapPin,
+    icon: "/images/services/positioning-icon-branding-process.svg",
+    iconWidth: 38,
+    iconHeight: 54,
     title: "Positioning",
     description:
       "We agree who you’re for, what makes you different and how you should sound.",
@@ -4540,7 +4601,9 @@ export const brandingProcess = [
   },
   {
     id: "direction",
-    icon: HiOutlineSignal,
+    icon: "/images/services/direction-icon-branding-process.svg",
+    iconWidth: 35,
+    iconHeight: 44,
     title: "Direction",
     description:
       "You see one or two clear directions and approve one before we go further.",
@@ -4548,7 +4611,9 @@ export const brandingProcess = [
   },
   {
     id: "system",
-    icon: HiOutlineWrenchScrewdriver,
+    icon: "/images/services/system-icon-branding-process.svg",
+    iconWidth: 44,
+    iconHeight: 44,
     title: "The system",
     description:
       "Logo, colour, type, imagery, tone of voice and guidelines, built to work together.",
@@ -4556,7 +4621,9 @@ export const brandingProcess = [
   },
   {
     id: "rollout",
-    icon: HiOutlineBookOpen,
+    icon: "/images/services/rollout-icon-branding-process.svg",
+    iconWidth: 47,
+    iconHeight: 53,
     title: "Rollout",
     description:
       "We apply it to your website, socials and key documents so it’s consistent from day one.",
@@ -4693,7 +4760,9 @@ export const brandingIdentityItems = [
 export const brandingRollout = [
   {
     id: "guidelines",
-    icon: HiOutlineNewspaper,
+    icon: "/images/services/guidelines-icon-branding-rollout.svg",
+    iconWidth: 38,
+    iconHeight: 44,
     title: "Guidelines",
     description:
       "A PDF & a web page: logo use, type, colour, imagery, tone, dos and don’ts.",
@@ -4701,7 +4770,9 @@ export const brandingRollout = [
   },
   {
     id: "website-product",
-    icon: HiOutlineComputerDesktop,
+    icon: "/images/services/website-icon-branding-rollout.svg",
+    iconWidth: 39,
+    iconHeight: 38,
     title: "Website and product",
     description:
       "The identity applied to your site, store or app, built by the same team.",
@@ -4709,7 +4780,9 @@ export const brandingRollout = [
   },
   {
     id: "documents-decks",
-    icon: HiOutlineDocumentDuplicate,
+    icon: "/images/services/documents-icon-branding-rollout.svg",
+    iconWidth: 33,
+    iconHeight: 37,
     title: "Documents and decks",
     description:
       "Proposal, letterhead and presentation templates the team will use.",
@@ -4717,7 +4790,9 @@ export const brandingRollout = [
   },
   {
     id: "files",
-    icon: HiOutlineFolder,
+    icon: "/images/services/files-icon-branding-rollout.svg",
+    iconWidth: 33,
+    iconHeight: 37,
     title: "Files",
     description:
       "SVG, PNG and PDF logos, font files or licences, colour swatches, templates.",
@@ -4725,14 +4800,18 @@ export const brandingRollout = [
   },
   {
     id: "social-email",
-    icon: HiOutlineEnvelopeOpen,
+    icon: "/images/services/social-email-icon-branding-rollout.svg",
+    iconWidth: 39,
+    iconHeight: 32,
     title: "Social and email",
     description: "Profile assets, post templates and an email signature.",
     className: "top-[213px] right-[50px]",
   },
   {
     id: "print-signage",
-    icon: HiOutlinePrinter,
+    icon: "/images/services/print-icon-branding-rollout.svg",
+    iconWidth: 36,
+    iconHeight: 36,
     title: "Print and signage",
     description:
       "Business cards, brochures, packaging and signage artwork where you need it.",
@@ -4976,6 +5055,9 @@ export const customAppScopingNeeds = [
 export const customAppBuildSteps = [
   {
     id: "discovery",
+    icon: "/images/services/discovery-icon-custom-app-build-steps.svg",
+    iconWidth: 50,
+    iconHeight: 51,
     week: "Week 1",
     title: "Discovery",
     description:
@@ -4984,6 +5066,9 @@ export const customAppBuildSteps = [
   },
   {
     id: "ux-prototype",
+    icon: "/images/services/prototype-icon-custom-app-build-steps.svg",
+    iconWidth: 71,
+    iconHeight: 51,
     week: "Week 1 to 2",
     title: "UX & prototype",
     description:
@@ -4992,6 +5077,9 @@ export const customAppBuildSteps = [
   },
   {
     id: "architecture",
+    icon: "/images/services/architecture-icon-custom-app-build-steps.svg",
+    iconWidth: 51,
+    iconHeight: 51,
     week: "Week 2",
     title: "Architecture",
     description:
@@ -5000,6 +5088,9 @@ export const customAppBuildSteps = [
   },
   {
     id: "build-test",
+    icon: "/images/services/build-test-icon-custom-app-build-steps.svg",
+    iconWidth: 49,
+    iconHeight: 51,
     week: "Weeks 6",
     title: "Build & test",
     description:
@@ -5142,7 +5233,9 @@ export const wordpressCaseStudies = [
 export const customAppSolutions = [
   {
     id: "customer-portals",
-    icon: HiOutlineIdentification,
+    icon: "/images/services/portals-icon-custom-app-solutions.svg",
+    iconWidth: 27,
+    iconHeight: 27,
     iconBgClassName: "bg-dark-pink",
     title: "Customer portals",
     description:
@@ -5153,7 +5246,9 @@ export const customAppSolutions = [
   },
   {
     id: "internal-tools",
-    icon: HiOutlineCog6Tooth,
+    icon: "/images/services/internal-tools-icon-custom-app-solutions.svg",
+    iconWidth: 33,
+    iconHeight: 33,
     iconBgClassName: "bg-blue",
     title: "Internal tools",
     description:
@@ -5164,7 +5259,9 @@ export const customAppSolutions = [
   },
   {
     id: "dashboards-reporting",
-    icon: HiOutlineDocumentChartBar,
+    icon: "/images/services/dashboards-icon-custom-app-solutions.svg",
+    iconWidth: 29,
+    iconHeight: 31,
     iconBgClassName: "bg-orange",
     title: "Dashboards & reporting",
     description:
@@ -5175,7 +5272,9 @@ export const customAppSolutions = [
   },
   {
     id: "saas-products",
-    icon: HiOutlineCloud,
+    icon: "/images/services/saas-icon-custom-app-solutions.svg",
+    iconWidth: 32,
+    iconHeight: 23,
     iconBgClassName: "bg-dark-pink",
     title: "SaaS & digital products",
     description:
@@ -5186,7 +5285,9 @@ export const customAppSolutions = [
   },
   {
     id: "marketplaces",
-    icon: HiOutlineShoppingCart,
+    icon: "/images/services/marketplaces-icon-custom-app-solutions.svg",
+    iconWidth: 27,
+    iconHeight: 31,
     iconBgClassName: "bg-blue",
     title: "Marketplaces & platforms",
     description:
@@ -5197,7 +5298,9 @@ export const customAppSolutions = [
   },
   {
     id: "apis-integrations",
-    icon: LuPlug,
+    icon: "/images/services/apis-icon-custom-app-solutions.svg",
+    iconWidth: 31,
+    iconHeight: 30,
     iconBgClassName: "bg-orange",
     title: "APIs & integrations",
     description:

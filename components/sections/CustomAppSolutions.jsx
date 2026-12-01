@@ -38,7 +38,15 @@ const CustomAppSolutions = () => {
           <div className="mt-[70px] flex items-stretch justify-between gap-[45px] max-sm:mt-[30px] max-sm:flex-col max-sm:gap-[16px]">
             <ul className="flex w-[554px] shrink-0 flex-col gap-[15px] max-sm:order-2 max-sm:w-full max-sm:gap-[10px]">
               {customAppSolutions.map(
-                ({ id, icon: Icon, iconBgClassName, title, description }) => {
+                ({
+                  id,
+                  icon,
+                  iconWidth,
+                  iconHeight,
+                  iconBgClassName,
+                  title,
+                  description,
+                }) => {
                   const isActive = id === activeId;
 
                   return (
@@ -53,7 +61,13 @@ const CustomAppSolutions = () => {
                         <span
                           className={`flex size-[56px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[44px] ${iconBgClassName}`}
                         >
-                          <Icon size={30} className="max-sm:size-[22px]" />
+                          <Image
+                            src={icon}
+                            alt=""
+                            width={iconWidth}
+                            height={iconHeight}
+                            className="shrink-0 max-sm:scale-[0.75]"
+                          />
                         </span>
 
                         <span className="flex min-h-[50px] flex-1 flex-col justify-center max-sm:min-h-[44px]">

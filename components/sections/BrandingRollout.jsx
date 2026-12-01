@@ -8,9 +8,22 @@ import SectionHeading from "../ui/SectionHeading";
 const cardClassName =
   "flex flex-col items-start rounded-[15px] bg-white p-[25px] shadow-[16px_16px_124px_0px_#00000012]";
 
-const RolloutCardBody = ({ icon: Icon, title, description }) => (
+const RolloutCardBody = ({
+  icon,
+  iconWidth,
+  iconHeight,
+  title,
+  description,
+}) => (
   <>
-    <Icon size={28} className="text-blue/70 shrink-0 max-sm:size-[24px]" />
+    <Image
+      src={icon}
+      alt=""
+      width={iconWidth}
+      height={iconHeight}
+      draggable={false}
+      className="h-[32px] w-auto shrink-0 max-sm:h-[28px]"
+    />
 
     <h3 className="mt-[15px] text-[22px] leading-[28px] font-bold tracking-[-0.05em] text-black max-sm:mt-[12px] max-sm:text-[20px] max-sm:leading-[25px]">
       {title}

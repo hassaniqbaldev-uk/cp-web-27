@@ -817,17 +817,20 @@ export const workReviewProject = {
   href: "https://example.com",
 };
 
+// Placeholder review for the Casa Botanica project until the client's own
+// words and photo are in. No photo yet, so the card shows the initials.
 export const workReviewTestimonial = {
-  id: "loop",
-  avatar: "/images/home/loop-testimonials-avatar.png",
-  logo: "/images/home/loop-testimonials-logo.png",
-  logoAlt: "Loop",
-  logoWidth: 192,
-  logoHeight: 93,
+  id: "casa-botanica-review",
+  avatar: null,
+  initials: "CB",
+  logo: "/images/home/casabotanica-logo-dark.png",
+  logoAlt: "Casa Botanica",
+  logoWidth: 567,
+  logoHeight: 121,
   quote:
-    "CreativePixels did an incredible job helping us to create branding material from scratch. They were extremely flexible, and exceeded our expectations.",
-  name: "Alex",
-  role: "Loop, Founder",
+    "CreativePixels rebuilt our website around how guests actually book. The new booking system and tracked Google Ads mean we can finally see where our enquiries come from.",
+  name: "Scott Burkhardt",
+  role: "Boutique villas, Panama",
   rating: 5,
 };
 
@@ -4650,15 +4653,15 @@ export const brandingCaseStudies = [
     href: "/work/loop",
   },
   {
-    id: "project-2",
+    id: "little-astro",
     image: "/images/services/project-2-branding-case-study.png",
     imageWidth: 1121,
     imageHeight: 766,
     imageAlt: "Brand identity project",
     accent: "#62DCC3",
-    title: "What we did and where it was rolled out.",
+    title: "Little Astro",
     description:
-      "A clear, consistent look across the driving school’s website, local area pages and printed materials.",
+      "Brand material created from scratch, from the identity to print and social templates, so everything looks like one business.",
     quote: {
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
@@ -4667,15 +4670,15 @@ export const brandingCaseStudies = [
     href: "/work",
   },
   {
-    id: "project-3",
+    id: "drive-uk",
     image: "/images/services/project-3-branding-case-study.png",
     imageWidth: 1121,
     imageHeight: 766,
     imageAlt: "Brand identity project",
     accent: "#62DCC3",
-    title: "What we did and where it was rolled out.",
+    title: "Drive UK",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+      "A clear, consistent look across the driving school’s website, local area pages and printed materials.",
     quote: {
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",

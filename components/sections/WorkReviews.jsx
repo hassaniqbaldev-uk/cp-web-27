@@ -94,13 +94,22 @@ const WorkReviews = ({
             <div className="flex w-[370px] shrink-0 flex-col items-stretch max-sm:w-full">
               <figure className="h-full rounded-[20px] bg-white p-[30px] max-sm:p-[24px]">
                 <div className="flex items-center justify-between gap-[20px]">
-                  <Image
-                    src={review.avatar}
-                    alt=""
-                    width={265}
-                    height={265}
-                    className="size-[50px] shrink-0 rounded-full object-cover"
-                  />
+                  {review.avatar ? (
+                    <Image
+                      src={review.avatar}
+                      alt=""
+                      width={265}
+                      height={265}
+                      className="size-[50px] shrink-0 rounded-full object-cover"
+                    />
+                  ) : (
+                    <span
+                      aria-hidden="true"
+                      className="bg-blue flex size-[50px] shrink-0 items-center justify-center rounded-full text-[18px] font-bold tracking-[-0.04em] text-white"
+                    >
+                      {review.initials}
+                    </span>
+                  )}
 
                   <span className="border-grey flex shrink-0 items-center rounded-full border px-[20px] py-[10px]">
                     <Image

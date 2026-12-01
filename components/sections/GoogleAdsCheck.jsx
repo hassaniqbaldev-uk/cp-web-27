@@ -65,7 +65,7 @@ const GoogleAdsCheck = () => {
                       Ad
                     </span>
 
-                    <span className="mt-[10px] text-[16px] leading-[20px] font-bold tracking-[-0.03em] whitespace-nowrap text-black max-sm:whitespace-normal">
+                    <span className="mt-[10px] text-[16px] leading-[20px] font-bold tracking-[-0.03em] whitespace-normal text-black">
                       Emergency Plumber Near You | Fixed Prices
                     </span>
 

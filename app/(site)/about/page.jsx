@@ -1,5 +1,4 @@
 import AboutBehaviours from "@/components/sections/AboutBehaviours";
-import BookCall from "@/components/sections/BookCall";
 import AboutHero from "@/components/sections/AboutHero";
 import AboutJourney from "@/components/sections/AboutJourney";
 import AboutReach from "@/components/sections/AboutReach";

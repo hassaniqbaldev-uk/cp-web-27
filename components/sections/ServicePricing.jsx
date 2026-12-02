@@ -68,7 +68,7 @@ const ServicePricing = ({
             </h3>
 
             {badge && (
-              <span className="bg-blue rounded-full px-[15px] py-[5px] text-[16px] leading-[27px] font-bold tracking-[-0.07em] text-white max-sm:px-[12px] max-sm:py-[3px] max-sm:text-[14px]">
+              <span className="bg-blue shrink-0 rounded-full px-[15px] py-[5px] text-[16px] leading-[27px] font-bold tracking-[-0.07em] whitespace-nowrap text-white max-sm:px-[12px] max-sm:py-[3px] max-sm:text-[14px]">
                 {badge}
               </span>
             )}

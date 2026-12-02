@@ -11,18 +11,18 @@ const arrowHeadClassName =
 // connect to the right, right-column cards connect back to the left.
 const Connector = ({ toRight }) =>
   toRight ? (
-    <span className="pointer-events-none absolute top-[45px] left-full h-[60px] w-[410px] rounded-tr-[20px] border-t border-r border-black max-sm:hidden">
+    <span className="pointer-events-none absolute top-[45px] left-full h-[60px] w-[410px] rounded-tr-[20px] border-t border-r border-black max-xl:hidden">
       <span className={`${arrowHeadClassName} -right-[5px]`} />
     </span>
   ) : (
-    <span className="pointer-events-none absolute top-[210px] right-full h-[55px] w-[400px] rounded-tl-[20px] border-t border-l border-black max-sm:hidden">
+    <span className="pointer-events-none absolute top-[210px] right-full h-[55px] w-[400px] rounded-tl-[20px] border-t border-l border-black max-xl:hidden">
       <span className={`${arrowHeadClassName} -left-[5px]`} />
     </span>
   );
 
-// Phones: a straight line from one card down into the next.
+// Tablets and phones: a straight line from one card down into the next.
 const PhoneConnector = () => (
-  <span className="pointer-events-none absolute top-full left-1/2 hidden h-[34px] w-px bg-black max-sm:block">
+  <span className="pointer-events-none absolute top-full left-1/2 hidden h-[34px] w-px bg-black max-xl:block">
     <span className={`${arrowHeadClassName} -left-[4px]`} />
   </span>
 );
@@ -41,7 +41,7 @@ const CustomAppBuildSteps = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -53,7 +53,7 @@ const CustomAppBuildSteps = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <ol className="mt-[55px] grid grid-cols-2 gap-x-[100px] max-sm:mt-[30px] max-sm:grid-cols-1 max-sm:gap-y-[40px]">
+          <ol className="mt-[55px] grid grid-cols-2 gap-x-[100px] max-xl:mx-auto max-xl:max-w-[640px] max-xl:grid-cols-1 max-xl:gap-y-[40px] max-sm:mt-[30px]">
             {customAppBuildSteps.map(
               (
                 {
@@ -74,8 +74,8 @@ const CustomAppBuildSteps = () => {
                 return (
                   <li
                     key={id}
-                    className={`relative flex h-[270px] items-stretch gap-[40px] rounded-[20px] bg-white p-[20px] pr-[40px] shadow-[16px_16px_124px_0px_#00000021] max-sm:h-auto max-sm:gap-[18px] max-sm:p-[14px] max-sm:pr-[20px] ${
-                      isLeft ? "" : "mt-[110px] max-sm:mt-0"
+                    className={`relative flex h-[270px] items-stretch gap-[40px] rounded-[20px] bg-white p-[20px] pr-[40px] shadow-[16px_16px_124px_0px_#00000021] max-xl:h-auto max-xl:min-h-[230px] max-sm:min-h-0 max-sm:gap-[18px] max-sm:p-[14px] max-sm:pr-[20px] ${
+                      isLeft ? "" : "mt-[110px] max-xl:mt-0"
                     }`}
                   >
                     <span

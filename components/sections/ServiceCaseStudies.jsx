@@ -41,15 +41,15 @@ const ServiceCaseStudies = ({
           />
         )}
 
-        <Container className="relative z-10 max-sm:px-[20px]">
-          <div className="relative flex justify-center text-center max-sm:flex-col max-sm:items-center max-sm:gap-[24px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="relative flex justify-center text-center max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-sm:gap-[24px]">
             <SectionHeading
               title={title}
-              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
+              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
             />
 
             {showProjectsLink && (
-              <div className="absolute top-[-70px] right-[300px] max-sm:static">
+              <div className="absolute top-[-70px] right-[300px] max-xl:static">
                 <CircularTextButton
                   href="/work"
                   image="/images/home/circular-text-projects.png"
@@ -77,9 +77,9 @@ const ServiceCaseStudies = ({
           slidesPerView={1}
           rewind
           autoplay={{ delay: 4000, disableOnInteraction: false }}
-          // Autoplay is for phones only; desktop keeps the manual slider.
+          // Autoplay is for tablets and phones; desktop keeps the manual slider.
           onSwiper={(swiper) => {
-            if (!window.matchMedia("(max-width: 479.98px)").matches) {
+            if (!window.matchMedia("(max-width: 1279.98px)").matches) {
               swiper.autoplay.stop();
             }
           }}
@@ -98,7 +98,7 @@ const ServiceCaseStudies = ({
             }),
             "--swiper-pagination-bottom": "20px",
           }}
-          className={`overflow-visible! pt-[60px]! pb-[100px]! max-sm:pt-[30px]! max-sm:pb-[70px]! ${
+          className={`overflow-visible! pt-[60px]! pb-[100px]! max-xl:pt-[50px]! max-sm:pt-[30px]! max-sm:pb-[70px]! ${
             outlinedDots
               ? "[&_.swiper-pagination-bullet]:border [&_.swiper-pagination-bullet]:border-black"
               : ""
@@ -116,9 +116,12 @@ const ServiceCaseStudies = ({
               ctaLabel,
               href,
             }) => (
-              <SwiperSlide key={projectId} className="h-auto! px-[20px]">
-                <div className="mx-auto flex h-full max-w-[1200px] items-center gap-[60px] rounded-[20px] bg-white p-[45px] shadow-[16px_16px_150px_0px_#00000017] max-sm:flex-col max-sm:items-stretch max-sm:gap-[20px] max-sm:p-[16px]">
-                  <div className="bg-grey/60 relative h-[380px] w-[560px] shrink-0 overflow-hidden rounded-[20px] max-sm:h-[220px] max-sm:w-full max-sm:rounded-[14px]">
+              <SwiperSlide
+                key={projectId}
+                className="h-auto! px-[20px] max-xl:px-[40px] max-sm:px-[20px]"
+              >
+                <div className="mx-auto flex h-full max-w-[1200px] items-center gap-[60px] rounded-[20px] bg-white p-[45px] shadow-[16px_16px_150px_0px_#00000017] max-xl:flex-col max-xl:items-stretch max-xl:gap-[30px] max-xl:p-[30px] max-sm:gap-[20px] max-sm:p-[16px]">
+                  <div className="bg-grey/60 relative h-[380px] w-[560px] shrink-0 overflow-hidden rounded-[20px] max-xl:w-full max-sm:h-[220px] max-sm:rounded-[14px]">
                     {image && (
                       <Image
                         src={image}
@@ -130,7 +133,7 @@ const ServiceCaseStudies = ({
                     )}
                   </div>
 
-                  <div className="flex w-[470px] flex-col items-start max-sm:w-full max-sm:px-[4px] max-sm:pb-[8px]">
+                  <div className="flex w-[470px] flex-col items-start max-xl:w-full max-xl:px-[10px] max-xl:pb-[10px] max-sm:px-[4px] max-sm:pb-[8px]">
                     <ul className="flex flex-wrap items-center gap-[10px] max-sm:gap-[8px]">
                       {tags.map((tag) => (
                         <li

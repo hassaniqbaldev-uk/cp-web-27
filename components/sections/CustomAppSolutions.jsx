@@ -23,7 +23,7 @@ const CustomAppSolutions = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -32,11 +32,11 @@ const CustomAppSolutions = () => {
                 <span className="text-black/50">and tools we build</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[28px] max-sm:leading-[32px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[28px] max-sm:leading-[32px]"
           />
 
-          <div className="mt-[70px] flex items-stretch justify-between gap-[45px] max-sm:mt-[30px] max-sm:flex-col max-sm:gap-[16px]">
-            <ul className="flex w-[554px] shrink-0 flex-col gap-[15px] max-sm:order-2 max-sm:w-full max-sm:gap-[10px]">
+          <div className="mt-[70px] flex items-stretch justify-between gap-[45px] max-xl:mt-[50px] max-xl:flex-col max-xl:gap-[20px] max-sm:mt-[30px] max-sm:gap-[16px]">
+            <ul className="flex w-[554px] shrink-0 flex-col gap-[15px] max-xl:order-2 max-xl:w-full max-sm:gap-[10px]">
               {customAppSolutions.map(
                 ({
                   id,
@@ -93,7 +93,7 @@ const CustomAppSolutions = () => {
                       </button>
 
                       <span
-                        className={`absolute top-1/2 -right-[20px] size-[27px] -translate-y-1/2 bg-white transition-opacity duration-500 [clip-path:polygon(0_0,100%_50%,0_100%)] max-sm:hidden ${
+                        className={`absolute top-1/2 -right-[20px] size-[27px] -translate-y-1/2 bg-white transition-opacity duration-500 [clip-path:polygon(0_0,100%_50%,0_100%)] max-xl:hidden ${
                           isActive ? "opacity-100" : "opacity-0"
                         }`}
                       />
@@ -103,7 +103,7 @@ const CustomAppSolutions = () => {
               )}
             </ul>
 
-            <div className="bg-grey relative w-[600px] overflow-hidden rounded-[20px] max-sm:order-1 max-sm:h-[260px] max-sm:w-full">
+            <div className="bg-grey relative w-[600px] overflow-hidden rounded-[20px] max-xl:order-1 max-xl:h-[460px] max-xl:w-full max-sm:h-[260px]">
               {customAppSolutions.map(
                 ({ id, title, image, imageWidth, imageHeight }) =>
                   image && (

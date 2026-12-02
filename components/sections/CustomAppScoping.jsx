@@ -10,12 +10,12 @@ const CustomAppScoping = () => {
     <>
       <Section
         id="custom-app-scoping"
-        className="relative overflow-hidden py-[130px] max-sm:pt-[80px] max-sm:pb-0"
+        className="relative overflow-hidden py-[130px] max-xl:pt-[120px] max-xl:pb-0 max-sm:pt-[80px]"
       >
-        <Container className="relative max-sm:px-[20px]">
-          <div className="flex w-[525px] shrink-0 flex-col items-start max-sm:w-full max-sm:items-center">
+        <Container className="relative max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex w-[525px] shrink-0 flex-col items-start max-xl:w-full max-xl:items-center">
             <SectionHeading
-              className="max-sm:text-center"
+              className="max-xl:text-center"
               label="Scoping"
               title={
                 <>
@@ -27,7 +27,7 @@ const CustomAppScoping = () => {
               titleClassName="text-[65px] mt-[10px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
             />
 
-            <div className="bg-grey/50 mt-[30px] w-full rounded-[20px] p-[40px] max-sm:p-[24px]">
+            <div className="bg-grey/50 mt-[30px] w-full rounded-[20px] p-[40px] max-xl:max-w-[640px] max-sm:p-[24px]">
               <p className="text-[25px] font-bold tracking-[-0.07em] text-black max-sm:text-[22px] max-sm:leading-[26px]">
                 To estimate your first phase, we just need:
               </p>
@@ -61,11 +61,11 @@ const CustomAppScoping = () => {
             mockupHeight={960}
             src="/images/services/hassan-video-cutom-app-scoping.mp4"
             poster="/images/services/hassan-video-thumbnail-cutom-app-scoping.png"
-            screenClassName="top-[23px] left-[291px] h-[769px] w-[356px] max-sm:top-[2.4%] max-sm:left-[35.9%] max-sm:h-[80.1%] max-sm:w-[43.9%] max-sm:rounded-[14px]"
-            className="absolute! top-[-30px] right-0 w-[811px] max-sm:relative! max-sm:top-0 max-sm:mt-[30px] max-sm:-ml-[16%] max-sm:w-[115%]"
+            screenClassName="top-[23px] left-[291px] h-[769px] w-[356px] max-xl:top-[2.4%] max-xl:left-[35.9%] max-xl:h-[80.1%] max-xl:w-[43.9%] max-sm:rounded-[14px]"
+            className="absolute! top-[-30px] right-0 w-[811px] max-xl:relative! max-xl:top-0 max-xl:mt-[40px] max-xl:ml-[calc(50%-405px)] max-xl:w-[700px] max-xl:max-w-none max-sm:mt-[30px] max-sm:-ml-[16%] max-sm:w-[115%]"
           />
 
-          <span className="pointer-events-none absolute right-[27px] bottom-[-130px] z-10 h-[151px] w-[650px] bg-[linear-gradient(0deg,#FFFCFC_0%,rgba(255,252,252,0)_100%)] max-sm:right-0 max-sm:bottom-0 max-sm:h-[120px] max-sm:w-full" />
+          <span className="pointer-events-none absolute right-[27px] bottom-[-130px] z-10 h-[151px] w-[650px] bg-[linear-gradient(0deg,#FFFCFC_0%,rgba(255,252,252,0)_100%)] max-xl:right-0 max-xl:bottom-0 max-xl:w-full max-sm:h-[120px]" />
         </Container>
       </Section>
     </>

@@ -56,7 +56,7 @@ const ServicePricing = ({
         }`}
       >
         <div
-          className={`flex h-[250px] flex-col justify-between rounded-[15px] p-[30px] max-sm:h-auto max-sm:gap-[36px] max-sm:p-[22px] ${
+          className={`flex h-[250px] flex-col justify-between rounded-[15px] p-[30px] max-xl:h-auto max-xl:gap-[40px] max-sm:gap-[36px] max-sm:p-[22px] ${
             featured
               ? "bg-[linear-gradient(135deg,#FFFFFF_45%,var(--color-blue)_100%)]"
               : "bg-grey/60"
@@ -84,7 +84,7 @@ const ServicePricing = ({
             <p className="text-[65px] leading-[70px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-black max-sm:text-[50px] max-sm:leading-[56px]">
               {price}
               {suffix && (
-                <span className="ml-[5px] inline-block text-[16px] leading-[20px] font-medium tracking-[-0.02em] whitespace-pre">
+                <span className="ml-[5px] inline-block text-[16px] leading-[20px] font-medium tracking-[-0.02em] whitespace-pre sm:max-lg:mt-[4px] sm:max-lg:ml-0 sm:max-lg:block">
                   {suffix}
                 </span>
               )}
@@ -168,18 +168,18 @@ const ServicePricing = ({
         )}
 
         <Container
-          className={`max-sm:px-[20px] ${background ? "relative z-10" : ""}`}
+          className={`max-xl:px-[40px] max-sm:px-[20px] ${background ? "relative z-10" : ""}`}
         >
           <SectionHeading
             className="text-center"
             title={title}
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
             subtitle={subtitle}
             subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
           <ul
-            className={`mt-[60px] grid gap-[30px] max-sm:hidden ${
+            className={`mt-[60px] grid gap-[30px] max-xl:hidden ${
               plans.length === 2 ? "grid-cols-2" : "grid-cols-3"
             }`}
           >
@@ -188,8 +188,8 @@ const ServicePricing = ({
             ))}
           </ul>
 
-          {/* Phones: one plan at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two plans at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
 

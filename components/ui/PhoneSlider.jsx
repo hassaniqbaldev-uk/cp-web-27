@@ -6,7 +6,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/pagination";
 
-// One card at a time with dots, for phone layouts. Takes already-rendered
+// One card at a time with dots on phones, two on tablets (sections show it
+// below xl when they use it there). Takes already-rendered
 // cards as children, so server sections can use it without passing data in.
 const PhoneSlider = ({ children, className = "" }) => {
   return (
@@ -17,6 +18,7 @@ const PhoneSlider = ({ children, className = "" }) => {
         rewind
         autoplay={{ delay: 4000, disableOnInteraction: false }}
         spaceBetween={16}
+        breakpoints={{ 480: { slidesPerView: 2, spaceBetween: 20 } }}
         pagination={{ clickable: true }}
         style={{
           "--swiper-pagination-color": "#1A1A1A",

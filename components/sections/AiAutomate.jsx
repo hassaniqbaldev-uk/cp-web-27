@@ -5,11 +5,11 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const cards = aiAutomate.map(({ id, title, description }, index) => (
   <div
     key={id}
-    className="flex min-h-[554px] w-full flex-col items-center rounded-full bg-white px-[30px] pt-[46px] pb-[80px] text-center max-sm:min-h-[440px] max-sm:w-[240px] max-sm:px-[22px] max-sm:pt-[30px] max-sm:pb-[50px]"
+    className="flex min-h-[554px] w-full flex-col items-center rounded-full bg-white px-[30px] pt-[46px] pb-[80px] text-center max-xl:w-[280px] max-sm:min-h-[440px] max-sm:w-[240px] max-sm:px-[22px] max-sm:pt-[30px] max-sm:pb-[50px]"
   >
     <span className="bg-orange/10 text-orange flex size-[185px] shrink-0 items-center justify-center rounded-full text-[85px] leading-[85px] font-bold tracking-[-0.06em] max-sm:size-[140px] max-sm:text-[64px] max-sm:leading-[64px]">
       {String(index + 1).padStart(2, "0")}
@@ -40,14 +40,14 @@ const AiAutomate = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title="What we automate"
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <ul className="mt-[55px] grid grid-cols-4 gap-[30px] max-sm:hidden">
+          <ul className="mt-[55px] grid grid-cols-4 gap-[30px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key} className="flex">
                 {card}
@@ -57,7 +57,7 @@ const AiAutomate = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[30px] hidden max-sm:block"
+            className="mt-[50px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[30px]"
             trackClassName="flex w-max items-stretch"
             slideClassName="flex shrink-0 pr-[16px]"
           >

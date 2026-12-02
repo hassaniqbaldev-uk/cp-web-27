@@ -52,7 +52,7 @@ const AiAutomation = () => {
         id="ai-faqs"
         title={
           <>
-            AI and <br className="max-sm:hidden" />
+            AI and <br className="max-xl:hidden" />
             automation <br />
             <span className="text-black/50">FAQs</span>
           </>
@@ -64,9 +64,9 @@ const AiAutomation = () => {
         cta={
           <ServiceFooterCta
             title={
-              <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] whitespace-nowrap text-transparent max-sm:mx-auto">
+              <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] whitespace-nowrap text-transparent max-xl:mx-auto">
                 <span className="text-white">
-                  Describe <br />
+                  Describe <br className="sm:max-xl:hidden" />
                   the
                 </span>{" "}
                 manual <br />

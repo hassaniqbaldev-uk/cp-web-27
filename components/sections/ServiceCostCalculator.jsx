@@ -48,7 +48,7 @@ const ServiceCostCalculator = ({ id, hoursLabel, note }) => {
   return (
     <>
       <Section id={id} className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -60,7 +60,7 @@ const ServiceCostCalculator = ({ id, hoursLabel, note }) => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
-          <div className="mx-auto mt-[60px] flex items-stretch justify-between gap-[45px] rounded-[20px] bg-white p-[45px] shadow-[16px_16px_124px_0px_#0000001C] max-sm:mt-[30px] max-sm:flex-col max-sm:gap-[28px] max-sm:p-[16px] max-sm:pt-[24px]">
+          <div className="mx-auto mt-[60px] flex items-stretch justify-between gap-[45px] rounded-[20px] bg-white p-[45px] shadow-[16px_16px_124px_0px_#0000001C] max-xl:mt-[50px] max-xl:flex-col max-xl:gap-[40px] max-sm:mt-[30px] max-sm:gap-[28px] max-sm:p-[16px] max-sm:pt-[24px]">
             <div className="flex flex-1 flex-col justify-center gap-[30px] max-sm:gap-[24px] max-sm:px-[4px]">
               {calculatorFields.map(({ id: fieldId, label, min, max }) => {
                 const value = values[fieldId];
@@ -103,7 +103,7 @@ const ServiceCostCalculator = ({ id, hoursLabel, note }) => {
               })}
             </div>
 
-            <div className="flex w-[430px] shrink-0 flex-col items-start rounded-[20px] bg-[linear-gradient(124.35deg,#3078FF_2.03%,#AFCBFF_100%)] p-[45px] max-sm:w-full max-sm:p-[24px]">
+            <div className="flex w-[430px] shrink-0 flex-col items-start rounded-[20px] bg-[linear-gradient(124.35deg,#3078FF_2.03%,#AFCBFF_100%)] p-[45px] max-xl:w-full max-sm:p-[24px]">
               <p className="text-[18px] tracking-[-0.02em] text-white max-sm:text-[16px]">
                 That&apos;s about
               </p>

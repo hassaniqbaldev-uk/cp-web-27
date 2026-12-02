@@ -10,10 +10,10 @@ const AiNeeds = () => {
     ({ id, icon: Icon, title, description, cta, featured }) => (
       <div
         key={id}
-        className={`flex w-[380px] flex-col items-start rounded-[20px] p-[30px] max-sm:h-full max-sm:min-h-0 max-sm:w-full max-sm:p-[22px] ${
+        className={`flex w-[380px] flex-col items-start rounded-[20px] p-[30px] max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[22px] ${
           featured
             ? "bg-blue min-h-[402px] text-white"
-            : "bg-grey/60 mt-[60px] min-h-[376px] text-black max-sm:mt-0"
+            : "bg-grey/60 mt-[60px] min-h-[376px] text-black max-xl:mt-0"
         }`}
       >
         <span className="flex size-[76px] shrink-0 items-center justify-center rounded-full bg-white text-black max-sm:size-[60px]">
@@ -49,27 +49,27 @@ const AiNeeds = () => {
   return (
     <>
       <Section id="ai-needs" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                Workflow, AI agent or connected <br className="max-sm:hidden" />
+                Workflow, AI agent or connected <br className="max-xl:hidden" />
                 systems:{" "}
                 <span className="text-black/50">what do you need?</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[34px] max-sm:leading-[36px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[34px] max-sm:leading-[36px]"
           />
 
-          <ul className="mt-[55px] flex items-start justify-between max-sm:hidden">
+          <ul className="mt-[55px] flex items-start justify-between max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key}>{card}</li>
             ))}
           </ul>
 
-          {/* Phones: one card at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two cards at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
 

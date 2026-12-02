@@ -29,18 +29,18 @@ const AiResult = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={<>One workflow, start to finish</>}
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[28px] max-sm:leading-[30px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[28px] max-sm:leading-[30px]"
           />
 
-          <div className="mt-[55px] flex items-stretch justify-between rounded-[30px] bg-white p-[40px] shadow-[16px_16px_124px_0px_#00000017] max-sm:mt-[30px] max-sm:flex-col max-sm:gap-[24px] max-sm:rounded-[20px] max-sm:p-[16px]">
+          <div className="mt-[55px] flex items-stretch justify-between rounded-[30px] bg-white p-[40px] shadow-[16px_16px_124px_0px_#00000017] max-xl:mt-[50px] max-xl:flex-col max-xl:gap-[40px] max-sm:mt-[30px] max-sm:gap-[24px] max-sm:rounded-[20px] max-sm:p-[16px]">
             <Tabs.Root
               value={activeId}
               onValueChange={setActiveId}
-              className="w-[592px] max-sm:w-full"
+              className="w-[592px] max-xl:w-full"
             >
               <div className="flex items-center gap-[25px] max-sm:flex-col max-sm:gap-[10px]">
                 <Tabs.List
@@ -78,7 +78,7 @@ const AiResult = () => {
                   {steps.map(({ id: stepId, icon: Icon, title, text }) => (
                     <div
                       key={stepId}
-                      className="bg-grey/60 flex h-[119px] items-center gap-[20px] rounded-[20px] px-[25px] max-sm:h-auto max-sm:flex-col max-sm:items-start max-sm:gap-[10px] max-sm:rounded-[14px] max-sm:p-[14px]"
+                      className="bg-grey/60 flex h-[119px] items-center gap-[20px] rounded-[20px] px-[25px] max-xl:h-auto max-xl:min-h-[119px] max-xl:py-[20px] max-sm:min-h-0 max-sm:flex-col max-sm:items-start max-sm:gap-[10px] max-sm:rounded-[14px] max-sm:p-[14px]"
                     >
                       <span className="flex size-[70px] shrink-0 items-center justify-center rounded-full bg-white text-black max-sm:size-[44px]">
                         <Icon size={32} className="max-sm:size-[22px]" />
@@ -99,7 +99,7 @@ const AiResult = () => {
               ))}
             </Tabs.Root>
 
-            <div className="flex min-h-[531px] w-[495px] flex-col items-start rounded-[30px] bg-[linear-gradient(45deg,var(--color-dark-pink)_35%,var(--color-orange)_100%)] p-[50px] text-white max-sm:min-h-0 max-sm:w-full max-sm:rounded-[16px] max-sm:p-[22px]">
+            <div className="flex min-h-[531px] w-[495px] flex-col items-start rounded-[30px] bg-[linear-gradient(45deg,var(--color-dark-pink)_35%,var(--color-orange)_100%)] p-[50px] text-white max-xl:min-h-0 max-xl:w-full max-sm:rounded-[16px] max-sm:p-[22px]">
               <span className="flex size-[75px] shrink-0 items-center justify-center rounded-[15px] bg-white text-black max-sm:size-[56px] max-sm:rounded-[12px]">
                 <HiOutlineClock size={42} className="max-sm:size-[30px]" />
               </span>

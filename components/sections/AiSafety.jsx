@@ -8,10 +8,11 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const cardClassName =
-  "bg-grey/60 flex w-[585px] flex-col justify-between gap-[45px] rounded-[30px] p-[60px] max-sm:h-full max-sm:w-full max-sm:justify-start max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:p-[22px]";
+  "bg-grey/60 flex w-[585px] flex-col justify-between gap-[45px] rounded-[30px] p-[60px] max-xl:w-full max-sm:h-full max-sm:justify-start max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:p-[22px]";
 
-// The diagrams are drawn at desktop size; phones zoom them down to fit the card.
-const diagramClassName = "max-sm:self-center max-sm:[zoom:0.6]";
+// The diagrams are drawn at desktop size; tablets centre them and phones also
+// zoom them down to fit the card.
+const diagramClassName = "max-xl:self-center max-sm:[zoom:0.6]";
 
 const dashedLine = {
   stroke: "currentColor",
@@ -158,7 +159,7 @@ const AiSafety = () => {
   return (
     <>
       <Section id="ai-safety" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -167,23 +168,23 @@ const AiSafety = () => {
                 <span className="text-black/50">data safe</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[32px] max-sm:leading-[34px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
-          <div className="mt-[45px] flex items-stretch justify-between max-sm:hidden">
+          <div className="mt-[45px] flex items-stretch justify-between max-xl:mt-[50px] max-xl:flex-col max-xl:gap-[30px] max-sm:hidden">
             {cards}
           </div>
 
-          {/* Phones: one card at a time. */}
+          {/* Tablets stack the two cards; phones show one at a time. */}
           <PhoneSlider className="mt-[30px] hidden max-sm:block">
             {cards}
           </PhoneSlider>
 
-          <div className="mt-[30px] flex items-center justify-between rounded-[30px] bg-black p-[60px] max-sm:mt-[16px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:p-[22px]">
-            <div className="flex flex-col items-start">
-              <h3 className="text-[35px] leading-[45px] font-bold tracking-[-0.06em] text-white max-sm:text-[24px] max-sm:leading-[29px]">
+          <div className="mt-[30px] flex items-center justify-between rounded-[30px] bg-black p-[60px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:mt-[16px] max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:p-[22px]">
+            <div className="flex flex-col items-start max-xl:items-center max-xl:text-center max-sm:items-start max-sm:text-left">
+              <h3 className="text-[35px] leading-[45px] font-bold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[24px] max-sm:leading-[29px]">
                 Describe the process as it happens{" "}
-                <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
                 today, awkward bits included.
               </h3>
 
@@ -201,7 +202,7 @@ const AiSafety = () => {
               </div>
             </div>
 
-            <ul className="flex gap-[30px] max-sm:grid max-sm:grid-cols-2 max-sm:gap-[14px]">
+            <ul className="flex gap-[30px] max-xl:justify-center max-sm:grid max-sm:grid-cols-2 max-sm:gap-[14px]">
               {aiSafetyTiles.map(({ id, image, imageAlt }) => (
                 <li key={id}>
                   <Image

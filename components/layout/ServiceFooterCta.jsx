@@ -26,23 +26,23 @@ const ServiceFooterCta = ({
       id="service-footer-cta"
       className="relative z-10 pt-[120px] pb-[150px] max-sm:pt-[80px] max-sm:pb-[100px]"
     >
-      <Container className="max-sm:px-[20px]">
-        <div className="flex items-center justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[35px]">
-          <div className="flex w-[480px] flex-col items-start max-sm:w-full">
+      <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+        <div className="flex items-center justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[45px] max-sm:gap-[35px]">
+          <div className="flex w-[480px] flex-col items-start max-xl:w-full">
             <SectionHeading
-              className="max-sm:text-center"
+              className="max-xl:w-full max-xl:text-center"
               title={title}
               subtitle={subtitle}
               titleClassName={`text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white ${phoneTitleClassName}`}
-              subtitleClassName="text-[18px] text-grey mt-[20px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+              subtitleClassName="text-[18px] text-grey mt-[20px] leading-[28px] max-xl:mx-auto max-xl:max-w-[600px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
             />
 
-            <p className="border-dark-pink mt-[30px] border-l-2 pl-[20px] text-[18px] leading-[26px] font-bold tracking-[-0.02em] text-white max-sm:mt-[24px] max-sm:pl-[16px] max-sm:text-[16px] max-sm:leading-[24px]">
+            <p className="border-dark-pink mt-[30px] border-l-2 pl-[20px] text-[18px] leading-[26px] font-bold tracking-[-0.02em] text-white max-xl:self-center max-sm:mt-[24px] max-sm:self-auto max-sm:pl-[16px] max-sm:text-[16px] max-sm:leading-[24px]">
               {quote}
             </p>
           </div>
 
-          <div className="w-[600px] rounded-[20px] bg-white p-[45px] max-sm:w-full max-sm:p-[20px]">
+          <div className="w-[600px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:p-[20px]">
             <ServiceContactForm submitLabel={submitLabel} services={services} />
           </div>
         </div>

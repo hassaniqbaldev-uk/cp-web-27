@@ -14,14 +14,14 @@ const CroCaseStudy = () => {
   return (
     <div id="cro-case-study">
       {/* Home page mockup on white; its base fades into the dark section.
-          Phones use the cropped mobile mockup from the home page. */}
+          Tablets and phones use the cropped mobile mockup from the home page. */}
       <div className="relative flex justify-center overflow-hidden bg-white">
         <Image
           src="/images/home/smokey-carter-who-we-help-img.png"
           alt="Smokey Carter website on a laptop"
           width={1920}
           height={722}
-          className="h-auto w-[1920px] max-w-none shrink-0 max-sm:hidden"
+          className="h-auto w-[1920px] max-w-none shrink-0 max-xl:hidden"
         />
 
         <Image
@@ -29,18 +29,18 @@ const CroCaseStudy = () => {
           alt="Smokey Carter website on a laptop"
           width={780}
           height={553}
-          className="hidden h-auto w-full max-sm:block"
+          className="hidden h-auto w-full max-xl:block"
         />
 
         <span className="pointer-events-none absolute inset-x-0 bottom-0 h-[45px] bg-[linear-gradient(to_bottom,rgba(13,11,16,0)_0%,#0D0B10_100%)]" />
 
-        <div className="absolute top-[100px] left-1/2 ml-[430px] max-sm:top-[0px] max-sm:right-[20px] max-sm:left-auto max-sm:ml-0">
+        <div className="absolute top-[100px] left-1/2 ml-[430px] max-xl:top-[40px] max-xl:right-[40px] max-xl:left-auto max-xl:ml-0 max-lg:top-[0px] max-lg:right-[24px] max-sm:top-[0px] max-sm:right-[20px]">
           <CircularTextButton
             href="/work/smokey-carter"
             image="/images/services/circular-text-live-site-ui-ux-process.png"
             imageWidth={130}
             imageHeight={130}
-            className="size-[130px] max-sm:size-[70px]"
+            className="size-[130px] max-lg:size-[110px] max-sm:size-[70px]"
             ringClassName="h-auto w-full invert"
           >
             <ArrowUpRight

@@ -40,7 +40,7 @@ const Cro = () => {
         id="cro-faqs"
         title={
           <>
-            CRO <br className="max-sm:hidden" />
+            CRO <br className="max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -52,7 +52,7 @@ const Cro = () => {
           <ServiceFooterCta
             title={
               <>
-                Traffic but not <br />
+                Traffic but not <br className="sm:max-xl:hidden" />
                 enough <br />
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   enquiries?

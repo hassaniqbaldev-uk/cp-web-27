@@ -11,7 +11,7 @@ const CroFixes = () => {
         id="cro-fixes"
         className="overflow-hidden py-[120px] max-sm:py-[80px]"
       >
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={

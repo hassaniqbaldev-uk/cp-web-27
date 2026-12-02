@@ -8,7 +8,7 @@ const cards = croNeeds.map(
   ({ id, icon: Icon, title, description, className }) => (
     <div
       key={id}
-      className={`group bg-grey/60 hover:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white ${className} max-sm:mt-0! max-sm:h-full max-sm:min-h-0 max-sm:w-full max-sm:p-[26px]`}
+      className={`group bg-grey/60 hover:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white ${className} max-xl:mt-0! max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[26px]`}
     >
       <Icon
         size={50}
@@ -31,36 +31,36 @@ const CroNeeds = () => {
   return (
     <>
       <Section id="cro-needs" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                CRO review, ongoing CRO or a <br className="max-sm:hidden" />
+                CRO review, ongoing CRO or a <br className="max-xl:hidden" />
                 checkout fix:{" "}
                 <span className="text-black/50">what do you need?</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[32px] max-sm:leading-[34px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
             subtitle={
               <>
                 Everyone has an opinion on why a page doesn’t convert. We’d
                 rather watch the recordings, read the{" "}
-                <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
                 form drop-off and use the page on a phone first.
               </>
             }
-            subtitleClassName="text-text-body mt-[25px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="text-text-body mt-[25px] text-[22px] leading-[33px] tracking-[-0.02em] max-xl:mx-auto max-xl:max-w-[760px] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
-          <ul className="mt-[60px] flex items-start justify-between max-sm:hidden">
+          <ul className="mt-[60px] flex items-start justify-between max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key}>{card}</li>
             ))}
           </ul>
 
-          {/* Phones: one card at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two cards at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
         </Container>

@@ -27,10 +27,10 @@ const CroProcess = () => {
           className="pointer-events-none absolute bottom-0 left-0 z-0 h-auto w-[735px] max-sm:w-[380px]"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
-          <div className="flex items-start justify-between max-sm:flex-col max-sm:items-stretch max-sm:gap-[35px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-start justify-between max-xl:flex-col max-xl:items-stretch max-xl:gap-[50px] max-sm:gap-[35px]">
             <SectionHeading
-              className="w-[480px] max-sm:w-full max-sm:text-center"
+              className="w-[480px] max-xl:w-full max-xl:text-center"
               title={
                 <>
                   How we decide <br />
@@ -39,10 +39,10 @@ const CroProcess = () => {
               }
               titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
               subtitle="Without testing for the sake of it. Every change is ranked before it’s made and measured after."
-              subtitleClassName="text-text-body mt-[25px] max-w-[400px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:mx-auto max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+              subtitleClassName="text-text-body mt-[25px] max-w-[400px] text-[22px] leading-[33px] tracking-[-0.02em] max-xl:mx-auto max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
             />
 
-            <ol className="flex flex-col gap-[9px] max-sm:gap-[12px]">
+            <ol className="flex flex-col gap-[9px] max-xl:self-center max-sm:gap-[12px] max-sm:self-stretch">
               {croProcess.map(({ id, title, description }, index) => {
                 const colour = index === 0 ? "bg-blue" : "bg-black";
 

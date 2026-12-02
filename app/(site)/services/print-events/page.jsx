@@ -49,7 +49,7 @@ const PrintEvents = () => {
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   Got an event
                 </span>{" "}
-                <br />
+                <br className="lg:max-xl:hidden" />
                 or a print run <br />
                 coming up?
               </>

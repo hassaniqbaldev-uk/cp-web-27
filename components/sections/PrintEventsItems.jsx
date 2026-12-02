@@ -73,22 +73,22 @@ const PrintEventsItems = () => {
       >
         <Starfield className="absolute bottom-[-60px] left-1/2 z-0 h-[340px] w-[1170px] -translate-x-1/2 mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:h-[240px] max-sm:w-[500px]" />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                Everything you hand to <br className="max-sm:hidden" />
+                Everything you hand to <br className="max-xl:hidden" />
                 <span className="text-white/60">
                   someone, put in front of them,{" "}
-                  <br className="max-sm:hidden" />
+                  <br className="max-xl:hidden" />
                   or stand next to.
                 </span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
             subtitle="We design every touchpoint with purpose, keeping your brand clear, consistent and memorable."
-            subtitleClassName="mt-[30px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="mt-[30px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-xl:mx-auto max-xl:max-w-[640px] max-xl:text-balance max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
         </Container>
 

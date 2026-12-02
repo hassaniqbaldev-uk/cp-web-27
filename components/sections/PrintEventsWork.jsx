@@ -9,12 +9,12 @@ import SectionHeading from "../ui/SectionHeading";
 const projects = printEventsWork.map(
   ({ id, image, imageAlt, tag, title, growth, period, cta }) => (
     <div key={id}>
-      <div className="bg-grey/60 relative h-[484px] overflow-hidden rounded-[20px] max-sm:h-[280px]">
+      <div className="bg-grey/60 relative h-[484px] overflow-hidden rounded-[20px] max-xl:h-[340px] max-sm:h-[280px]">
         <Image
           src={image}
           alt={imageAlt}
           fill
-          sizes="(max-width: 479px) 100vw, 585px"
+          sizes="(max-width: 479px) 100vw, (max-width: 1279px) 50vw, 585px"
           className="object-cover"
         />
 
@@ -23,9 +23,9 @@ const projects = printEventsWork.map(
         </span>
       </div>
 
-      <div className="flex items-center justify-between gap-[20px] px-[20px] pt-[22px] max-sm:flex-col max-sm:items-start max-sm:gap-[14px] max-sm:px-[4px] max-sm:pt-[16px]">
+      <div className="flex items-center justify-between gap-[20px] px-[20px] pt-[22px] max-xl:flex-col max-xl:items-start max-xl:gap-[14px] max-xl:px-[6px] max-sm:px-[4px] max-sm:pt-[16px]">
         <div>
-          <h3 className="text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-sm:text-[26px] max-sm:leading-[30px] max-sm:whitespace-normal">
+          <h3 className="text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-xl:whitespace-normal max-sm:text-[26px] max-sm:leading-[30px]">
             {title}
           </h3>
 
@@ -49,7 +49,7 @@ const PrintEventsWork = () => {
   return (
     <>
       <Section id="print-events-work" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -60,7 +60,7 @@ const PrintEventsWork = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
-          <ul className="mt-[62px] grid grid-cols-2 items-start gap-x-[30px] gap-y-[45px] max-sm:hidden">
+          <ul className="mt-[62px] grid grid-cols-2 items-start gap-x-[30px] gap-y-[45px] max-xl:hidden">
             {projects.map((project) => (
               <li key={project.key} className="even:mt-[30px]">
                 {project}
@@ -68,8 +68,8 @@ const PrintEventsWork = () => {
             ))}
           </ul>
 
-          {/* Phones: one project at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two projects at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {projects}
           </PhoneSlider>
         </Container>

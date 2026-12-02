@@ -6,7 +6,7 @@ import SectionHeading from "../ui/SectionHeading";
 
 const columns = ["Piece", "Price", "Notes"];
 
-// Phones swap the table for one card per piece, in a slider.
+// Tablets and phones swap the table for one card per piece, in a slider.
 const cards = printEventsPricing.map(({ id, piece, price, suffix, notes }) => (
   <div
     key={id}
@@ -35,7 +35,7 @@ const PrintEventsPricing = () => {
         id="print-events-pricing"
         className="overflow-hidden pt-[120px] max-sm:pt-[80px]"
       >
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -51,7 +51,7 @@ const PrintEventsPricing = () => {
             subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
-          <div className="mt-[60px] rounded-[30px] bg-white p-[20px] shadow-[16px_16px_150px_0px_#00000017] max-sm:hidden">
+          <div className="mt-[60px] rounded-[30px] bg-white p-[20px] shadow-[16px_16px_150px_0px_#00000017] max-xl:hidden">
             <table className="w-full table-fixed border-separate border-spacing-0 text-left">
               <colgroup>
                 <col className="w-[395px]" />
@@ -102,12 +102,12 @@ const PrintEventsPricing = () => {
             </table>
           </div>
 
-          {/* Phones: one piece at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two pieces at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
 
-          <p className="text-text-body mt-[60px] text-center text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[24px] max-sm:text-balance">
+          <p className="text-text-body mt-[60px] text-center text-[22px] leading-[28px] tracking-[-0.02em] max-xl:mt-[20px] max-xl:text-balance max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[24px]">
             UK agencies charge £75 to £150+ an hour for design. Our prices are
             fixed per piece.
           </p>

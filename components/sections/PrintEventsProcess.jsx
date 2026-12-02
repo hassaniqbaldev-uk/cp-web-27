@@ -23,10 +23,10 @@ const steps = printEventsProcess.map(
         imageFirst
           ? "min-h-[412px] flex-col-reverse justify-end gap-[36px] pt-[37px] pb-[45px]"
           : "min-h-[464px] flex-col justify-between gap-[30px] pt-[50px] pb-[49px]"
-      } ${className} max-sm:h-full max-sm:min-h-0 max-sm:w-full max-sm:flex-col max-sm:justify-start max-sm:gap-[24px] max-sm:px-[22px] max-sm:py-[28px]`}
+      } ${className} max-xl:h-full max-xl:min-h-0 max-xl:w-full max-xl:flex-col max-xl:justify-start max-xl:gap-[30px] max-xl:px-[30px] max-xl:py-[36px] max-sm:gap-[24px] max-sm:px-[22px] max-sm:py-[28px]`}
     >
       <div>
-        <h3 className="text-[45px] leading-[50px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-sm:text-[26px] max-sm:leading-[30px] max-sm:whitespace-normal">
+        <h3 className="text-[45px] leading-[50px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-xl:text-[35px] max-xl:leading-[42px] max-xl:whitespace-normal max-sm:text-[26px] max-sm:leading-[30px]">
           {title}
         </h3>
 
@@ -36,7 +36,7 @@ const steps = printEventsProcess.map(
       </div>
 
       <div
-        className={`flex items-center max-sm:h-[120px] ${
+        className={`flex items-center max-xl:h-[160px] max-sm:h-[120px] ${
           imageFirst ? "h-[170px]" : "h-[190px]"
         }`}
       >
@@ -67,7 +67,7 @@ const PrintEventsProcess = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             label="Process"
@@ -81,7 +81,7 @@ const PrintEventsProcess = () => {
           />
 
           {/* The narrow and wide cards swap sides on the second row. */}
-          <ol className="mt-[60px] flex flex-wrap gap-x-[33px] gap-y-[41px] max-sm:hidden">
+          <ol className="mt-[60px] flex flex-wrap gap-x-[33px] gap-y-[41px] max-xl:hidden">
             {steps.map((step) => (
               <li key={step.key} className="contents">
                 {step}
@@ -89,8 +89,8 @@ const PrintEventsProcess = () => {
             ))}
           </ol>
 
-          {/* Phones: one step at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two steps at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {steps}
           </PhoneSlider>
         </Container>

@@ -8,7 +8,7 @@ import SectionHeading from "../ui/SectionHeading";
 
 const NeedCard = ({ icon: Icon, title, description, cta, className = "" }) => (
   <div
-    className={`bg-grey/40 relative z-10 flex min-h-[364px] w-[380px] shrink-0 flex-col items-start rounded-[20px] p-[30px] max-sm:min-h-0 max-sm:p-[24px] ${className}`}
+    className={`bg-grey/40 relative z-10 flex min-h-[364px] w-[380px] shrink-0 flex-col items-start rounded-[20px] p-[30px] max-xl:min-h-0 max-sm:p-[24px] ${className}`}
   >
     <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white text-black max-sm:size-[56px]">
       <Icon size={34} className="max-sm:size-[28px]" />
@@ -39,40 +39,41 @@ const EcommerceNeeds = () => {
   return (
     <>
       <Section id="ecommerce-needs" className="pt-[120px] max-sm:pt-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                New store, rebuild or migration: <br />
+                New store, rebuild or migration:{" "}
+                <br className="sm:max-xl:hidden" />
                 <span className="text-black/50">what do you need?</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
             subtitle={
               <>
                 A store is judged on the checkout, not the homepage. Most stores
                 we see look fine on the homepage and lose{" "}
-                <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
                 orders on the product page, the basket and the checkout on a
                 phone. So we design the whole route to the sale.
               </>
             }
-            subtitleClassName="text-text-body mt-[25px] text-[18px] leading-[24px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px]"
+            subtitleClassName="text-text-body mt-[25px] text-[18px] leading-[24px] tracking-[-0.02em] max-xl:mx-auto max-xl:max-w-[760px] max-sm:mt-[16px] max-sm:text-[16px]"
           />
 
-          {/* Phones: one card at a time, above the phone image, which sits on the section edge. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets (two at a time) and phones (one): cards slide above the phone image, which sits on the section edge. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {[rebuild, migration].map((need) => (
               <NeedCard key={need.id} {...need} className="h-full w-full" />
             ))}
           </PhoneSlider>
 
-          <div className="mt-[70px] flex items-start justify-between max-sm:mt-[30px] max-sm:justify-center">
-            <NeedCard {...rebuild} className="max-sm:hidden" />
+          <div className="mt-[70px] flex items-start justify-between max-xl:mt-[20px] max-xl:justify-center max-sm:mt-[30px]">
+            <NeedCard {...rebuild} className="max-xl:hidden" />
 
             {/* The image and its fade share one grid cell. */}
-            <div className="mx-[-44px] mt-[6px] grid w-[527px] shrink-0 max-sm:mx-0 max-sm:mt-0 max-sm:w-full">
+            <div className="mx-[-44px] mt-[6px] grid w-[527px] shrink-0 max-xl:mx-0 max-xl:mt-0 max-sm:w-full">
               <Image
                 src="/images/services/phone-ecommerce-needs.png"
                 alt="Footcare online store on a phone"
@@ -84,7 +85,7 @@ const EcommerceNeeds = () => {
               <span className="pointer-events-none col-start-1 row-start-1 h-[183px] w-[500px] self-end justify-self-center bg-[linear-gradient(to_top,#FFFFFF_0%,rgba(255,255,255,0)_100%)] max-sm:h-[110px] max-sm:w-full" />
             </div>
 
-            <NeedCard {...migration} className="mt-[115px] max-sm:hidden" />
+            <NeedCard {...migration} className="mt-[115px] max-xl:hidden" />
           </div>
         </Container>
       </Section>

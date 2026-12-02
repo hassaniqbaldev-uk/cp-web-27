@@ -34,7 +34,7 @@ const ServiceFooterCta = ({
               title={title}
               subtitle={subtitle}
               titleClassName={`text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white ${phoneTitleClassName}`}
-              subtitleClassName="text-[18px] text-grey mt-[20px] leading-[28px] max-xl:mx-auto max-xl:max-w-[600px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+              subtitleClassName="text-[18px] text-grey mt-[20px] leading-[28px] max-xl:mx-auto max-xl:max-w-[600px] max-xl:text-balance tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
             />
 
             <p className="border-dark-pink mt-[30px] border-l-2 pl-[20px] text-[18px] leading-[26px] font-bold tracking-[-0.02em] text-white max-xl:self-center max-sm:mt-[24px] max-sm:self-auto max-sm:pl-[16px] max-sm:text-[16px] max-sm:leading-[24px]">

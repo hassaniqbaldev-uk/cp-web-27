@@ -11,17 +11,17 @@ import SectionHeading from "../ui/SectionHeading";
 const projects = ecommerceWork.map(
   ({ id, image, imageAlt, title, subtitle, cta }) => (
     <div key={id}>
-      <div className="relative h-[485px] overflow-hidden rounded-[20px] max-sm:h-[260px]">
+      <div className="relative h-[485px] overflow-hidden rounded-[20px] max-xl:h-[340px] max-sm:h-[260px]">
         <Image
           src={image}
           alt={imageAlt}
           fill
-          sizes="(max-width: 479px) 100vw, 585px"
+          sizes="(max-width: 479px) 100vw, (max-width: 1279px) 50vw, 585px"
           className="object-cover"
         />
       </div>
 
-      <div className="flex items-center justify-between gap-[20px] pt-[20px] max-sm:flex-col max-sm:items-start max-sm:gap-[12px] max-sm:pt-[16px]">
+      <div className="flex items-center justify-between gap-[20px] pt-[20px] max-xl:flex-col max-xl:items-start max-xl:gap-[12px] max-sm:pt-[16px]">
         <div>
           <h3 className="text-[35px] leading-[42px] font-bold tracking-[-0.06em] text-black max-sm:text-[26px] max-sm:leading-[30px]">
             {title}
@@ -56,26 +56,26 @@ const EcommerceWork = () => {
   return (
     <>
       <Section id="ecommerce-work" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             title={
               <>
                 <span className="text-blue">Online stores</span>{" "}
-                <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
                 we’ve built and improved
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[32px] max-sm:leading-[34px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
             className="text-center"
           />
 
-          <div className="mt-[55px] flex items-stretch gap-[10px] max-sm:mt-[30px] max-sm:flex-col">
-            <div className="relative min-h-[531px] w-[514px] shrink-0 overflow-hidden rounded-[20px] max-sm:min-h-[260px] max-sm:w-full">
+          <div className="mt-[55px] flex items-stretch gap-[10px] max-xl:mt-[50px] max-xl:flex-col max-sm:mt-[30px]">
+            <div className="relative min-h-[531px] w-[514px] shrink-0 overflow-hidden rounded-[20px] max-xl:min-h-[420px] max-xl:w-full max-sm:min-h-[260px]">
               <Image
                 src={image}
                 alt={imageAlt}
                 fill
-                sizes="(max-width: 479px) 100vw, 514px"
+                sizes="(max-width: 1279px) 100vw, 514px"
                 className="object-cover"
               />
             </div>
@@ -123,7 +123,7 @@ const EcommerceWork = () => {
             </div>
           </div>
 
-          <ul className="mt-[30px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+          <ul className="mt-[30px] grid grid-cols-2 gap-[30px] max-xl:gap-[20px] max-sm:hidden">
             {projects.map((project) => (
               <li key={project.key}>{project}</li>
             ))}

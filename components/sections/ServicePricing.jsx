@@ -175,7 +175,7 @@ const ServicePricing = ({
             title={title}
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
             subtitle={subtitle}
-            subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-xl:text-balance max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
           <ul

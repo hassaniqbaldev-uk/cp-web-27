@@ -31,7 +31,7 @@ const NeedCardBody = ({ item, index, isActive }) => {
           isActive ? "h-[257px] max-sm:h-[180px]" : "h-[90px] max-sm:h-[70px]"
         }`}
       >
-        <div className="grid h-[257px] w-[459px] max-sm:h-[180px] max-sm:w-full">
+        <div className="grid h-[257px] w-[459px] max-xl:w-full max-sm:h-[180px]">
           <span
             className={`col-start-1 row-start-1 pt-[15px] pl-[15px] text-[65px] leading-[65px] font-medium tracking-[-0.06em] text-black transition-opacity max-sm:pt-[10px] max-sm:pl-[10px] max-sm:text-[48px] max-sm:leading-[50px] ${EASE} ${
               isActive ? "opacity-0" : "opacity-100"
@@ -45,8 +45,8 @@ const NeedCardBody = ({ item, index, isActive }) => {
             alt={imageAlt}
             width={1121}
             height={766}
-            sizes="(max-width: 479px) 100vw, 459px"
-            className={`col-start-1 row-start-1 h-[257px] w-[459px] rounded-[20px] object-cover transition-opacity max-sm:h-[180px] max-sm:w-full max-sm:rounded-[14px] ${EASE} ${
+            sizes="(max-width: 479px) 100vw, (max-width: 1279px) 50vw, 459px"
+            className={`col-start-1 row-start-1 h-[257px] w-[459px] rounded-[20px] object-cover transition-opacity max-xl:w-full max-sm:h-[180px] max-sm:rounded-[14px] ${EASE} ${
               isActive ? "opacity-100" : "opacity-0"
             }`}
           />
@@ -64,7 +64,7 @@ const NeedCardBody = ({ item, index, isActive }) => {
           <Icon size={36} className="max-sm:size-[28px]" />
         </span>
 
-        <h3 className="mt-[18px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">
+        <h3 className="mt-[18px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-lg:whitespace-normal max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">
           {title}
         </h3>
 
@@ -76,7 +76,7 @@ const NeedCardBody = ({ item, index, isActive }) => {
           }`}
         >
           <div className="overflow-hidden">
-            <p className="text-text-body w-[430px] pt-[22px] text-[18px] leading-[24px] tracking-[-0.02em] max-sm:w-auto max-sm:pt-[10px] max-sm:text-[16px] max-sm:leading-[22px]">
+            <p className="text-text-body w-[430px] pt-[22px] text-[18px] leading-[24px] tracking-[-0.02em] max-xl:w-auto max-sm:pt-[10px] max-sm:text-[16px] max-sm:leading-[22px]">
               {description}
             </p>
           </div>
@@ -85,7 +85,7 @@ const NeedCardBody = ({ item, index, isActive }) => {
         <div className="mt-[35px] mb-[13px] flex max-sm:mt-[20px] max-sm:mb-[6px]">
           <Button
             href={cta.href}
-            className={`rounded-full bg-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-white uppercase max-sm:w-full max-sm:px-[20px] max-sm:py-[12px] max-sm:text-[15px] ${
+            className={`rounded-full bg-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-white uppercase max-xl:w-full max-sm:px-[20px] max-sm:py-[12px] max-sm:text-[15px] ${
               isActive ? "w-full" : ""
             }`}
           >
@@ -99,7 +99,7 @@ const NeedCardBody = ({ item, index, isActive }) => {
 
 const GrowthNeeds = () => {
   const [activeId, setActiveId] = useState("grow");
-  // Phones: cards start closed; a tap opens one and pauses the slider.
+  // Tablets and phones: cards start closed; a tap opens one and pauses the slider.
   const [phoneActiveId, setPhoneActiveId] = useState(null);
   const swiperRef = useRef(null);
   // Read inside Swiper callbacks, which can hold an old render's state.
@@ -130,13 +130,13 @@ const GrowthNeeds = () => {
   return (
     <>
       <Section id="growth-needs" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
                 Care, Grow or Scale: <br />
-                <span className="text-black/50 max-sm:inline-block max-sm:text-balance">
+                <span className="text-black/50 max-xl:inline-block max-xl:text-balance">
                   what does your site need?
                 </span>
               </>
@@ -145,16 +145,16 @@ const GrowthNeeds = () => {
             subtitle={
               <>
                 A site should keep improving after launch, not sit still until
-                the next redesign. Once <br className="max-sm:hidden" />
+                the next redesign. Once <br className="max-xl:hidden" />
                 real people use it, you learn more in a month than in the whole
                 build.
               </>
             }
-            subtitleClassName="text-text-body mt-[25px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="text-text-body mt-[25px] text-[22px] leading-[33px] tracking-[-0.02em] max-xl:mx-auto max-xl:max-w-[760px] max-xl:text-balance max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
           {/* The hovered, focused or tapped card opens; the others close. */}
-          <ul className="mt-[55px] flex min-h-[560px] items-center justify-between max-sm:hidden">
+          <ul className="mt-[55px] flex min-h-[560px] items-center justify-between max-xl:hidden">
             {growthNeeds.map((item, index) => {
               const isActive = item.id === activeId;
 
@@ -174,13 +174,14 @@ const GrowthNeeds = () => {
             })}
           </ul>
 
-          {/* Phones: one card at a time. Tapping a card opens it and pauses
-              the slider; moving to another card closes it and resumes. */}
-          <div className="mt-[30px] hidden max-sm:block">
+          {/* Tablets (two at a time) and phones (one). Tapping a card opens it
+              and pauses the slider; moving to another card closes it and resumes. */}
+          <div className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             <Swiper
               modules={[Autoplay, Pagination]}
               slidesPerView={1}
               spaceBetween={16}
+              breakpoints={{ 480: { slidesPerView: 2, spaceBetween: 20 } }}
               rewind
               autoHeight
               autoplay={{ delay: 4000, disableOnInteraction: false }}

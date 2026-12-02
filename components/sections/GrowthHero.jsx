@@ -9,7 +9,7 @@ import LaptopScroll from "../ui/LaptopScroll";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = growthHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
@@ -52,24 +52,24 @@ const GrowthHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 my-auto pt-[165px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[60px]">
-            <div className="flex w-[440px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="relative z-10 my-auto pt-[165px] pb-[64px] max-xl:px-[40px] max-xl:pt-[150px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[60px]">
+            <div className="flex w-[440px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 as="h1"
                 title={
                   <>
-                    <span className="mr-[-0.06em] block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent max-sm:mx-auto">
-                      Website <br className="max-sm:hidden" />
+                    <span className="mr-[-0.06em] block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent max-xl:mx-auto">
+                      Website <br className="max-xl:hidden" />
                       support
                     </span>
-                    that keeps <br className="max-sm:hidden" />
+                    that keeps <br className="max-xl:hidden" />
                     improving.
                   </>
                 }
                 titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
                 subtitle="Updates, security and fixes every month, plus the improvements that make your site, store or app work harder."
-                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -94,7 +94,7 @@ const GrowthHero = () => {
               </Link>
             </div>
 
-            <div className="relative mt-[7px] w-[650px] shrink-0 max-sm:mt-0 max-sm:w-full">
+            <div className="relative mt-[7px] w-[650px] shrink-0 max-xl:mx-auto max-xl:mt-0 max-sm:w-full">
               <span className="bg-blue pointer-events-none absolute top-[10px] left-[-35px] size-[110px] rounded-full blur-[45px] max-sm:left-[-10px] max-sm:size-[60px] max-sm:blur-[28px]" />
 
               <LaptopScroll
@@ -112,10 +112,10 @@ const GrowthHero = () => {
                 alt=""
                 width={119}
                 height={171}
-                className="pointer-events-none absolute top-[-22px] left-[-45px] z-10 h-auto w-[119px] max-sm:top-[-6%] max-sm:left-[-6px] max-sm:w-[17%]"
+                className="pointer-events-none absolute top-[-22px] left-[-45px] z-10 h-auto w-[119px] max-lg:left-[-24px] max-sm:top-[-6%] max-sm:left-[-6px] max-sm:w-[17%]"
               />
 
-              <div className="gradient-border absolute top-[328px] left-[-57px] z-10 flex w-[229px] flex-col items-center rounded-[15px] bg-white/15 px-[20px] py-[27px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[58%] max-sm:left-[-8px] max-sm:w-[158px] max-sm:px-[10px] max-sm:py-[12px]">
+              <div className="gradient-border absolute top-[328px] left-[-57px] z-10 flex w-[229px] flex-col items-center rounded-[15px] bg-white/15 px-[20px] py-[27px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-lg:left-[-24px] max-sm:top-[58%] max-sm:left-[-8px] max-sm:w-[158px] max-sm:px-[10px] max-sm:py-[12px]">
                 <span className="text-[20px] leading-[26px] font-bold tracking-[-0.05em] text-white max-sm:text-[14px] max-sm:leading-[18px]">
                   From <span className="text-orange">£300</span> a month.
                 </span>
@@ -135,7 +135,7 @@ const GrowthHero = () => {
             </div>
           </div>
 
-          <ul className="mt-[80px] flex items-center justify-between gap-[20px] max-sm:hidden">
+          <ul className="mt-[80px] flex items-center justify-between gap-[20px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -143,7 +143,7 @@ const GrowthHero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[80px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

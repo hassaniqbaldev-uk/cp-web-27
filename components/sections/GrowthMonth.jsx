@@ -60,7 +60,7 @@ const GrowthMonth = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -73,9 +73,9 @@ const GrowthMonth = () => {
           />
 
           {/* Each card carries its connector on the left; the row hangs out by
-              one connector on both sides. Phones scroll the same steps in a
-              drag marquee. */}
-          <ol className="mx-[-57px] mt-[55px] flex items-center max-sm:hidden">
+              one connector on both sides. Tablets and phones scroll the same steps
+              in a drag marquee. */}
+          <ol className="mx-[-57px] mt-[55px] flex items-center max-xl:hidden">
             {steps.map((step) => (
               <li key={step.key} className="flex shrink-0 items-center">
                 {step}
@@ -89,15 +89,15 @@ const GrowthMonth = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[30px] hidden max-sm:block"
+            className="mt-[50px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[30px]"
             trackClassName="flex w-max items-center"
             slideClassName="flex shrink-0 items-center"
           >
             {steps}
           </DragMarquee>
 
-          <div className="relative mt-[40px] flex items-center justify-between overflow-hidden rounded-[20px] bg-[linear-gradient(90deg,var(--color-orange)_0%,#FFB55E_100%)] px-[49px] py-[40px] max-sm:mt-[30px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[24px] max-sm:px-[20px] max-sm:py-[30px] max-sm:text-center">
-            <Starfield className="absolute right-0 bottom-[-40px] z-0 h-[129px] w-[624px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:w-full" />
+          <div className="relative mt-[40px] flex items-center justify-between overflow-hidden rounded-[20px] bg-[linear-gradient(90deg,var(--color-orange)_0%,#FFB55E_100%)] px-[49px] py-[40px] max-xl:mt-[50px] max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-xl:px-[40px] max-xl:py-[45px] max-xl:text-center max-sm:mt-[30px] max-sm:items-stretch max-sm:gap-[24px] max-sm:px-[20px] max-sm:py-[30px]">
+            <Starfield className="absolute right-0 bottom-[-40px] z-0 h-[129px] w-[624px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-xl:w-full" />
 
             <div className="relative z-10">
               <h3 className="text-[45px] leading-[50px] font-bold tracking-[-0.07em] text-white max-sm:text-[28px] max-sm:leading-[32px] max-sm:text-balance">
@@ -110,7 +110,7 @@ const GrowthMonth = () => {
             </div>
 
             {/* Markup only, not wired to an API yet. */}
-            <form className="relative z-10 flex w-[519px] flex-col gap-[16px] max-sm:w-full max-sm:gap-[12px]">
+            <form className="relative z-10 flex w-[519px] flex-col gap-[16px] max-xl:max-w-full max-sm:w-full max-sm:gap-[12px]">
               <label htmlFor="growth-report-email" className="sr-only">
                 Your email address
               </label>

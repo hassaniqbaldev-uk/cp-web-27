@@ -51,7 +51,7 @@ const MetaAds = () => {
           <>
             How much does <br />
             <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-              Meta ads <br className="sm:hidden" />
+              Meta ads <br className="lg:hidden" />
               management cost?
             </span>
           </>
@@ -62,7 +62,7 @@ const MetaAds = () => {
         note={
           <>
             UK agencies charge £500 to £1,650 a month for Meta ads, often with
-            creative <br className="max-sm:hidden" />
+            creative <br className="max-xl:hidden" />
             extra. Ours start from £500, with creative included.
           </>
         }
@@ -72,7 +72,7 @@ const MetaAds = () => {
         id="meta-ads-faqs"
         title={
           <>
-            Meta ads <br className="max-sm:hidden" />
+            Meta ads <br className="max-xl:hidden" />
             <span className="text-black/50">questions</span>
           </>
         }

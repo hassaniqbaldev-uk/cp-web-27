@@ -49,7 +49,7 @@ const MetaAdsProcess = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -61,7 +61,7 @@ const MetaAdsProcess = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
           />
 
-          <ol className="mt-[60px] grid grid-cols-2 gap-[34px] max-sm:hidden">
+          <ol className="mt-[60px] grid grid-cols-2 gap-[34px] max-xl:mt-[50px] max-xl:gap-[20px] max-lg:grid-cols-1 max-sm:hidden">
             {steps.map((step) => (
               <li key={step.key}>{step}</li>
             ))}

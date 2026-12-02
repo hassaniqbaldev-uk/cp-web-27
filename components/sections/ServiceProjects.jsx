@@ -47,17 +47,17 @@ const ServiceProjects = ({
           />
         )}
 
-        <Container className="relative z-10 max-sm:px-[20px]">
-          <div className="relative flex justify-center text-center max-sm:flex-col max-sm:items-center max-sm:gap-[24px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="relative flex justify-center text-center max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-sm:gap-[24px]">
             <SectionHeading
               title={title}
               subtitle={subtitle}
               subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
-              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
+              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
             />
 
             {showProjectsLink && (
-              <div className="absolute top-[-20px] right-[160px] max-sm:static">
+              <div className="absolute top-[-20px] right-[160px] max-xl:static">
                 <CircularTextButton
                   href="/work"
                   image="/images/home/circular-text-projects.png"
@@ -84,9 +84,9 @@ const ServiceProjects = ({
           slidesPerView={1}
           rewind
           autoplay={{ delay: 4000, disableOnInteraction: false }}
-          // Autoplay is for phones only; desktop keeps the manual slider.
+          // Autoplay is for tablets and phones; desktop keeps the manual slider.
           onSwiper={(swiper) => {
-            if (!window.matchMedia("(max-width: 479.98px)").matches) {
+            if (!window.matchMedia("(max-width: 1279.98px)").matches) {
               swiper.autoplay.stop();
             }
           }}
@@ -99,7 +99,7 @@ const ServiceProjects = ({
             "--swiper-pagination-bullet-horizontal-gap": "3px",
             "--swiper-pagination-bottom": "var(--projects-dots-bottom, 40px)",
           }}
-          className="overflow-visible! pt-[60px]! pb-[100px]! max-sm:pt-[30px]! max-sm:pb-[70px]! max-sm:[--projects-dots-bottom:20px] [&_.swiper-pagination-bullet]:border [&_.swiper-pagination-bullet]:border-black"
+          className="overflow-visible! pt-[60px]! pb-[100px]! max-xl:pt-[50px]! max-sm:pt-[30px]! max-sm:pb-[70px]! max-sm:[--projects-dots-bottom:20px] [&_.swiper-pagination-bullet]:border [&_.swiper-pagination-bullet]:border-black"
         >
           {items.map(
             ({
@@ -116,12 +116,15 @@ const ServiceProjects = ({
               ctaLabel,
               href,
             }) => (
-              <SwiperSlide key={projectId} className="h-auto! px-[20px]">
+              <SwiperSlide
+                key={projectId}
+                className="h-auto! px-[20px] max-xl:px-[40px] max-sm:px-[20px]"
+              >
                 <div
-                  className={`mx-auto flex h-full max-w-[1200px] items-center rounded-[20px] bg-white shadow-[16px_16px_150px_0px_#00000017] max-sm:flex-col max-sm:items-stretch max-sm:gap-[20px] max-sm:p-[16px] ${large ? "gap-[52px] p-[30px]" : "gap-[45px] p-[25px]"}`}
+                  className={`mx-auto flex h-full max-w-[1200px] items-center rounded-[20px] bg-white shadow-[16px_16px_150px_0px_#00000017] max-xl:flex-col max-xl:items-stretch max-xl:gap-[30px] max-sm:gap-[20px] max-sm:p-[16px] ${large ? "gap-[52px] p-[30px]" : "gap-[45px] p-[25px]"}`}
                 >
                   <div
-                    className={`bg-grey/60 relative w-[560px] shrink-0 overflow-hidden rounded-[15px] max-sm:h-[220px] max-sm:w-full max-sm:rounded-[14px] ${large ? "h-[513px]" : "h-[420px]"}`}
+                    className={`bg-grey/60 relative w-[560px] shrink-0 overflow-hidden rounded-[15px] max-xl:w-full max-sm:h-[220px] max-sm:rounded-[14px] ${large ? "h-[513px]" : "h-[420px]"}`}
                   >
                     {image && (
                       <Image
@@ -134,7 +137,7 @@ const ServiceProjects = ({
                     )}
                   </div>
 
-                  <div className="flex flex-1 flex-col items-start pr-[20px] max-sm:px-[4px] max-sm:pb-[8px]">
+                  <div className="flex flex-1 flex-col items-start pr-[20px] max-xl:px-[10px] max-xl:pb-[10px] max-sm:px-[4px] max-sm:pb-[8px]">
                     {points.map(
                       (
                         { icon, title: pointTitle, description: text },

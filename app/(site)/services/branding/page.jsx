@@ -64,7 +64,7 @@ const Branding = () => {
         id="branding-faqs"
         title={
           <>
-            Branding <br />
+            Branding <br className="sm:max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }

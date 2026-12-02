@@ -179,8 +179,10 @@ const ServicePricing = ({
           />
 
           <ul
-            className={`mt-[60px] grid gap-[30px] max-xl:hidden ${
-              plans.length === 2 ? "grid-cols-2" : "grid-cols-3"
+            className={`mt-[60px] grid gap-[30px] ${
+              plans.length === 2
+                ? "grid-cols-2 max-xl:mt-[50px] max-xl:gap-[20px] max-sm:hidden"
+                : "grid-cols-3 max-xl:hidden"
             }`}
           >
             {cards.map((card) => (
@@ -188,8 +190,12 @@ const ServicePricing = ({
             ))}
           </ul>
 
-          {/* Tablets: two plans at a time; phones: one. */}
-          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
+          {/* Two plans stay a grid on tablets; three slide two at a time. Phones: one. */}
+          <PhoneSlider
+            className={`mt-[50px] hidden max-sm:mt-[30px] ${
+              plans.length === 2 ? "max-sm:block" : "max-xl:block"
+            }`}
+          >
             {cards}
           </PhoneSlider>
 

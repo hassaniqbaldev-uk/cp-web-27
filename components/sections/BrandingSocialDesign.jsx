@@ -18,9 +18,9 @@ const BrandingSocialDesign = () => {
         id="branding-social-design"
         className="py-[120px] max-sm:py-[80px]"
       >
-        <Container className="max-sm:px-[20px]">
-          <div className="flex items-center justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[50px]">
-            <div className="flex w-[420px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-center justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[70px] max-sm:gap-[50px]">
+            <div className="flex w-[420px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 title={
                   <>
@@ -32,7 +32,7 @@ const BrandingSocialDesign = () => {
                 }
                 titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
                 subtitle="Once your brand exists, you’ll need posts, decks, brochures and event material that match it. We do this monthly or per job, so it stays consistent without hiring a full-time designer. From £300 a month."
-                subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[33px] max-xl:mx-auto max-xl:max-w-[680px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -45,13 +45,13 @@ const BrandingSocialDesign = () => {
               </div>
             </div>
 
-            <div className="relative flex w-[720px] shrink-0 gap-[20px] max-sm:w-full max-sm:gap-[10px]">
+            <div className="relative flex w-[720px] shrink-0 gap-[20px] max-xl:mx-auto max-lg:w-full max-sm:gap-[10px]">
               <Image
                 src="/images/services/laughing-emoji-branding-social.png"
                 alt=""
                 width={120}
                 height={120}
-                className="pointer-events-none absolute top-[-25px] left-[-40px] z-10 size-[70px] max-sm:top-[-26px] max-sm:left-[-14px] max-sm:size-[36px]"
+                className="pointer-events-none absolute top-[-25px] left-[-40px] z-10 size-[70px] max-lg:left-[-20px] max-sm:top-[-26px] max-sm:left-[-14px] max-sm:size-[36px]"
               />
 
               {brandingSocialPosts.map(
@@ -68,7 +68,7 @@ const BrandingSocialDesign = () => {
                 }) => (
                   <article
                     key={id}
-                    className="w-[350px] rounded-[20px] bg-white p-[18px] shadow-[16px_16px_124px_0px_#00000021] max-sm:w-auto max-sm:min-w-0 max-sm:flex-1 max-sm:basis-0 max-sm:rounded-[12px] max-sm:p-[8px]"
+                    className="w-[350px] rounded-[20px] bg-white p-[18px] shadow-[16px_16px_124px_0px_#00000021] max-lg:w-auto max-lg:min-w-0 max-lg:flex-1 max-lg:basis-0 max-sm:rounded-[12px] max-sm:p-[8px]"
                   >
                     <header className="flex items-center gap-[12px] max-sm:gap-[5px]">
                       <Image
@@ -122,7 +122,7 @@ const BrandingSocialDesign = () => {
                 alt=""
                 width={140}
                 height={140}
-                className="pointer-events-none absolute right-[-35px] bottom-[-55px] z-10 size-[80px] max-sm:right-[-10px] max-sm:bottom-[-34px] max-sm:size-[40px]"
+                className="pointer-events-none absolute right-[-35px] bottom-[-55px] z-10 size-[80px] max-lg:right-[-20px] max-sm:right-[-10px] max-sm:bottom-[-34px] max-sm:size-[40px]"
               />
             </div>
           </div>

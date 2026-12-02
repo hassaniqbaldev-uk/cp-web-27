@@ -20,8 +20,8 @@ const BrandingProcess = () => {
 
         {/* Circles are placed absolutely (positions live in the data) to get
             the staggered, overlapping wave around the centred heading. On
-            phones they drop into the flow and zig-zag down instead. */}
-        <Container className="relative z-10 h-[700px] max-sm:h-auto max-sm:px-[20px]">
+            tablets and phones they drop into the flow and zig-zag down instead. */}
+        <Container className="relative z-10 h-[700px] max-xl:h-auto max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="relative z-40 mx-auto max-w-[580px] text-center"
             title={
@@ -35,7 +35,7 @@ const BrandingProcess = () => {
             subtitleClassName="text-text-body mx-auto mt-[30px] max-w-[470px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
-          <ul className="max-sm:mt-[40px] max-sm:flex max-sm:flex-col">
+          <ul className="max-xl:mx-auto max-xl:mt-[60px] max-xl:flex max-xl:max-w-[620px] max-xl:flex-col max-sm:mt-[40px]">
             {brandingProcess.map(
               ({
                 id,
@@ -48,7 +48,7 @@ const BrandingProcess = () => {
               }) => (
                 <li
                   key={id}
-                  className={`absolute flex size-[360px] flex-col items-center justify-center rounded-full bg-white/80 px-[60px] text-center shadow-[16px_16px_124px_0px_#00000012] backdrop-blur-[20px] max-sm:relative max-sm:inset-auto max-sm:size-[260px] max-sm:self-start max-sm:px-[40px] max-sm:not-first:-mt-[40px] max-sm:even:self-end ${className}`}
+                  className={`absolute flex size-[360px] flex-col items-center justify-center rounded-full bg-white/80 px-[60px] text-center shadow-[16px_16px_124px_0px_#00000012] backdrop-blur-[20px] max-xl:relative max-xl:inset-auto max-xl:self-start max-xl:not-first:-mt-[60px] max-xl:even:self-end max-sm:size-[260px] max-sm:px-[40px] max-sm:not-first:-mt-[40px] ${className}`}
                 >
                   <Image
                     src={icon}

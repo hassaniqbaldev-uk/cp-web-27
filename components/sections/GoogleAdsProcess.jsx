@@ -8,7 +8,7 @@ import SectionHeading from "../ui/SectionHeading";
 const cards = googleAdsProcess.map(({ id, icon: Icon, title, description }) => (
   <div
     key={id}
-    className="flex min-h-[349px] flex-col items-start rounded-[20px] bg-white p-[30px] max-sm:h-full max-sm:min-h-0 max-sm:p-[24px]"
+    className="flex min-h-[349px] flex-col items-start rounded-[20px] bg-white p-[30px] max-xl:h-full max-xl:min-h-[300px] max-sm:min-h-0 max-sm:p-[24px]"
   >
     <Icon
       size={70}
@@ -41,19 +41,19 @@ const GoogleAdsProcess = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                Keywords, ads, landing page, <br className="max-sm:hidden" />
+                Keywords, ads, landing page, <br className="max-xl:hidden" />
                 <span className="text-black/50">conversion tracking.</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <ul className="mt-[70px] grid grid-cols-4 gap-[13px] max-sm:hidden">
+          <ul className="mt-[70px] grid grid-cols-4 gap-[13px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key} className="flex flex-col">
                 {card}
@@ -61,8 +61,8 @@ const GoogleAdsProcess = () => {
             ))}
           </ul>
 
-          {/* Phones: one step at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two steps at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
         </Container>

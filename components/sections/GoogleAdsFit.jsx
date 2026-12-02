@@ -5,26 +5,27 @@ import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Phones top-pad each card so the number circle isn't clipped by the slider.
+// Tablets and phones top-pad each card so the number circle isn't clipped by
+// the slider.
 const cards = googleAdsFit.map(({ id, title, description, cta }, index) => (
-  <div key={id} className="max-sm:pt-[20px]">
-    <div className="bg-grey/60 flex aspect-square flex-col items-center rounded-full pb-[52px] text-center max-sm:mx-auto max-sm:max-w-[335px] max-sm:pb-[40px]">
-      <span className="border-grey/60 mt-[-20px] flex size-[99px] shrink-0 items-center justify-center rounded-full border-2 bg-white text-[45px] leading-[45px] font-bold tracking-[-0.06em] text-black max-sm:size-[80px] max-sm:text-[36px] max-sm:leading-[36px]">
+  <div key={id} className="max-xl:pt-[20px]">
+    <div className="bg-grey/60 flex aspect-square flex-col items-center rounded-full pb-[52px] text-center max-xl:mx-auto max-xl:max-w-[380px] max-lg:pb-[40px] max-sm:max-w-[335px]">
+      <span className="border-grey/60 mt-[-20px] flex size-[99px] shrink-0 items-center justify-center rounded-full border-2 bg-white text-[45px] leading-[45px] font-bold tracking-[-0.06em] text-black max-lg:size-[80px] max-lg:text-[36px] max-lg:leading-[36px]">
         {String(index + 1).padStart(2, "0")}
       </span>
 
-      <h3 className="mt-[19px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] text-black max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">
+      <h3 className="mt-[19px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] text-black max-lg:mt-[14px] max-lg:text-[22px] max-lg:leading-[26px]">
         {title}
       </h3>
 
-      <p className="text-text-body mt-[12px] max-w-[264px] text-[16px] leading-[21px] tracking-[-0.02em] max-sm:mt-[8px] max-sm:max-w-[250px] max-sm:text-[15px] max-sm:leading-[20px]">
+      <p className="text-text-body mt-[12px] max-w-[264px] text-[16px] leading-[21px] tracking-[-0.02em] max-lg:mt-[8px] max-lg:max-w-[250px] max-lg:text-[15px] max-lg:leading-[20px]">
         {description}
       </p>
 
       <div className="mt-auto flex">
         <Button
           href={cta.href}
-          className="rounded-full bg-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[15px]"
+          className="rounded-full bg-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-lg:px-[24px] max-lg:py-[12px] max-lg:text-[15px]"
         >
           {cta.label}
         </Button>
@@ -37,22 +38,22 @@ const GoogleAdsFit = () => {
   return (
     <>
       <Section id="google-ads-fit" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title="Is Google Ads right for you?"
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
           />
 
           {/* The number circles poke out above the cards. */}
-          <ul className="mt-[92px] grid grid-cols-3 gap-[30px] max-sm:hidden">
+          <ul className="mt-[92px] grid grid-cols-3 gap-[30px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key}>{card}</li>
             ))}
           </ul>
 
-          {/* Phones: one card at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two cards at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
         </Container>

@@ -10,38 +10,38 @@ const GoogleAdsCheck = () => {
   return (
     <>
       <Section id="google-ads-check" className="pb-[120px] max-sm:pb-[80px]">
-        <Container className="max-sm:px-[20px]">
-          <div className="bg-dark-pink flex min-h-[423px] items-center justify-between rounded-[30px] pr-[52px] pl-[60px] max-sm:min-h-0 max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:px-[16px] max-sm:pt-[45px] max-sm:pb-[16px]">
-            <div className="flex flex-col items-start max-sm:items-center max-sm:text-center">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="bg-dark-pink flex min-h-[423px] items-center justify-between rounded-[30px] pr-[52px] pl-[60px] max-xl:min-h-0 max-xl:flex-col max-xl:items-stretch max-xl:gap-[45px] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:gap-[30px] max-sm:rounded-[20px] max-sm:px-[16px] max-sm:pt-[45px] max-sm:pb-[16px]">
+            <div className="flex flex-col items-start max-xl:items-center max-xl:text-center">
               <SectionHeading
                 title={
                   <>
-                    See where your ad <br className="max-sm:hidden" />
+                    See where your ad <br className="max-xl:hidden" />
                     budget goes.
                   </>
                 }
-                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance max-sm:whitespace-normal"
+                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[30px] max-sm:leading-[32px]"
                 subtitle={
                   <>
                     Share your ad account and landing{" "}
-                    <br className="max-sm:hidden" />
+                    <br className="max-xl:hidden" />
                     page. We’ll break it down.
                   </>
                 }
-                subtitleClassName="mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em] whitespace-nowrap text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px] max-sm:whitespace-normal"
+                subtitleClassName="mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
                 <Button
                   href="/contact"
-                  className="mt-[62px] rounded-full bg-white px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:mt-[24px] max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[15px] [&:active]:bg-black! [&:hover]:bg-black!"
+                  className="mt-[62px] rounded-full bg-white px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-xl:mt-[35px] max-sm:mt-[24px] max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[15px] [&:active]:bg-black! [&:hover]:bg-black!"
                 >
                   Get a free ads review
                 </Button>
               </div>
             </div>
 
-            <div className="flex items-stretch max-sm:flex-col max-sm:gap-[12px]">
+            <div className="flex items-stretch max-xl:self-center max-sm:flex-col max-sm:gap-[12px] max-sm:self-stretch">
               {/* Example search ad, decorative only. */}
               <div
                 aria-hidden="true"
@@ -81,7 +81,7 @@ const GoogleAdsCheck = () => {
                 {googleAdsChecks.map(
                   ({ id, icon: Icon, iconClassName, title }) => (
                     <li key={id} className="flex items-center max-sm:min-w-0">
-                      <span className="w-[117px] border-t-2 border-dashed border-white max-sm:hidden" />
+                      <span className="w-[117px] border-t-2 border-dashed border-white max-lg:w-[70px] max-sm:hidden" />
 
                       <span className="z-10 mr-[-5px] ml-[-5px] size-[10px] shrink-0 rounded-full bg-white max-sm:hidden" />
 

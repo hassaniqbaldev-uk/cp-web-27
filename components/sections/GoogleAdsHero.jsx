@@ -8,7 +8,7 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = googleAdsHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
@@ -51,9 +51,9 @@ const GoogleAdsHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 my-auto pt-[205px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[60px]">
-            <div className="flex w-[520px] min-w-0 flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="relative z-10 my-auto pt-[205px] pb-[64px] max-xl:px-[40px] max-xl:pt-[150px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[60px]">
+            <div className="flex w-[520px] min-w-0 flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 as="h1"
                 title={
@@ -68,7 +68,7 @@ const GoogleAdsHero = () => {
                 }
                 titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] whitespace-nowrap text-white max-sm:text-[40px] max-sm:leading-[42px] max-sm:whitespace-normal"
                 subtitle="We run the ads and build the page they land on, then measure enquiries and sales, not clicks."
-                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -93,7 +93,7 @@ const GoogleAdsHero = () => {
               </Link>
             </div>
 
-            <div className="relative h-[490px] w-[661px] shrink-0 max-sm:aspect-[661/490] max-sm:h-auto max-sm:w-full">
+            <div className="relative h-[490px] w-[661px] shrink-0 max-xl:mx-auto max-sm:aspect-[661/490] max-sm:h-auto max-sm:w-full">
               <span className="pointer-events-none absolute top-[-180px] left-[20px] h-[700px] w-[720px] bg-[radial-gradient(closest-side,rgba(120,120,120,0.5)_0%,rgba(120,120,120,0.2)_50%,rgba(120,120,120,0)_100%)] max-sm:top-[-36.7%] max-sm:left-[3%] max-sm:h-[142.9%] max-sm:w-[108.9%]" />
 
               {/* Two copies: sharp at the top right, blurring and darkening towards the
@@ -193,7 +193,7 @@ const GoogleAdsHero = () => {
             </div>
           </div>
 
-          <ul className="mt-[86px] flex items-center justify-between gap-[20px] max-sm:hidden">
+          <ul className="mt-[86px] flex items-center justify-between gap-[20px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -201,7 +201,7 @@ const GoogleAdsHero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[80px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

@@ -21,19 +21,19 @@ const ServiceResults = ({
     ({ id: itemId, image, imageAlt, title: name, description, stats }) => (
       <div
         key={itemId}
-        className="relative flex flex-1 flex-col rounded-[20px] bg-white p-[30px] pb-[50px] before:absolute before:inset-0 before:-z-10 before:rounded-[20px] before:shadow-[16px_16px_150px_0px_#00000017] max-sm:h-full max-sm:border max-sm:border-black/10 max-sm:p-[14px] max-sm:pb-[30px] max-sm:before:shadow-none"
+        className="relative flex flex-1 flex-col rounded-[20px] bg-white p-[30px] pb-[50px] before:absolute before:inset-0 before:-z-10 before:rounded-[20px] before:shadow-[16px_16px_150px_0px_#00000017] max-lg:h-full max-lg:border max-lg:border-black/10 max-lg:before:shadow-none max-sm:p-[14px] max-sm:pb-[30px]"
       >
         <div className="bg-orange/10 relative h-[387px] overflow-hidden rounded-[20px] max-sm:h-[220px] max-sm:rounded-[14px]">
           <Image
             src={image}
             alt={imageAlt}
             fill
-            sizes="(max-width: 479px) 100vw, 525px"
+            sizes="(max-width: 1023px) 100vw, 525px"
             className="object-cover"
           />
         </div>
 
-        <div className="px-[30px] max-sm:px-[6px]">
+        <div className="px-[30px] max-xl:px-[10px] max-sm:px-[6px]">
           <h3 className="mt-[32px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] text-black max-sm:mt-[20px] max-sm:text-[26px] max-sm:leading-[30px]">
             {name}
           </h3>
@@ -42,11 +42,11 @@ const ServiceResults = ({
             {description}
           </p>
 
-          <ul className="mt-[40px] flex max-sm:mt-[24px] max-sm:grid max-sm:grid-cols-3">
+          <ul className="mt-[40px] flex max-xl:grid max-xl:grid-cols-3 max-sm:mt-[24px]">
             {stats.map(({ id: statId, icon: Icon, value, label }) => (
               <li
                 key={statId}
-                className="flex flex-col items-start border-l border-black/20 px-[41px] first:border-l-0 first:pl-0 last:pr-0 max-sm:px-[12px]"
+                className="flex flex-col items-start border-l border-black/20 px-[41px] first:border-l-0 first:pl-0 last:pr-0 max-xl:px-[16px] max-sm:px-[12px]"
               >
                 <span
                   className={`flex size-[45px] items-center justify-center rounded-full max-sm:size-[36px] ${iconClassName}`}
@@ -54,7 +54,7 @@ const ServiceResults = ({
                   <Icon size={20} className="max-sm:size-[16px]" />
                 </span>
 
-                <span className="mt-[8px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-sm:text-[24px] max-sm:leading-[30px]">
+                <span className="mt-[8px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-xl:text-[28px] max-xl:leading-[34px] max-sm:text-[24px] max-sm:leading-[30px]">
                   {value}
                 </span>
 
@@ -85,17 +85,17 @@ const ServiceResults = ({
           />
         )}
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={title}
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
             subtitle={subtitle}
-            subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-xl:mx-auto max-xl:max-w-[760px] max-xl:text-balance max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
           {/* The shadows sit behind both cards so one never darkens the other. */}
-          <ul className="isolate mt-[65px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+          <ul className="isolate mt-[65px] grid grid-cols-2 gap-[30px] max-xl:mt-[50px] max-xl:gap-[20px] max-lg:hidden">
             {cards.map((card) => (
               <li key={card.key} className="flex flex-col">
                 {card}
@@ -103,8 +103,11 @@ const ServiceResults = ({
             ))}
           </ul>
 
-          {/* Phones: one result at a time. */}
-          <PhoneSlider className="isolate mt-[30px] hidden max-sm:block">
+          {/* Below 1024: one result at a time. */}
+          <PhoneSlider
+            tabletPerView={1}
+            className="isolate mt-[50px] hidden max-lg:block max-sm:mt-[30px]"
+          >
             {cards}
           </PhoneSlider>
 

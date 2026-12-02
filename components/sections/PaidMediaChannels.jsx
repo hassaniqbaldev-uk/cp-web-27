@@ -17,7 +17,7 @@ const cards = paidMediaChannels.map(
   ({ id, logos: names, title, description, cta }) => (
     <div
       key={id}
-      className="bg-grey/50 flex min-h-[547px] flex-col items-center rounded-[20px] px-[40px] py-[50px] text-center max-sm:h-full max-sm:min-h-0 max-sm:px-[22px] max-sm:py-[36px]"
+      className="bg-grey/50 flex min-h-[547px] flex-col items-center rounded-[20px] px-[40px] py-[50px] text-center max-xl:h-full max-xl:min-h-[500px] max-lg:px-[24px] max-sm:min-h-0 max-sm:px-[22px] max-sm:py-[36px]"
     >
       <div className="flex gap-[12px] max-sm:gap-[10px]">
         {names.map((name) => {
@@ -26,7 +26,7 @@ const cards = paidMediaChannels.map(
           return (
             <span
               key={name}
-              className="flex size-[134px] items-center justify-center rounded-[20px] bg-white max-sm:size-[100px] max-sm:[&>*]:size-[60px]"
+              className="flex size-[134px] items-center justify-center rounded-[20px] bg-white max-lg:size-[100px] max-lg:[&>*]:size-[60px]"
             >
               <Logo />
             </span>
@@ -58,7 +58,7 @@ const PaidMediaChannels = () => {
   return (
     <>
       <Section id="paid-media-channels" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -70,7 +70,7 @@ const PaidMediaChannels = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
-          <ul className="mt-[65px] grid grid-cols-3 gap-[30px] max-sm:hidden">
+          <ul className="mt-[65px] grid grid-cols-3 gap-[30px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key} className="flex flex-col">
                 {card}
@@ -78,8 +78,8 @@ const PaidMediaChannels = () => {
             ))}
           </ul>
 
-          {/* Phones: one channel at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets: two channels at a time; phones: one. */}
+          <PhoneSlider className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]">
             {cards}
           </PhoneSlider>
         </Container>

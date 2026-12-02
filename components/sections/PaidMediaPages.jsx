@@ -24,7 +24,7 @@ const cards = paidMediaPages.map(
     return (
       <div
         key={id}
-        className="flex min-h-[730px] flex-1 flex-col items-start rounded-[20px] bg-white p-[40px] max-sm:h-full max-sm:min-h-0 max-sm:p-[20px] max-sm:pt-[24px]"
+        className="flex min-h-[730px] flex-1 flex-col items-start rounded-[20px] bg-white p-[40px] max-xl:h-full max-xl:min-h-0 max-sm:p-[20px] max-sm:pt-[24px]"
       >
         <span
           className={`rounded-full px-[20px] py-[9px] text-[18px] leading-[25px] font-semibold tracking-[-0.02em] uppercase max-sm:px-[14px] max-sm:py-[6px] max-sm:text-[13px] max-sm:leading-[18px] ${tagClassName}`}
@@ -120,7 +120,7 @@ const PaidMediaPages = () => {
       >
         <Starfield className="absolute bottom-[-60px] left-1/2 z-0 h-[320px] w-[1170px] -translate-x-1/2 mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:w-[500px]" />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -128,14 +128,14 @@ const PaidMediaPages = () => {
                 <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
                   Landing pages for
                 </span>{" "}
-                <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
                 search and for social.
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[32px] max-sm:leading-[34px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
-          <ul className="mt-[75px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+          <ul className="mt-[75px] grid grid-cols-2 gap-[30px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key} className="flex flex-col">
                 {card}
@@ -143,8 +143,11 @@ const PaidMediaPages = () => {
             ))}
           </ul>
 
-          {/* Phones: one page type at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block [&_.swiper-pagination-bullet]:bg-white!">
+          {/* Tablets and phones: one page type at a time. */}
+          <PhoneSlider
+            tabletPerView={1}
+            className="mt-[50px] hidden max-xl:block max-sm:mt-[30px] [&_.swiper-pagination-bullet]:bg-white!"
+          >
             {cards}
           </PhoneSlider>
         </Container>

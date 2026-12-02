@@ -8,19 +8,20 @@ const SeoNeeds = () => {
   return (
     <>
       <Section id="seo-needs" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                SEO Audits, SEO & Migrations: <br />
+                SEO Audits, SEO & Migrations:{" "}
+                <br className="sm:max-xl:hidden" />
                 <span className="text-black/50">what do you need?</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <ul className="mt-[60px] flex justify-between max-sm:mt-[40px] max-sm:flex-col max-sm:gap-[40px]">
+          <ul className="mt-[60px] flex justify-between max-xl:flex-wrap max-xl:justify-center max-xl:gap-x-[60px] max-xl:gap-y-[50px] max-sm:mt-[40px] max-sm:flex-col max-sm:flex-nowrap max-sm:gap-[40px]">
             {seoNeeds.map(({ id, title, description, cta }, index) => (
               <li
                 key={id}

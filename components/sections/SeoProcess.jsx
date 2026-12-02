@@ -22,12 +22,12 @@ const SeoProcess = () => {
 
         <Starfield className="absolute bottom-[-50px] left-1/2 z-0 h-[260px] w-[1260px] -translate-x-1/2 mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                How our <br className="max-sm:hidden" />
+                How our <br className="max-xl:hidden" />
                 <span className="text-orange">SEO works</span>
               </>
             }
@@ -37,9 +37,9 @@ const SeoProcess = () => {
           />
 
           {/* Pulled up so the outer circles sit either side of the heading.
-              Offsets and overlaps live in the data. On phones they zig-zag
-              down in the flow instead, each one over the one above. */}
-          <ul className="mt-[-115px] flex items-start justify-center max-sm:mt-[40px] max-sm:flex-col">
+              Offsets and overlaps live in the data. On tablets and phones they
+              zig-zag down in the flow instead, each one over the one above. */}
+          <ul className="mt-[-115px] flex items-start justify-center max-xl:mx-auto max-xl:mt-[60px] max-xl:max-w-[620px] max-xl:flex-col max-sm:mt-[40px]">
             {seoProcess.map(
               ({
                 id,
@@ -53,7 +53,7 @@ const SeoProcess = () => {
               }) => (
                 <li
                   key={id}
-                  className={`flex size-[348px] shrink-0 flex-col items-center rounded-full bg-white pt-[55px] text-center even:z-10 even:border even:border-white/50 even:bg-white/40 even:backdrop-blur-[10px] ${className} max-sm:relative max-sm:ml-0! max-sm:size-[260px] max-sm:pt-[36px] max-sm:not-first:-mt-[30px]! max-sm:first:mt-0! max-sm:even:z-auto max-sm:even:self-end`}
+                  className={`flex size-[348px] shrink-0 flex-col items-center rounded-full bg-white pt-[55px] text-center even:z-10 even:border even:border-white/50 even:bg-white/40 even:backdrop-blur-[10px] ${className} max-xl:relative max-xl:ml-0! max-xl:not-first:-mt-[50px]! max-xl:first:mt-0! max-xl:even:z-auto max-xl:even:self-end max-sm:size-[260px] max-sm:pt-[36px] max-sm:not-first:-mt-[30px]!`}
                 >
                   <Image
                     src={icon}

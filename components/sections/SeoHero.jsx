@@ -14,7 +14,7 @@ import HeroPopover from "../ui/HeroPopover";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = seoHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
@@ -57,9 +57,9 @@ const SeoHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 my-auto pt-[200px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[70px]">
-            <div className="flex w-[480px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="relative z-10 my-auto pt-[200px] pb-[64px] max-xl:px-[40px] max-xl:pt-[150px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[70px]">
+            <div className="flex w-[480px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 as="h1"
                 title={
@@ -71,9 +71,9 @@ const SeoHero = () => {
                     searches that turn into work.
                   </>
                 }
-                titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px] max-sm:text-balance"
+                titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[40px] max-sm:leading-[42px]"
                 subtitle="We find what your customers search for, then make sure the right page ranks and turns visits into enquiries."
-                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -98,7 +98,7 @@ const SeoHero = () => {
               </Link>
             </div>
 
-            <div className="relative h-[487px] w-[636px] shrink-0 max-sm:aspect-[636/487] max-sm:h-auto max-sm:w-full">
+            <div className="relative h-[487px] w-[636px] shrink-0 max-xl:mx-auto max-sm:aspect-[636/487] max-sm:h-auto max-sm:w-full">
               <span className="pointer-events-none absolute top-[0px] left-[90px] size-[450px] rounded-full bg-white/30 blur-[100px] max-sm:left-[40px] max-sm:size-[240px] max-sm:blur-[60px]" />
 
               {seoHeroPopovers.map(({ id, ...popover }) => (
@@ -137,7 +137,7 @@ const SeoHero = () => {
             </div>
           </div>
 
-          <ul className="mt-[100px] flex items-center justify-between gap-[20px] max-sm:hidden">
+          <ul className="mt-[100px] flex items-center justify-between gap-[20px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -145,7 +145,7 @@ const SeoHero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[80px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

@@ -28,7 +28,7 @@ const Seo = () => {
         id="seo-case-studies"
         title={
           <>
-            Results, including rebuilds <br className="max-sm:hidden" />
+            Results, including rebuilds <br className="max-xl:hidden" />
             <span className="text-black/50">where rankings were kept</span>
           </>
         }
@@ -55,7 +55,7 @@ const Seo = () => {
         note={
           <>
             Small SEO agencies typically charge £1,000 to £2,500 a month. Ours
-            start from £500, <br className="max-sm:hidden" />
+            start from £500, <br className="max-xl:hidden" />
             on a rolling monthly contract.
           </>
         }
@@ -76,10 +76,10 @@ const Seo = () => {
           <ServiceFooterCta
             title={
               <>
-                Not being <br />
+                Not being <br className="sm:max-xl:hidden" />
                 found for the{" "}
-                <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent max-sm:mx-auto">
-                  searches <br className="max-sm:hidden" />
+                <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent max-xl:mx-auto">
+                  searches <br className="max-xl:hidden" />
                   that matter?
                 </span>
               </>

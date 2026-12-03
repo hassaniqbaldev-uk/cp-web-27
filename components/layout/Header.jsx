@@ -17,7 +17,7 @@ import {
 import Image from "next/image";
 import { contactPhone, mainNavigation } from "@/config/navigation";
 import { useLenis } from "lenis/react";
-import { ArrowRight, ChevronDown, Phone } from "lucide-react";
+import { ArrowRight, ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -190,7 +190,13 @@ const Header = () => {
         <div className="flex items-center gap-[10px] max-xl:hidden">
           <DropdownMenu modal={false}>
             <DropdownMenuTrigger className="bg-dark-pink inline-flex size-[53px] cursor-pointer items-center justify-center rounded-full text-white">
-              <Phone size={24} strokeWidth={2} />
+              <Image
+                src="/icons/phone-icon.svg"
+                alt=""
+                width={30}
+                height={30}
+                className="size-[24px] shrink-0"
+              />
             </DropdownMenuTrigger>
 
             <DropdownMenuContent
@@ -225,7 +231,13 @@ const Header = () => {
             aria-label={`Call ${contactPhone.label}`}
             className="bg-dark-pink flex size-[50px] shrink-0 items-center justify-center rounded-full text-white max-sm:hidden"
           >
-            <Phone size={22} strokeWidth={2} />
+            <Image
+              src="/icons/phone-icon.svg"
+              alt=""
+              width={30}
+              height={30}
+              className="size-[22px] shrink-0"
+            />
           </a>
 
           <button
@@ -336,7 +348,13 @@ const Header = () => {
               href={contactPhone.href}
               className="flex w-full items-center justify-center gap-[10px] rounded-full border border-white/40 px-[24px] py-[16px] text-[14px] font-extrabold tracking-[-0.02em] text-white uppercase"
             >
-              <Phone size={18} strokeWidth={2} />
+              <Image
+                src="/icons/phone-icon.svg"
+                alt=""
+                width={30}
+                height={30}
+                className="size-[18px] shrink-0"
+              />
               {contactPhone.label}
             </a>
           </div>

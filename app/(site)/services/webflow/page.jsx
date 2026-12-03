@@ -55,7 +55,7 @@ const Webflow = () => {
         note={
           <>
             Agencies typically charge $5,000 to $15,000 for a small Webflow{" "}
-            <br className="max-sm:hidden" />
+            <br className="max-xl:hidden" />
             marketing site. Ours start from £1,500.
           </>
         }
@@ -65,7 +65,7 @@ const Webflow = () => {
         id="webflow-faqs"
         title={
           <>
-            Webflow <br className="max-sm:hidden" />
+            Webflow <br className="max-xl:hidden" />
             <span className="text-black/50">questions</span>
           </>
         }
@@ -80,9 +80,9 @@ const Webflow = () => {
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   Marketing
                 </span>{" "}
-                <br className="max-sm:hidden" />
-                team <br className="sm:hidden" />
-                wants to <br className="max-sm:hidden" />
+                <br className="max-xl:hidden" />
+                team <br className="xl:hidden" />
+                wants to <br className="max-xl:hidden" />
                 own the site?
               </>
             }

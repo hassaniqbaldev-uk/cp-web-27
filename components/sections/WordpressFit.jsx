@@ -10,7 +10,7 @@ const cards = wordpressFit.map(
   ({ id, icon: Icon, title, points, note, cta, featured }) => (
     <div
       key={id}
-      className={`flex h-full min-h-[555px] flex-col items-start rounded-[20px] p-[45px] shadow-[0px_4px_74px_0px_#00000014] max-sm:min-h-0 max-sm:p-[24px] max-sm:shadow-none ${
+      className={`flex h-full min-h-[555px] flex-col items-start rounded-[20px] p-[45px] shadow-[0px_4px_74px_0px_#00000014] max-xl:min-h-0 max-xl:shadow-none max-sm:p-[24px] ${
         featured ? "bg-orange text-white" : "bg-white text-black"
       }`}
     >
@@ -65,7 +65,7 @@ const WordpressFit = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -77,14 +77,17 @@ const WordpressFit = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"
           />
 
-          <ul className="mt-[70px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+          <ul className="mt-[70px] grid grid-cols-2 gap-[30px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key}>{card}</li>
             ))}
           </ul>
 
-          {/* Phones: one card at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets and phones: one card at a time. */}
+          <PhoneSlider
+            tabletPerView={1}
+            className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]"
+          >
             {cards}
           </PhoneSlider>
         </Container>

@@ -8,7 +8,7 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = wordpressHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
@@ -51,9 +51,9 @@ const WordpressHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 my-auto pt-[205px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[60px]">
-            <div className="flex w-[520px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="relative z-10 my-auto pt-[205px] pb-[64px] max-xl:px-[40px] max-xl:pt-[150px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[80px] max-sm:gap-[60px]">
+            <div className="flex w-[520px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 as="h1"
                 title={
@@ -68,7 +68,7 @@ const WordpressHero = () => {
                 }
                 titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
                 subtitle="Custom Wordpress design and development: fast, secure, and easy to edit after launch."
-                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -93,7 +93,7 @@ const WordpressHero = () => {
               </Link>
             </div>
 
-            <div className="relative h-[490px] w-[661px] shrink-0 max-sm:aspect-[661/490] max-sm:h-auto max-sm:w-full">
+            <div className="relative h-[490px] w-[661px] shrink-0 max-xl:mx-auto max-sm:aspect-[661/490] max-sm:h-auto max-sm:w-full">
               {/* Runs past the Container so the laptop reaches the screen edge. */}
               <Image
                 src="/images/services/laptop-wordpress-hero.png"
@@ -112,7 +112,7 @@ const WordpressHero = () => {
                 className="pointer-events-none absolute top-[-37px] left-[480px] z-10 size-[159px] rounded-full object-contain shadow-[0px_4px_44px_0px_#2E7BFF99] max-sm:top-[-7.6%] max-sm:left-[72.6%] max-sm:aspect-square max-sm:size-auto max-sm:w-[24%]"
               />
 
-              <div className="gradient-border absolute top-[343px] left-[-46px] z-10 flex w-[185px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[18px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[64%] max-sm:left-[-8px] max-sm:w-[136px] max-sm:px-[8px] max-sm:py-[12px]">
+              <div className="gradient-border absolute top-[343px] left-[-46px] z-10 flex w-[185px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[18px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-lg:left-[-16px] max-sm:top-[64%] max-sm:left-[-8px] max-sm:w-[136px] max-sm:px-[8px] max-sm:py-[12px]">
                 <span className="text-[20px] leading-[26px] font-bold tracking-[-0.05em] whitespace-nowrap text-white max-sm:text-[14px] max-sm:leading-[18px]">
                   Focused <br />
                   <span className="text-blue">Wordpress</span> builds <br />
@@ -126,7 +126,7 @@ const WordpressHero = () => {
             </div>
           </div>
 
-          <ul className="mt-[100px] flex items-center justify-between gap-[20px] max-sm:hidden">
+          <ul className="mt-[100px] flex items-center justify-between gap-[20px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -134,7 +134,7 @@ const WordpressHero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[80px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

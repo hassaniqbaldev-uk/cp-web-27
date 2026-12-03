@@ -60,7 +60,7 @@ const Wordpress = () => {
         id="wordpress-faqs"
         title={
           <>
-            Wordpress <br className="max-sm:hidden" />
+            Wordpress <br className="max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -75,12 +75,12 @@ const Wordpress = () => {
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   Rebuilding,
                 </span>{" "}
-                <br />
+                <br className="sm:max-xl:hidden" />
                 <span className="mr-[-0.07em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   migrating
                 </span>{" "}
                 or <br />
-                stuck with a <br className="max-sm:hidden" />
+                stuck with a <br className="max-xl:hidden" />
                 theme?
               </>
             }

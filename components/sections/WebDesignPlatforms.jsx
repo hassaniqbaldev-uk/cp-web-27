@@ -26,7 +26,7 @@ const WebDesignPlatforms = () => {
           className="pointer-events-none absolute bottom-0 left-1/2 z-0 -translate-x-1/2"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -37,9 +37,9 @@ const WebDesignPlatforms = () => {
                 </span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[36px] max-sm:leading-[38px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
             subtitle="We recommend the platform that suits your team, your content and your budget, not the one we happen to prefer."
-            subtitleClassName="mx-auto mt-[25px] max-w-[760px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="mx-auto mt-[25px] max-w-[760px] max-xl:max-w-[640px] max-xl:text-balance text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
           <Tabs.Root value={activeId} onValueChange={setActiveId}>
@@ -73,21 +73,21 @@ const WebDesignPlatforms = () => {
                 <Tabs.Panel
                   key={id}
                   value={id}
-                  className="mx-auto flex min-h-[363px] w-[1068px] items-stretch rounded-[30px] bg-white py-[58px] pr-[65px] pl-[68px] max-sm:min-h-0 max-sm:w-full max-sm:flex-col max-sm:gap-[24px] max-sm:rounded-[20px] max-sm:p-[24px]"
+                  className="mx-auto flex min-h-[363px] w-[1068px] items-stretch rounded-[30px] bg-white py-[58px] pr-[65px] pl-[68px] max-xl:min-h-0 max-xl:w-full max-xl:flex-col max-xl:gap-[35px] max-xl:p-[50px] max-sm:gap-[24px] max-sm:rounded-[20px] max-sm:p-[24px]"
                 >
-                  <div className="flex flex-1 flex-col justify-between gap-[30px] max-sm:gap-[12px]">
-                    <h3 className="mt-[10px] text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:mt-0 max-sm:text-[36px] max-sm:leading-[38px]">
+                  <div className="flex flex-1 flex-col justify-between gap-[30px] max-xl:gap-[20px] max-sm:gap-[12px]">
+                    <h3 className="mt-[10px] text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:mt-0 max-sm:text-[36px] max-sm:leading-[38px]">
                       {name}
                     </h3>
 
-                    <p className="text-text-body max-w-[385px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:text-[16px] max-sm:leading-[24px]">
+                    <p className="text-text-body max-w-[385px] text-[22px] leading-[33px] tracking-[-0.02em] max-xl:max-w-none max-sm:text-[16px] max-sm:leading-[24px]">
                       {description}
                     </p>
                   </div>
 
-                  <span className="w-px shrink-0 bg-black/20 max-sm:h-px max-sm:w-full" />
+                  <span className="w-px shrink-0 bg-black/20 max-xl:h-px max-xl:w-full" />
 
-                  <div className="flex w-[460px] shrink-0 flex-col items-start justify-between gap-[30px] pl-[128px] max-sm:w-full max-sm:gap-[24px] max-sm:pl-0">
+                  <div className="flex w-[460px] shrink-0 flex-col items-start justify-between gap-[30px] pl-[128px] max-xl:w-full max-xl:pl-0 max-sm:gap-[24px]">
                     <div>
                       <p className="text-[22px] leading-[28px] font-bold tracking-[-0.02em] text-black uppercase max-sm:text-[16px] max-sm:leading-[22px]">
                         Best for:

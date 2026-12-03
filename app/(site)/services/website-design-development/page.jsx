@@ -62,7 +62,7 @@ const WebsiteDesignDevelopment = () => {
         id="web-design-faqs"
         title={
           <>
-            Web design <br />
+            Web design <br className="sm:max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }

@@ -7,7 +7,7 @@ import SectionHeading from "../ui/SectionHeading";
 const ShopifyMigration = () => {
   return (
     <>
-      <Section id="shopify-migration" className="py-[120px] max-sm:py-[80px]">
+      <Section id="shopify-migration" className="pb-[120px] max-sm:py-[80px]">
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <div className="bg-blue flex min-h-[426px] items-center justify-between rounded-[20px] pr-[47px] pl-[60px] max-xl:min-h-0 max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:gap-[30px] max-sm:px-[18px] max-sm:pt-[40px] max-sm:pb-[24px]">
             <div className="flex flex-col items-start max-xl:items-center max-xl:text-center">

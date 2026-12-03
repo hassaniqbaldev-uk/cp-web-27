@@ -8,19 +8,19 @@ const ShopifyMigration = () => {
   return (
     <>
       <Section id="shopify-migration" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
-          <div className="bg-blue flex min-h-[426px] items-center justify-between rounded-[20px] pr-[47px] pl-[60px] max-sm:min-h-0 max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px] max-sm:px-[18px] max-sm:pt-[40px] max-sm:pb-[24px]">
-            <div className="flex flex-col items-start max-sm:items-center max-sm:text-center">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="bg-blue flex min-h-[426px] items-center justify-between rounded-[20px] pr-[47px] pl-[60px] max-xl:min-h-0 max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:gap-[30px] max-sm:px-[18px] max-sm:pt-[40px] max-sm:pb-[24px]">
+            <div className="flex flex-col items-start max-xl:items-center max-xl:text-center">
               <SectionHeading
                 title={
                   <>
-                    Migrating to Shopify <br className="max-sm:hidden" />
-                    or stuck with a theme <br className="max-sm:hidden" />
-                    that fights the range? <br className="max-sm:hidden" />
+                    Migrating to Shopify <br className="max-xl:hidden" />
+                    or stuck with a theme <br className="max-xl:hidden" />
+                    that fights the range? <br className="max-xl:hidden" />
                     Send us the store URL.
                   </>
                 }
-                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-sm:text-[26px] max-sm:leading-[30px] max-sm:text-balance max-sm:whitespace-normal"
+                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[26px] max-sm:leading-[30px]"
               />
 
               <div className="flex">
@@ -38,7 +38,7 @@ const ShopifyMigration = () => {
               alt="A limited theme moving to a new Shopify store"
               width={616}
               height={347}
-              className="h-auto w-[616px] shrink-0 max-sm:w-full"
+              className="h-auto w-[616px] max-w-full shrink-0 max-xl:self-center max-sm:w-full"
             />
           </div>
         </Container>

@@ -13,7 +13,7 @@ const ShopifyBuild = () => {
         id="shopify-build"
         className="overflow-hidden bg-[linear-gradient(90deg,#EFF8E1_60%,#F9FCF3_100%)] pt-[120px] max-sm:pt-[80px]"
       >
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -25,10 +25,10 @@ const ShopifyBuild = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[28px] max-sm:leading-[30px]"
           />
 
-          <div className="mt-[95px] flex items-start gap-[65px] max-sm:mt-[30px] max-sm:flex-col-reverse max-sm:items-stretch max-sm:gap-[50px]">
+          <div className="mt-[95px] flex items-start gap-[65px] max-xl:mt-[50px] max-xl:flex-col-reverse max-xl:items-stretch max-xl:gap-[80px] max-sm:mt-[30px] max-sm:gap-[50px]">
             {/* The store runs off the bottom of the section; the tag overlaps its corner.
-                On phones it comes last, under the cards and points. */}
-            <div className="grid w-[450px] shrink-0 max-sm:w-full">
+                On tablets and phones it comes last, under the cards and points. */}
+            <div className="grid w-[450px] shrink-0 max-xl:mx-auto max-sm:w-full">
               <div className="col-start-1 row-start-1 h-[645px] overflow-hidden rounded-t-[20px] mask-[linear-gradient(to_bottom,#000_80%,transparent_100%)] max-sm:h-[420px] max-sm:rounded-t-[16px]">
                 <Image
                   src="/images/services/store-shopify-build.png"
@@ -48,9 +48,9 @@ const ShopifyBuild = () => {
               />
             </div>
 
-            <div className="min-w-0 flex-1 pb-[76px] max-sm:pb-0">
+            <div className="min-w-0 flex-1 pb-[76px] max-xl:pb-0">
               {/* Runs past the Container to the screen edge. */}
-              <div className="mr-[calc((1200px-100vw)/2)] mask-[linear-gradient(to_right,transparent_0%,#000_4%,#000_75%,transparent_100%)] max-sm:-mx-[20px] max-sm:mask-none">
+              <div className="mr-[calc((1200px-100vw)/2)] mask-[linear-gradient(to_right,transparent_0%,#000_4%,#000_75%,transparent_100%)] max-xl:-mx-[40px] max-xl:mask-none max-sm:-mx-[20px]">
                 <DragMarquee
                   pauseOnHover
                   trackClassName="flex w-max items-stretch"
@@ -83,7 +83,7 @@ const ShopifyBuild = () => {
                 {shopifyBuildPoints.map((point) => (
                   <li
                     key={point}
-                    className="flex h-[57px] items-center gap-[10px] border-b border-black/20 text-[22px] tracking-[-0.02em] text-black last:border-b-0 max-sm:h-auto max-sm:py-[12px] max-sm:text-[16px] max-sm:leading-[22px]"
+                    className="flex h-[57px] items-center gap-[10px] border-b border-black/20 text-[22px] tracking-[-0.02em] text-black last:border-b-0 max-xl:h-auto max-xl:min-h-[57px] max-xl:py-[12px] max-sm:min-h-0 max-sm:text-[16px] max-sm:leading-[22px]"
                   >
                     <LuCircleCheckBig
                       size={20}

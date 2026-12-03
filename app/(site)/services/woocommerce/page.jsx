@@ -32,7 +32,7 @@ const Woocommerce = () => {
         title={
           <>
             How much does a <br />
-            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent max-sm:inline-block max-sm:text-balance">
+            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent max-xl:inline-block max-xl:text-balance">
               WooCommerce store cost?
             </span>
           </>
@@ -47,8 +47,8 @@ const Woocommerce = () => {
         id="woocommerce-faqs"
         title={
           <>
-            Woo <br />
-            Commerce <br className="max-sm:hidden" />
+            Woo <br className="sm:max-xl:hidden" />
+            Commerce <br className="max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -60,12 +60,12 @@ const Woocommerce = () => {
           <ServiceFooterCta
             title={
               <>
-                A product <br className="max-sm:hidden" />
+                A product <br className="max-xl:hidden" />
                 that doesn’t <br />
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   fit a standard
                 </span>{" "}
-                <br />
+                <br className="lg:max-xl:hidden" />
                 <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
                   catalogue?
                 </span>

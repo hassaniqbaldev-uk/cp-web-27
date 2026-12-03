@@ -11,7 +11,7 @@ const cards = woocommerceFit.map(
   ({ id, icon: Icon, title, points, dark, showNote }) => (
     <div
       key={id}
-      className={`flex h-full min-h-[489px] flex-col items-start rounded-[30px] p-[45px] shadow-[16px_16px_150px_0px_#0000003B] max-sm:min-h-0 max-sm:rounded-[20px] max-sm:p-[24px] max-sm:shadow-none ${
+      className={`flex h-full min-h-[489px] flex-col items-start rounded-[30px] p-[45px] shadow-[16px_16px_150px_0px_#0000003B] max-xl:min-h-0 max-xl:shadow-none max-sm:rounded-[20px] max-sm:p-[24px] ${
         dark ? "bg-black text-white" : "bg-white text-black"
       }`}
     >
@@ -67,14 +67,14 @@ const WoocommerceFit = () => {
         id="woocommerce-fit"
         className="bg-grey/40 overflow-hidden py-[120px] max-sm:py-[80px]"
       >
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title="WooCommerce, or shopify"
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
           />
 
-          <ul className="mt-[60px] grid grid-cols-2 gap-[30px] max-sm:hidden">
+          <ul className="mt-[60px] grid grid-cols-2 gap-[30px] max-xl:hidden">
             {cards.map((card, index) => (
               <li key={card.key} className={index === 0 ? "z-10" : ""}>
                 {card}
@@ -82,8 +82,11 @@ const WoocommerceFit = () => {
             ))}
           </ul>
 
-          {/* Phones: one card at a time. */}
-          <PhoneSlider className="mt-[30px] hidden max-sm:block">
+          {/* Tablets and phones: one card at a time. */}
+          <PhoneSlider
+            tabletPerView={1}
+            className="mt-[50px] hidden max-xl:block max-sm:mt-[30px]"
+          >
             {cards}
           </PhoneSlider>
 

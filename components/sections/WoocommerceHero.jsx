@@ -8,7 +8,7 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = woocommerceHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
@@ -51,9 +51,9 @@ const WoocommerceHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 my-auto pt-[205px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[60px]">
-            <div className="flex w-[520px] min-w-0 flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="relative z-10 my-auto pt-[205px] pb-[64px] max-xl:px-[40px] max-xl:pt-[150px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[80px] max-sm:gap-[60px]">
+            <div className="flex w-[520px] min-w-0 flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 as="h1"
                 title={
@@ -68,7 +68,7 @@ const WoocommerceHero = () => {
                 }
                 titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
                 subtitle="For stores with made-to-measure pricing, configurators, trade accounts, or a business already on WordPress."
-                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -93,7 +93,7 @@ const WoocommerceHero = () => {
               </Link>
             </div>
 
-            <div className="relative h-[490px] w-[661px] shrink-0 max-sm:aspect-[661/490] max-sm:h-auto max-sm:w-full">
+            <div className="relative h-[490px] w-[661px] shrink-0 max-xl:mx-auto max-sm:aspect-[661/490] max-sm:h-auto max-sm:w-full">
               <Image
                 src="/images/services/laptop-woocommerce-hero.png"
                 alt="Trend Furnishings online store on a laptop held in one hand"
@@ -108,7 +108,7 @@ const WoocommerceHero = () => {
                 alt=""
                 width={159}
                 height={98}
-                className="pointer-events-none absolute top-[-63px] left-[560px] z-10 h-auto w-[159px] max-sm:top-[-10%] max-sm:right-[-8px] max-sm:left-auto max-sm:w-[24%]"
+                className="pointer-events-none absolute top-[-63px] left-[560px] z-10 h-auto w-[159px] max-lg:left-[520px] max-sm:top-[-10%] max-sm:right-[-8px] max-sm:left-auto max-sm:w-[24%]"
               />
 
               <div className="gradient-border absolute top-[313px] left-[0px] z-10 flex w-[185px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[18px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[60%] max-sm:left-[-8px] max-sm:w-[136px] max-sm:px-[8px] max-sm:py-[12px]">
@@ -125,7 +125,7 @@ const WoocommerceHero = () => {
             </div>
           </div>
 
-          <ul className="mt-[86px] flex items-center justify-between gap-[20px] max-sm:hidden">
+          <ul className="mt-[86px] flex items-center justify-between gap-[20px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -133,7 +133,7 @@ const WoocommerceHero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[80px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

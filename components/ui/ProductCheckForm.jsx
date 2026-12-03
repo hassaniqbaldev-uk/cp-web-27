@@ -33,7 +33,7 @@ const fields = [
 // an API yet).
 const ProductCheckForm = () => {
   return (
-    <form className="grid grid-cols-3 gap-[18px] max-sm:grid-cols-1 max-sm:gap-y-[24px]">
+    <form className="grid grid-cols-3 gap-[18px] max-xl:grid-cols-1 max-xl:gap-y-[24px]">
       {fields.map(({ id, label, type = "text", ...inputProps }) => (
         <div key={id} className="relative">
           <label htmlFor={`product-check-${id}`} className={labelClassName}>
@@ -53,7 +53,7 @@ const ProductCheckForm = () => {
 
       <button
         type="submit"
-        className="col-span-3 flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-white text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:col-span-1 max-sm:h-[50px] max-sm:text-[14px]"
+        className="col-span-3 flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-white text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-xl:col-span-1 max-sm:h-[50px] max-sm:text-[14px]"
       >
         Show us your hardest product
         <ArrowUpRight size={18} strokeWidth={2.5} />

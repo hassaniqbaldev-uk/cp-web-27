@@ -9,20 +9,20 @@ const WoocommerceCheck = () => {
   return (
     <>
       <Section id="woocommerce-check" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
-          <div className="bg-orange rounded-[30px] px-[57px] py-[52px] max-sm:rounded-[20px] max-sm:px-[16px] max-sm:py-[40px]">
-            <div className="flex items-start justify-between max-sm:flex-col max-sm:items-stretch max-sm:gap-[30px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="bg-orange rounded-[30px] px-[57px] py-[52px] max-xl:px-[40px] max-xl:py-[60px] max-sm:rounded-[20px] max-sm:px-[16px] max-sm:py-[40px]">
+            <div className="flex items-start justify-between max-xl:flex-col max-xl:items-center max-xl:gap-[50px] max-sm:items-stretch max-sm:gap-[30px]">
               <SectionHeading
-                className="pt-[42px] max-sm:pt-0 max-sm:text-center"
+                className="pt-[42px] max-xl:pt-0 max-xl:text-center"
                 title={
                   <>
-                    Show us your hardest <br className="max-sm:hidden" />
+                    Show us your hardest <br className="max-xl:hidden" />
                     product to sell.
                   </>
                 }
-                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-sm:text-[30px] max-sm:leading-[32px] max-sm:text-balance max-sm:whitespace-normal"
+                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[30px] max-sm:leading-[32px]"
                 subtitle="Send us your store URL and tell us which product is hardest to sell online. We’ll show you what we’d build to make it work."
-                subtitleClassName="mt-[20px] max-w-[430px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mx-auto max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[20px] max-w-[430px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-xl:mx-auto max-xl:max-w-[600px] max-xl:text-balance max-sm:max-w-[430px] max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex items-start max-sm:flex-col max-sm:items-stretch max-sm:gap-[20px]">

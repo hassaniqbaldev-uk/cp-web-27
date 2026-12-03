@@ -33,7 +33,7 @@ const ServiceFooterCta = ({
               className="max-xl:w-full max-xl:text-center"
               title={title}
               subtitle={subtitle}
-              titleClassName={`text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white ${phoneTitleClassName}`}
+              titleClassName={`text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white [&_.bg-clip-text]:-mb-[0.15em] [&_.bg-clip-text]:pb-[0.15em] ${phoneTitleClassName}`}
               subtitleClassName="text-[18px] text-grey mt-[20px] leading-[28px] max-xl:mx-auto max-xl:max-w-[600px] max-xl:text-balance tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
             />
 

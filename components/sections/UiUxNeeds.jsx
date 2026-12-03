@@ -8,19 +8,20 @@ const UiUxNeeds = () => {
   return (
     <>
       <Section id="ui-ux-needs" className="py-[120px] max-sm:py-[80px]">
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
               <>
-                UX audit, redesign or product UX: <br />
+                UX audit, redesign or product UX:{" "}
+                <br className="sm:max-lg:hidden" />
                 <span className="text-black/50">what do you need?</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <ul className="mt-[85px] flex justify-between max-sm:mt-[50px] max-sm:flex-col max-sm:items-center max-sm:gap-[45px]">
+          <ul className="mt-[85px] flex justify-between max-xl:mt-[70px] max-xl:flex-wrap max-xl:justify-center max-xl:gap-x-[40px] max-xl:gap-y-[60px] max-sm:mt-[50px] max-sm:flex-col max-sm:flex-nowrap max-sm:items-center max-sm:gap-[45px]">
             {uiUxNeeds.map(({ id, title, description, cta }, index) => (
               <li
                 key={id}

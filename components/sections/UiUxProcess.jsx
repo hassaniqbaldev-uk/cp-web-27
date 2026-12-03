@@ -7,12 +7,12 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const cards = uiUxProcess.map(
   ({ id, icon, iconWidth, iconHeight, label, title, description }) => (
     <div
       key={id}
-      className="flex min-h-[279px] w-full flex-col rounded-[20px] bg-white p-[30px] max-sm:min-h-0 max-sm:w-[270px] max-sm:p-[20px]"
+      className="flex min-h-[279px] w-full flex-col rounded-[20px] bg-white p-[30px] max-xl:w-[290px] max-sm:min-h-0 max-sm:w-[270px] max-sm:p-[20px]"
     >
       <div className="flex items-start justify-between gap-[10px]">
         <span className="bg-grey flex size-[76px] shrink-0 items-center justify-center rounded-full text-black max-sm:size-[60px]">
@@ -49,7 +49,7 @@ const UiUxProcess = () => {
         id="ui-ux-process"
         className="relative overflow-hidden bg-[#0A0616] bg-[radial-gradient(ellipse_500px_540px_at_52%_62%,rgba(236,145,34,0.75)_0%,rgba(236,145,34,0.3)_50%,rgba(236,145,34,0)_100%)] pt-[120px] max-sm:pt-[80px]"
       >
-        <Container className="max-sm:px-[20px]">
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
             title={
@@ -64,7 +64,7 @@ const UiUxProcess = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
-          <ul className="mt-[60px] grid grid-cols-4 gap-[30px] max-sm:hidden">
+          <ul className="mt-[60px] grid grid-cols-4 gap-[30px] max-xl:hidden">
             {cards.map((card) => (
               <li key={card.key} className="flex">
                 {card}
@@ -74,7 +74,7 @@ const UiUxProcess = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[30px] hidden max-sm:block"
+            className="mt-[50px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[30px]"
             trackClassName="flex w-max items-stretch"
             slideClassName="flex shrink-0 pr-[16px]"
           >
@@ -88,7 +88,7 @@ const UiUxProcess = () => {
             alt="Smokey Carter website on a laptop"
             width={1920}
             height={722}
-            className="h-auto w-[1920px] max-w-none shrink-0 max-sm:hidden"
+            className="h-auto w-[1920px] max-w-none shrink-0 max-xl:hidden"
           />
 
           <Image
@@ -96,16 +96,16 @@ const UiUxProcess = () => {
             alt="Smokey Carter website on a laptop"
             width={780}
             height={553}
-            className="hidden h-auto w-full max-sm:block"
+            className="hidden h-auto w-full max-xl:block"
           />
 
-          <div className="absolute top-[85px] left-1/2 ml-[395px] max-sm:top-[-24px] max-sm:right-[20px] max-sm:left-auto max-sm:ml-0">
+          <div className="absolute top-[85px] left-1/2 ml-[395px] max-xl:top-[0px] max-xl:right-[40px] max-xl:left-auto max-xl:ml-0 max-lg:top-[-40px] max-lg:right-[24px] max-sm:top-[-24px] max-sm:right-[20px]">
             <CircularTextButton
               href="/work/smokey-carter"
               image="/images/services/circular-text-live-site-ui-ux-process.png"
               imageWidth={130}
               imageHeight={130}
-              className="size-[130px] max-sm:size-[70px]"
+              className="size-[130px] max-lg:size-[110px] max-sm:size-[70px]"
               ringClassName="h-auto w-full"
             >
               <ArrowUpRight

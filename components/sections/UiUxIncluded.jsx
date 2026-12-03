@@ -25,17 +25,17 @@ const UiUxIncluded = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-sm:px-[20px]">
-          <div className="flex items-center justify-between max-sm:flex-col max-sm:items-stretch max-sm:gap-[40px]">
+        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex items-center justify-between max-xl:flex-col max-xl:items-stretch max-xl:gap-[50px] max-sm:gap-[40px]">
             <Image
               src="/images/services/smokey-carter-ui-ux-included.png"
               alt="Smokey Carter BBQ store website"
               width={556}
               height={710}
-              className="h-[710px] w-[556px] shrink-0 rounded-[30px] object-cover max-sm:order-2 max-sm:h-[420px] max-sm:w-full max-sm:rounded-[20px]"
+              className="h-[710px] w-[556px] shrink-0 rounded-[30px] object-cover max-xl:order-2 max-xl:h-[560px] max-xl:w-full max-sm:h-[420px] max-sm:rounded-[20px]"
             />
 
-            <div className="flex w-[582px] flex-col items-center max-sm:order-1 max-sm:w-full">
+            <div className="flex w-[582px] flex-col items-center max-xl:order-1 max-xl:w-full">
               <SectionHeading
                 className="text-center"
                 title={
@@ -64,7 +64,7 @@ const UiUxIncluded = () => {
                   <AccordionItem
                     key={id}
                     value={id}
-                    className="w-fit rounded-[43px] border-0! bg-white px-[30px] transition-[border-radius] duration-550 data-open:rounded-[20px] max-sm:max-w-full max-sm:px-[20px]"
+                    className="w-fit rounded-[43px] border-0! bg-white px-[30px] transition-[border-radius] duration-550 data-open:rounded-[20px] max-xl:max-w-full max-sm:px-[20px]"
                   >
                     <AccordionTrigger
                       className="gap-[15px] py-[23px] max-sm:gap-[12px] max-sm:py-[14px]"

@@ -57,7 +57,8 @@ const UiUxDesign = () => {
         id="ui-ux-faqs"
         title={
           <>
-            <span className="whitespace-nowrap">UI/UX design</span> <br />
+            <span className="whitespace-nowrap">UI/UX design</span>{" "}
+            <br className="sm:max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -69,9 +70,9 @@ const UiUxDesign = () => {
           <ServiceFooterCta
             title={
               <>
-                A journey <br />
+                A journey <br className="sm:max-xl:hidden" />
                 people keep{" "}
-                <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent max-sm:mx-auto">
+                <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent max-xl:mx-auto">
                   dropping out of?
                 </span>
               </>

@@ -12,7 +12,7 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Desktop shows these in a row; phones scroll them in a drag marquee.
+// Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = uiUxHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
@@ -55,9 +55,9 @@ const UiUxHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 my-auto pt-[200px] pb-[64px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
-          <div className="flex items-start justify-between gap-[45px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[60px]">
-            <div className="flex w-[480px] flex-col items-start max-sm:w-full max-sm:items-center max-sm:text-center">
+        <Container className="relative z-10 my-auto pt-[200px] pb-[64px] max-xl:px-[40px] max-xl:pt-[150px] max-sm:px-[20px] max-sm:pt-[130px] max-sm:pb-[50px]">
+          <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[80px] max-sm:gap-[60px]">
+            <div className="flex w-[480px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
               <SectionHeading
                 as="h1"
                 title={
@@ -68,9 +68,9 @@ const UiUxHero = () => {
                     that gets people to the end.
                   </>
                 }
-                titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px] max-sm:text-balance"
+                titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[40px] max-sm:leading-[42px]"
                 subtitle="We find where visitors get stuck on your site, store or app, then redesign the journey so more of them sign up, book or buy."
-                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
+                subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto max-xl:text-balance text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
@@ -95,7 +95,7 @@ const UiUxHero = () => {
               </Link>
             </div>
 
-            <div className="relative h-[487px] w-[652px] shrink-0 max-sm:aspect-[652/487] max-sm:h-auto max-sm:w-full">
+            <div className="relative h-[487px] w-[652px] shrink-0 max-xl:mx-auto max-sm:aspect-[652/487] max-sm:h-auto max-sm:w-full">
               <span className="pointer-events-none absolute top-[-130px] left-[60px] size-[450px] rounded-full bg-white/30 blur-[100px] max-sm:top-[-60px] max-sm:left-[30px] max-sm:size-[230px] max-sm:blur-[60px]" />
 
               <ul className="gradient-border absolute top-[-8px] left-[488px] flex w-[76px] flex-col items-center gap-[7px] rounded-[15px] bg-white/15 py-[11px] backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[-4%] max-sm:left-[74.8%] max-sm:z-10 max-sm:w-[42px] max-sm:gap-[4px] max-sm:rounded-[10px] max-sm:py-[6px]">
@@ -138,7 +138,7 @@ const UiUxHero = () => {
             </div>
           </div>
 
-          <ul className="mt-[100px] flex items-center justify-between gap-[20px] max-sm:hidden">
+          <ul className="mt-[100px] flex items-center justify-between gap-[20px] max-xl:hidden">
             {stats.map((stat) => (
               <li key={stat.key}>{stat}</li>
             ))}
@@ -146,7 +146,7 @@ const UiUxHero = () => {
 
           <DragMarquee
             pauseOnHover
-            className="-mx-[20px] mt-[60px] hidden max-sm:block"
+            className="mt-[80px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[60px]"
             trackClassName="flex w-max items-center"
             slideClassName="shrink-0 pr-[40px]"
           >

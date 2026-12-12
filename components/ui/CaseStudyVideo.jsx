@@ -11,7 +11,9 @@ const CaseStudyVideo = ({ src, poster, title, className = "" }) => {
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
-    <div className={`relative overflow-hidden rounded-[20px] ${className}`}>
+    <div
+      className={`relative isolate overflow-hidden rounded-[20px] [clip-path:inset(0_round_20px)] ${className}`}
+    >
       <video
         ref={videoRef}
         playsInline
@@ -21,7 +23,7 @@ const CaseStudyVideo = ({ src, poster, title, className = "" }) => {
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
         aria-label={title}
-        className="h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full rounded-[20px] object-cover"
       >
         {src && <source src={src} type="video/mp4" />}
         Your browser does not support the video tag.

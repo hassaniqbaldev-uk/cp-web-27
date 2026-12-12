@@ -34,7 +34,9 @@ const HorizontalScroll = ({
           // so the slides never leave a strip below them on iPad / iPhone.
           const zoom = Math.min(1, track.clientHeight / DESIGN_HEIGHT);
 
-          panels.style.zoom = zoom;
+          // scale(), not CSS zoom: iPad Safari draws text inside a zoomed
+          // element larger, so headings wrap and spill out of their cards.
+          panels.style.transform = zoom < 1 ? `scale(${zoom})` : "";
           panels.style.setProperty("--panels-zoom", zoom);
         };
 
@@ -42,8 +44,12 @@ const HorizontalScroll = ({
         ScrollTrigger.addEventListener("refreshInit", fitToScreen);
 
         // offsetWidth, not scrollWidth: decorations hanging off a panel
-        // (e.g. palm leaves) must not add to the scroll distance.
-        const distance = () => track.offsetWidth - window.innerWidth;
+        // must not add to the scroll distance. The scale doesn't change
+        // layout size, so apply it here.
+        const distance = () =>
+          panels.offsetWidth *
+            (parseFloat(panels.style.getPropertyValue("--panels-zoom")) || 1) -
+          window.innerWidth;
 
         gsap.to(track, {
           x: () => -distance(),
@@ -60,7 +66,7 @@ const HorizontalScroll = ({
 
         return () => {
           ScrollTrigger.removeEventListener("refreshInit", fitToScreen);
-          panels.style.zoom = "";
+          panels.style.transform = "";
           panels.style.removeProperty("--panels-zoom");
         };
       });
@@ -82,7 +88,7 @@ const HorizontalScroll = ({
       >
         <div
           ref={panelsRef}
-          className={`flex h-[980px] max-xl:h-auto max-xl:w-full max-xl:flex-col ${trackClassName}`}
+          className={`flex h-[980px] origin-left max-xl:h-auto max-xl:w-full max-xl:flex-col ${trackClassName}`}
         >
           {children}
         </div>

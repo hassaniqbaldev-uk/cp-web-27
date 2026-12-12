@@ -7485,3 +7485,144 @@ export const workListingProjects = [
     service: "Ecommerce",
   },
 ];
+
+// Casa Botanica case study.
+export const casaBotanicaHero = {
+  title: "brand, now taking bookings direct.",
+  titleHighlight: "A boutique villa",
+  description:
+    "We designed and built Casa Botanica Panama a new WordPress site with its own custom booking system, so guests can check dates, choose extras and book without going through Airbnb.",
+  ctaLabel: "Visit live site",
+  ctaHref: "https://www.casabotanicapanama.com/",
+  client: "Casa Botanica Panama, boutique eco-luxury villa",
+  services: [
+    "Brand-led web design",
+    "WordPress build",
+    "Custom booking system",
+    "Migration & SEO setup",
+  ],
+  platform: "WordPress, custom booking system, Figma",
+  // Add the video path here when it is ready; the play button switches on.
+  video: "",
+  poster: "/images/work/casa-botanica/hero-video-poster.jpg",
+  videoTitle: "Casa Botanica Panama case study video",
+};
+
+export const casaBotanicaTemplate = {
+  title: "A five-star stay on a template website",
+  description:
+    "Casa Botanica had a 4.9-star rating and a beautiful property, but a basic Squarespace site that looked like a template. Guests booked through Airbnb, which takes a cut of every stay.",
+  problems: [
+    "No visual identity, even though the logo and brand were strong",
+    "No villa pages, and no way to show amenities, experiences or concierge services",
+    "No direct booking, and limited SEO on Squarespace",
+  ],
+  image: "/images/work/casa-botanica/template-mockups.png",
+  imageAlt: "Pages from the Casa Botanica website",
+};
+
+export const casaBotanicaBrand = {
+  title: "Designed from the brand,",
+  titleHighlight: "not a template",
+  description:
+    "We started with the logo and brand that already existed, built a full design system in Figma, then designed every page from it: colours, type, photography style and buttons.",
+  image: "/images/work/casa-botanica/brand-board.png",
+  imageAlt:
+    "Casa Botanica design system: logo, Mories and Jost typefaces, and the Rich Black, Grandis and White colour palette",
+};
+
+export const casaBotanicaPages = {
+  title: "Every part of the stay,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/casa-botanica/page-home.png",
+      imageAlt: "Casa Botanica homepage",
+      height: 527,
+    },
+    {
+      id: "blog",
+      image: "/images/work/casa-botanica/page-blog.png",
+      imageAlt: "Casa Botanica blog page",
+      height: 527,
+    },
+    {
+      id: "amenities",
+      image: "/images/work/casa-botanica/page-amenities.png",
+      imageAlt: "Casa Botanica amenities page",
+      height: 528,
+    },
+    {
+      id: "travel",
+      image: "/images/work/casa-botanica/page-travel.png",
+      imageAlt: "Casa Botanica travel logistics page",
+      height: 526,
+    },
+    {
+      id: "booking",
+      image: "/images/work/casa-botanica/page-booking.png",
+      imageAlt: "Casa Botanica booking page",
+      height: 528,
+    },
+  ],
+};
+
+// Results values in [brackets] are placeholders until the real numbers are in.
+export const casaBotanicaResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "direct-share",
+      value: "[X%]",
+      label: "of bookings now direct, up from [Y%]",
+    },
+    {
+      id: "booking-flow",
+      value: "Direct",
+      label: "From no booking flow to booking in [3] steps",
+    },
+    { id: "rating", value: "4.9★", label: "Guest rating now front and centre" },
+  ],
+  // Add the results image here when it's ready; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "",
+  caption:
+    "[Measured from launch on [date] to [date]. Source: booking system and Google Search Console.]",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+};
+
+export const casaBotanicaTestimonial = {
+  title: "Words That Build Trust",
+  quote:
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lectus purus, eleifend sit amet eros nec, mollis commodo sem.",
+  name: "Name",
+  role: "Owner, Casa Botanica Panama",
+  // Add the reviewer's photo here when it's ready; a grey circle shows until then.
+  avatar: "",
+  image: "/images/work/casa-botanica/testimonial-laptop.png",
+  imageAlt: "Casa Botanica website on a laptop",
+};
+
+export const casaBotanicaMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  badgeHref: "https://www.casabotanicapanama.com/",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["tycoon", "sunbox"],
+};
+
+export const casaBotanicaCta = {
+  title: "Run a villa, hotel",
+  titleHighlight: "or holiday rental?",
+  description:
+    "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+  // Add the image here when it's ready; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "",
+  scrollBackLabel: "Scroll to back",
+};

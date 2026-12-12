@@ -8,11 +8,11 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { workListingFilters, workListingProjects } from "@/config/common";
 import Image from "next/image";
-import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
+import WorkProjectCard from "../ui/WorkProjectCard";
 
 const PAGE_SIZE = 12;
 
@@ -52,43 +52,6 @@ const chunkRows = (items) =>
     else rows[rows.length - 1].push(item);
     return rows;
   }, []);
-
-const ProjectCard = ({ project, isLarge, titleClassName, className = "" }) => {
-  const { client, title, image, imageAlt, href } = project;
-
-  return (
-    <Link
-      href={href}
-      className={`group block shrink-0 max-lg:w-full ${isLarge ? "w-[688px] max-xl:w-[57.2%]" : "w-[447px] max-xl:w-[37.2%]"} ${className}`}
-    >
-      <div
-        className={`relative w-full overflow-hidden rounded-[15px] ${
-          isLarge
-            ? "h-[469px] max-xl:aspect-[688/469] max-xl:h-auto"
-            : "h-[305px] max-xl:aspect-[447/305] max-xl:h-auto"
-        }`}
-      >
-        <Image
-          src={image}
-          alt={imageAlt}
-          fill
-          sizes={`(max-width: 1023px) 100vw, ${isLarge ? "688px" : "447px"}`}
-          className="object-cover"
-        />
-      </div>
-
-      <p className="mt-[30px] text-[16px] leading-[1.3] font-bold text-[#e4e4e480] uppercase max-sm:mt-[20px] max-sm:text-[14px]">
-        {client}
-      </p>
-
-      <h3
-        className={`mt-[10px] text-[35px] leading-[37px] font-bold tracking-[-0.05em] text-white max-lg:max-w-[600px] max-sm:mt-[8px] max-sm:text-[26px] max-sm:leading-[30px] ${titleClassName}`}
-      >
-        {title}
-      </h3>
-    </Link>
-  );
-};
 
 const ProjectsGrid = ({ query = "" }) => {
   const [activeId, setActiveId] = useState(workListingFilters[0].id);
@@ -216,24 +179,29 @@ const ProjectsGrid = ({ query = "" }) => {
                       const isLarge = isLargeFirst ? index === 0 : index === 1;
 
                       return (
-                        <ProjectCard
+                        <WorkProjectCard
                           key={project.id}
                           project={project}
-                          isLarge={isLarge}
-                          titleClassName={
+                          sizes={`(max-width: 1023px) 100vw, ${isLarge ? "688px" : "447px"}`}
+                          imageClassName={
+                            isLarge
+                              ? "h-[469px] max-xl:aspect-[688/469] max-xl:h-auto"
+                              : "h-[305px] max-xl:aspect-[447/305] max-xl:h-auto"
+                          }
+                          titleClassName={`max-lg:max-w-[600px] ${
                             !isLarge
                               ? "max-w-[426px]"
                               : isLargeFirst
                                 ? "max-w-[515px]"
                                 : "max-w-[656px]"
-                          }
-                          className={
+                          }`}
+                          className={`max-lg:w-full ${
                             isLarge
-                              ? ""
+                              ? "w-[688px] max-xl:w-[57.2%]"
                               : isLargeFirst
-                                ? "mt-[64px] max-xl:mt-[48px] max-lg:mt-0"
-                                : "mt-[82px] max-xl:mt-[60px] max-lg:mt-0"
-                          }
+                                ? "mt-[64px] w-[447px] max-xl:mt-[48px] max-xl:w-[37.2%] max-lg:mt-0"
+                                : "mt-[82px] w-[447px] max-xl:mt-[60px] max-xl:w-[37.2%] max-lg:mt-0"
+                          }`}
                         />
                       );
                     })}

@@ -20,6 +20,7 @@ export default function CircularTextButton({
   children,
   className = "",
   ringClassName = "",
+  ...props
 }) {
   const ref = useRef(null);
   const followX = useRef(null);
@@ -62,6 +63,7 @@ export default function CircularTextButton({
     <Link
       ref={ref}
       href={href}
+      {...props}
       onMouseMove={onMouseMove}
       onMouseLeave={onMouseLeave}
       className={`group relative flex items-center justify-center ${className}`}

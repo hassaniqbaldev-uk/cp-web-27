@@ -38,7 +38,7 @@ const CasaBotanicaHero = () => {
           width={1440}
           height={980}
           priority
-          className="pointer-events-none absolute bottom-0 left-0 h-full w-auto max-w-none max-xl:hidden xl:bottom-[calc((980px-100svh/var(--panels-zoom,1))/2)]"
+          className="pointer-events-none absolute bottom-0 left-0 h-full w-auto max-w-none max-xl:hidden xl:bottom-[calc((980px-100lvh/var(--panels-zoom,1))/2)]"
         />
 
         <div className="relative z-10 w-[596px] shrink-0 max-xl:w-full max-xl:text-center">

@@ -30,7 +30,9 @@ const HorizontalScroll = ({
         const panels = panelsRef.current;
 
         const fitToScreen = () => {
-          const zoom = Math.min(1, window.innerHeight / DESIGN_HEIGHT);
+          // The track is 100lvh: the full screen once Safari hides its toolbar,
+          // so the slides never leave a strip below them on iPad / iPhone.
+          const zoom = Math.min(1, track.clientHeight / DESIGN_HEIGHT);
 
           panels.style.zoom = zoom;
           panels.style.setProperty("--panels-zoom", zoom);
@@ -76,7 +78,7 @@ const HorizontalScroll = ({
     >
       <div
         ref={trackRef}
-        className="flex h-svh w-max items-center will-change-transform max-xl:h-auto max-xl:w-full"
+        className="flex h-lvh w-max items-center will-change-transform max-xl:h-auto max-xl:w-full"
       >
         <div
           ref={panelsRef}

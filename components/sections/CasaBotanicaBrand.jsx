@@ -11,7 +11,7 @@ const CasaBotanicaBrand = () => {
         id="casa-botanica-brand"
         className="flex h-full shrink-0 items-center pt-[93px] pb-[22px] max-xl:h-auto max-xl:w-full max-xl:px-[40px] max-xl:py-0 max-sm:px-[20px]"
       >
-        <div className="flex h-[720px] w-[1203px] shrink-0 items-start justify-between max-xl:h-auto max-xl:w-full max-xl:flex-col max-xl:gap-[40px]">
+        <div className="flex h-[720px] w-[1203px] shrink-0 items-start justify-between max-xl:h-auto max-xl:w-full max-xl:flex-col max-xl:items-center max-xl:gap-[40px]">
           <div className="flex h-full flex-col justify-between pt-[33px] pb-[35px] max-xl:h-auto max-xl:items-center max-xl:gap-[30px] max-xl:p-0 max-xl:text-center">
             <h2 className="max-w-[450px] text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-sm:text-[36px] max-sm:leading-[38px]">
               {title} <span className="text-[#ffd693]">{titleHighlight}</span>

@@ -57,7 +57,7 @@ const WorkHero = () => {
             scroll={false}
             replace
             role="search"
-            className="mt-[30px] flex h-[85px] w-[1033px] max-w-none items-center rounded-[60px] bg-white/15 pr-[16px] pl-[42px] max-xl:w-full max-sm:mt-[24px] max-sm:h-[60px] max-sm:pr-[8px] max-sm:pl-[22px]"
+            className="mt-[30px] flex h-[85px] w-[1033px] max-w-none items-center rounded-[60px] bg-white/15 pr-[16px] pl-[42px] backdrop-blur-[20px] max-xl:w-full max-sm:mt-[24px] max-sm:h-[60px] max-sm:pr-[8px] max-sm:pl-[22px]"
           >
             <label htmlFor="work-search" className="sr-only">
               Search projects

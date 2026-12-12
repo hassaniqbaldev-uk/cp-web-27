@@ -1,10 +1,6 @@
-import { clientLogos } from "@/config/common";
-import DragMarquee from "../ui/DragMarquee";
+import Form from "next/form";
 import Image from "next/image";
-import Link from "next/link";
-import Button from "../ui/Button";
 import { Container } from "../ui/Container";
-import ParticleLogo from "../ui/ParticleLogo";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
@@ -12,78 +8,84 @@ import Starfield from "../ui/Starfield";
 const WorkHero = () => {
   return (
     <>
+      {/* The glows are taller than the hero and run on behind the filters, so the
+          section only clips sideways. */}
       <Section
         id="work-hero"
-        className="relative overflow-hidden bg-black pt-[160px] pb-[40px]"
+        className="relative overflow-x-clip pt-[186px] pb-[70px] max-xl:pt-[150px] max-sm:pt-[130px] max-sm:pb-[40px]"
       >
-        <Starfield className="absolute top-0 right-[-50px] z-0 h-full w-[260px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
+        <Image
+          src="/images/work/glow-left-work-hero.png"
+          alt=""
+          width={1440}
+          height={644}
+          priority
+          className="pointer-events-none absolute top-0 left-0 z-0 h-[644px] w-[1440px] max-w-none mix-blend-lighten"
+        />
 
-        <Container className="relative z-10 flex items-center justify-between gap-[45px]">
-          <div className="flex w-[523px] flex-col items-start">
-            <SectionHeading
-              as="h1"
-              label="Our work"
-              title={
-                <>
-                  Work with a{" "}
-                  <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
-                    job to do.
-                  </span>
-                </>
-              }
-              subtitle="Websites, stores, brands and software we’ve designed and built for businesses in the UK, US and Australia."
-              labelClassName="text-[22px] font-medium tracking-[-0.02em] text-white uppercase"
-              titleClassName="text-[85px] mt-[10px] leading-[80px] font-extrabold tracking-[-0.07em] text-white"
-              subtitleClassName="text-[18px] text-grey mt-[20px] leading-[28px] tracking-[-0.02em]"
-            />
+        <Image
+          src="/images/work/glow-right-work-hero.png"
+          alt=""
+          width={765}
+          height={1147}
+          priority
+          className="pointer-events-none absolute top-0 right-0 z-0 h-[1147px] w-[765px] max-w-none mix-blend-lighten"
+        />
 
-            <Button
-              href="/contact"
-              className="mt-[45px] rounded-full bg-white px-[20px] py-[10px] text-[16px] font-extrabold tracking-[-0.02em] text-black uppercase"
-            >
-              Lets talk about your project
-            </Button>
-          </div>
+        <Starfield className="absolute top-0 left-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)]" />
 
-          <div className="w-[450px] shrink-0">
-            <ParticleLogo
-              svgSrc="/images/about/hand-particle.svg"
-              className="aspect-square w-full"
-            />
-          </div>
-        </Container>
+        <Starfield className="absolute top-0 right-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)]" />
 
-        <div className="relative z-10 mt-[65px] overflow-hidden">
-          <DragMarquee
-            pauseOnHover
-            trackClassName="gap-[20px] flex w-max items-center"
-            slideClassName="shrink-0"
+        <Container className="relative z-10 flex flex-col items-center max-xl:px-[40px] max-sm:px-[20px]">
+          <SectionHeading
+            as="h1"
+            className="text-center"
+            title={
+              <>
+                <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
+                  100+ Projects.
+                </span>
+                <br />
+                Countless Creative Stories.
+              </>
+            }
+            titleClassName="text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[40px] max-sm:leading-[42px]"
+          />
+
+          <Form
+            action="/work"
+            scroll={false}
+            replace
+            role="search"
+            className="mt-[30px] flex h-[85px] w-[1033px] max-w-none items-center rounded-[60px] bg-white/15 pr-[16px] pl-[42px] max-xl:w-full max-sm:mt-[24px] max-sm:h-[60px] max-sm:pr-[8px] max-sm:pl-[22px]"
           >
-            {clientLogos.map(
-              ({ id, src, alt, href, width, height, className }) => (
-                <Link
-                  key={id}
-                  href={href}
-                  draggable={false}
-                  className="flex h-[95px] items-center justify-center rounded-[60px] bg-[#2E2E2E] px-[65px]"
-                >
-                  <Image
-                    src={src}
-                    alt={alt}
-                    width={width}
-                    height={height}
-                    draggable={false}
-                    className={className}
-                  />
-                </Link>
-              ),
-            )}
-          </DragMarquee>
+            <label htmlFor="work-search" className="sr-only">
+              Search projects
+            </label>
 
-          <span className="pointer-events-none absolute inset-y-0 left-0 z-10 w-[120px] bg-linear-to-r from-black to-transparent" />
+            <input
+              id="work-search"
+              type="search"
+              name="q"
+              placeholder="Playfull education website for kids..."
+              className="h-full min-w-0 flex-1 bg-transparent text-[22px] leading-[1.5] tracking-[-0.02em] text-white placeholder:text-white/48 focus:outline-none max-sm:text-[16px]"
+            />
 
-          <span className="pointer-events-none absolute inset-y-0 right-0 z-10 w-[120px] bg-linear-to-l from-black to-transparent" />
-        </div>
+            <button
+              type="submit"
+              aria-label="Search"
+              className="flex size-[53px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-white max-sm:size-[44px]"
+            >
+              <Image
+                src="/icons/search-icon.svg"
+                alt=""
+                width={24}
+                height={23}
+                className="h-[23px] w-[24px] max-sm:h-[19px] max-sm:w-[20px]"
+              />
+            </button>
+          </Form>
+        </Container>
       </Section>
     </>
   );

@@ -3,12 +3,18 @@
 import Image from "next/image";
 import { useRef, useState } from "react";
 
-// Same pattern as the About / Testimonials films: poster + play button,
-// native controls once it starts. The play button stays disabled until a
-// video src is added.
+// Plays on its own and loops (muted, as browsers only allow muted autoplay).
+// The corner button pauses and resumes it.
 const CaseStudyVideo = ({ src, poster, title, className = "" }) => {
   const videoRef = useRef(null);
-  const [isPlaying, setIsPlaying] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(true);
+
+  const togglePlay = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) video.play();
+    else video.pause();
+  };
 
   return (
     <div
@@ -16,10 +22,12 @@ const CaseStudyVideo = ({ src, poster, title, className = "" }) => {
     >
       <video
         ref={videoRef}
+        autoPlay
+        muted
+        loop
         playsInline
-        preload="metadata"
+        preload="auto"
         poster={poster}
-        controls={isPlaying}
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
         aria-label={title}
@@ -29,16 +37,19 @@ const CaseStudyVideo = ({ src, poster, title, className = "" }) => {
         Your browser does not support the video tag.
       </video>
 
-      {!isPlaying && (
+      {src && (
         <button
           type="button"
-          onClick={() => videoRef.current?.play()}
-          disabled={!src}
-          aria-label={`Play ${title}`}
-          className="absolute bottom-[20px] left-[20px] cursor-pointer rounded-full disabled:cursor-default max-sm:bottom-[12px] max-sm:left-[12px]"
+          onClick={togglePlay}
+          aria-label={`${isPlaying ? "Pause" : "Play"} ${title}`}
+          className="absolute bottom-[20px] left-[20px] cursor-pointer rounded-full max-sm:bottom-[12px] max-sm:left-[12px]"
         >
           <Image
-            src="/icons/play-button-case-study.svg"
+            src={
+              isPlaying
+                ? "/icons/pause-button-case-study.svg"
+                : "/icons/play-button-case-study.svg"
+            }
             alt=""
             width={79.3711}
             height={79.3711}

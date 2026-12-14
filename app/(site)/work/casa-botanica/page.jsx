@@ -10,10 +10,13 @@ import CasaBotanicaTestimonial from "@/components/sections/CasaBotanicaTestimoni
 import CasaBotanicaBrand from "@/components/sections/CasaBotanicaBrand";
 import CasaBotanicaTemplate from "@/components/sections/CasaBotanicaTemplate";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
+import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
 
 const CasaBotanica = () => {
   return (
     <>
+      <ScrollToTopOnLoad />
+
       {/* 120px between panels; the end padding stops the last card centred. */}
       <HorizontalScroll
         className="bg-[#022B32]"

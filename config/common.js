@@ -7502,7 +7502,8 @@ export const casaBotanicaHero = {
     "Migration & SEO setup",
   ],
   platform: "WordPress, custom booking system, Figma",
-  video: "/images/work/casa-botanica/hero-video.mp4",
+  video:
+    "https://res.cloudinary.com/xsdmtslt/video/upload/f_auto,q_auto,w_1920,ac_none/v1797321262/casabotanica-casestudy-video",
   poster: "/images/work/casa-botanica/hero-video-poster.jpg",
   videoTitle: "Casa Botanica Panama case study video",
 };

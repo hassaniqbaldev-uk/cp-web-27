@@ -33,7 +33,7 @@ const CaseStudyVideo = ({ src, poster, title, className = "" }) => {
         aria-label={title}
         className="absolute inset-0 h-full w-full rounded-[20px] object-cover"
       >
-        {src && <source src={src} type="video/mp4" />}
+        {src && <source src={src} />}
         Your browser does not support the video tag.
       </video>
 

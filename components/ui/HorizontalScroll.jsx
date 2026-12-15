@@ -77,11 +77,7 @@ const HorizontalScroll = ({
   );
 
   return (
-    <section
-      ref={sectionRef}
-      data-header-hold
-      className={`overflow-hidden ${className}`}
-    >
+    <section ref={sectionRef} className={`overflow-hidden ${className}`}>
       <div
         ref={trackRef}
         className="flex h-lvh w-max items-center will-change-transform max-xl:h-auto max-xl:w-full"

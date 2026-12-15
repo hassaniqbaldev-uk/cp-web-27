@@ -47,20 +47,7 @@ const Header = () => {
   const close = () => setOpen(false);
 
   useEffect(() => {
-    const onScroll = () => {
-      // A pinned horizontal-scroll section (data-header-hold) keeps the header
-      // in its top state until its slides finish.
-      const hold = document
-        .querySelector("[data-header-hold]")
-        ?.closest(".pin-spacer");
-      const holdEnd = hold
-        ? hold.getBoundingClientRect().bottom +
-          window.scrollY -
-          window.innerHeight
-        : 0;
-
-      setIsScrolled(window.scrollY > Math.max(SCROLL_THRESHOLD, holdEnd));
-    };
+    const onScroll = () => setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
 
     onScroll();
 

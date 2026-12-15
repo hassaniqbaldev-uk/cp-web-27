@@ -7626,3 +7626,148 @@ export const casaBotanicaCta = {
   imageAlt: "",
   scrollBackLabel: "Scroll to back",
 };
+
+// Teleqo Tech case study.
+export const teleqoTechHero = {
+  title: "now clear to enterprise buyers.",
+  titleHighlight: "Complex LiDAR work,",
+  description:
+    "We redesigned Teleqo Tech's WordPress site and rewrote its messaging, so telecom, utility and transport teams can see what this mobile mapping and LiDAR company does, and request a quote in a few clicks.",
+  ctaLabel: "Visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Teleqo Tech, US mobile mapping and LiDAR provider",
+  services: [
+    "UI/UX design & branding",
+    "WordPress build",
+    "Outcome-led content",
+    "SEO, CRO & migration",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Teleqo Tech case study video",
+};
+
+export const teleqoTechProblem = {
+  title: "Expert data, buried in technical language",
+  description:
+    "Teleqo captures LiDAR and 360° imagery for telecom, utility and transport networks across North America. But the old site led with process and jargon, so new visitors struggled to see what the business did.",
+  problems: [
+    "Services framed around process, not the outcomes buyers care about",
+    "No clear path to request a quote or start a conversation",
+    "Real projects and industry results were hard to find",
+  ],
+  image: "/images/work/teleqo-tech/problem-devices.png",
+  imageAlt: "Pages from the Teleqo Tech website",
+};
+
+export const teleqoTechBrand = {
+  title: "A sharper brand for a",
+  titleHighlight: "technical business",
+  description:
+    "We refined the Teleqo identity and built a design system in Figma: black, deep navy and bronze, bold Montserrat headings and the T emblem running through every page.",
+  image: "/images/work/teleqo-tech/brand-system.png",
+  imageAlt:
+    "Teleqo Tech design system: T emblem logo, Montserrat typeface, and the Rich Black, Bronze and White colour palette",
+};
+
+export const teleqoTechPages = {
+  title: "Every service and industry,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "about",
+      image: "/images/work/teleqo-tech/page-about.png",
+      imageAlt: "Teleqo Tech about page",
+      height: 527,
+    },
+    {
+      id: "data-collection",
+      image: "/images/work/teleqo-tech/page-data-collection.png",
+      imageAlt: "Teleqo Tech mobile mapping data collection page",
+      height: 527,
+    },
+    {
+      id: "data-extraction",
+      image: "/images/work/teleqo-tech/page-data-extraction.png",
+      imageAlt: "Teleqo Tech data extraction page",
+      height: 528,
+    },
+    {
+      id: "data-visualisation",
+      image: "/images/work/teleqo-tech/page-data-visualisation.png",
+      imageAlt: "Teleqo Tech data visualisation page",
+      height: 526,
+    },
+    {
+      id: "services",
+      image: "/images/work/teleqo-tech/page-services.png",
+      imageAlt: "Teleqo Tech services page",
+      height: 528,
+    },
+  ],
+};
+
+export const teleqoTechResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "outcome-led",
+      value: "Outcome-led",
+      label: "Every service page opens with what the client gets",
+    },
+    {
+      id: "one-click",
+      value: "1 click",
+      label: "To discuss a project, from any page",
+    },
+    {
+      id: "industries",
+      value: "4 industries",
+      label: "Telecom, transport, government and utilities",
+    },
+  ],
+  // Add the image here when it's ready; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "",
+  caption:
+    "We still look after Teleqo's SEO and content, with new industry pages planned to win more search traffic.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+};
+
+export const teleqoTechTestimonial = {
+  title: "Four industries, four pages",
+  quote:
+    "Telecom, transportation, government and utilities. Each industry has its own page, written around the problems that buyer needs to solve.",
+  name: "Name",
+  role: "Owner, Teleqo tech",
+  avatar: "/images/work/teleqo-tech/industries-avatar.png",
+  image: "/images/work/teleqo-tech/testimonial-laptop-scene.png",
+  imageAlt: "Teleqo Tech website on a laptop",
+};
+
+export const teleqoTechMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["casa-botanica", "tycoon"],
+};
+
+export const teleqoTechCta = {
+  title: "A sharper brand for a",
+  titleHighlight: "technical",
+  description:
+    "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+  // Add the image here when it's ready; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "",
+  scrollBackLabel: "Scroll to back",
+};

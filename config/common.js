@@ -7375,6 +7375,17 @@ export const workListingProjects = [
     service: "Custom Development",
   },
   {
+    id: "teleqo-tech",
+    client: "Teleqo Tech",
+    title: "Complex LiDAR work, now clear to enterprise buyers",
+    image: "/images/work/teleqo-tech-work-card.jpg",
+    imageAlt: "The Teleqo Tech website on a laptop",
+    href: "/work/teleqo-tech",
+    category: "website-design",
+    industry: "Mobile Mapping",
+    service: "Website Redesign",
+  },
+  {
     id: "fultons",
     client: "Fultons Jewellery",
     title: "Website Redesign for a Jewellery Shop in Keswick",

@@ -7,10 +7,15 @@ import SectionHeading from "../ui/SectionHeading";
 
 // Phones stack the number above its card, with the arrow pointing down.
 const steps = metaAdsProcess.map(({ id, title, description }, index) => {
-  const colour = index === 0 ? "bg-blue" : "bg-black";
+  // All steps start black; the hovered step's number turns blue.
+  const colour =
+    "bg-black transition-colors duration-500 ease-out group-hover/step:bg-blue";
 
   return (
-    <div key={id} className="flex items-center max-sm:h-full max-sm:flex-col">
+    <div
+      key={id}
+      className="group/step flex items-center max-sm:h-full max-sm:flex-col"
+    >
       <span
         className={`flex size-[138px] shrink-0 items-center justify-center rounded-full text-[65px] leading-[65px] font-bold tracking-[-0.06em] text-white max-sm:size-[80px] max-sm:text-[36px] max-sm:leading-[36px] ${colour}`}
       >

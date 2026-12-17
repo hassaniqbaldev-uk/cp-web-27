@@ -215,7 +215,7 @@ const Header = () => {
           </DropdownMenu>
 
           <Button
-            href="/contact"
+            href="/website-review"
             className={`rounded-[60px] px-[20px] py-[10px] text-[18px] font-extrabold tracking-[-0.02em] uppercase transition-colors duration-300 ${
               isDark ? "bg-black text-white" : "bg-white text-black"
             }`}
@@ -337,7 +337,7 @@ const Header = () => {
 
           <div className="mt-auto flex flex-col gap-[12px] pt-[40px]">
             <Button
-              href="/contact"
+              href="/website-review"
               onClick={close}
               className="w-full rounded-full bg-white px-[24px] py-[16px] text-[14px] font-extrabold tracking-[-0.02em] text-black uppercase"
             >

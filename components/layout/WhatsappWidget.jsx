@@ -5,6 +5,7 @@ import Image from "next/image";
 import BookCallButton from "../ui/BookCallButton";
 import WhatsappIcon from "../ui/WhatsappIcon";
 import { useWhatsappChat } from "./WhatsappChatContext";
+import { contactPhone } from "@/config/navigation";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 
@@ -20,7 +21,7 @@ gsap.registerPlugin(useGSAP);
 //  - Teaser bubble shows once per session (desktop only), never on first paint.
 
 // ---- Edit these -------------------------------------------------------------
-const WHATSAPP_NUMBER = "441618202667"; // international format, no + or spaces
+const WHATSAPP_NUMBER = contactPhone.whatsapp; // set in config/navigation.js
 const OFFICE_HOURS = { start: 9, end: 17.5, days: [1, 2, 3, 4, 5] }; // UK time, Mon-Fri
 const TEASER_DELAY_MS = 12000;
 const AVATAR = "/images/black-friday/hassan-avatar.png";

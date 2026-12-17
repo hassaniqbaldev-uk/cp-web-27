@@ -44,10 +44,12 @@ const CroProcess = () => {
 
             <ol className="flex flex-col gap-[9px] max-xl:self-center max-sm:gap-[12px] max-sm:self-stretch">
               {croProcess.map(({ id, title, description }, index) => {
-                const colour = index === 0 ? "bg-blue" : "bg-black";
+                // All steps start black; the hovered row's number turns blue.
+                const colour =
+                  "bg-black transition-colors duration-500 ease-out group-hover/step:bg-blue";
 
                 return (
-                  <li key={id} className="flex items-center">
+                  <li key={id} className="group/step flex items-center">
                     <span
                       className={`flex size-[138px] shrink-0 items-center justify-center rounded-full text-[65px] leading-[65px] font-bold tracking-[-0.06em] text-white max-sm:size-[64px] max-sm:text-[28px] max-sm:leading-[30px] ${colour}`}
                     >

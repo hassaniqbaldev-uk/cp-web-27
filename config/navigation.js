@@ -42,12 +42,8 @@ export const mainNavigation = [
     href: "/work",
   },
   {
-    label: "Industries",
-    href: "/blog",
-  },
-  {
     label: "Blog",
-    href: "/taha",
+    href: "/blog",
   },
   {
     label: "About",
@@ -56,8 +52,10 @@ export const mainNavigation = [
 ];
 
 export const contactPhone = {
-  label: "+1 (555) 000-0000",
-  href: "tel:+15550000000",
+  label: "+44 161 820 2667",
+  href: "tel:+441618202667",
+  // WhatsApp needs the international number with no + or spaces.
+  whatsapp: "441618202667",
 };
 
 export const footerNavigation = [
@@ -68,7 +66,7 @@ export const footerNavigation = [
       { label: "Home", href: "/" },
       { label: "About", href: "/about" },
       { label: "Services", href: "/services" },
-      { label: "Case Studies", href: "/work" },
+      { label: "Work", href: "/work" },
       { label: "Contact", href: "/contact" },
       { label: "Blog", href: "/blog" },
       { label: "Sitemap", href: "/sitemap" },

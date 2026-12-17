@@ -1,4 +1,5 @@
 import { faqs } from "@/config/common";
+import { contactPhone } from "@/config/navigation";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -46,7 +47,7 @@ const Faqs = ({
                   />
 
                   <Link
-                    href="https://wa.me/441618202667"
+                    href={`https://wa.me/${contactPhone.whatsapp}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Message Hassan on WhatsApp"

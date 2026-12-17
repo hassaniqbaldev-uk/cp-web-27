@@ -10,6 +10,7 @@ import { useLenis } from "lenis/react";
 import { useEffect, useState } from "react";
 import WhatsappIcon from "../ui/WhatsappIcon";
 import { useWhatsappChat } from "./WhatsappChatContext";
+import { contactPhone } from "@/config/navigation";
 
 const navLinks = [
   { label: "What you get", href: "#black-friday-compare" },
@@ -148,8 +149,8 @@ const BlackFridayHeader = () => {
             </nav>
 
             <a
-              href="tel:+441618202667"
-              aria-label="Call us on 0161 820 2667"
+              href={contactPhone.href}
+              aria-label={`Call us on ${contactPhone.label}`}
               className="bg-dark-pink flex size-[44px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[40px]"
             >
               <Phone size={20} strokeWidth={2} />

@@ -14,6 +14,7 @@ export default function Button({
 
   return (
     <Link
+      target="_blank"
       href={href}
       className={`group hover:bg-dark-pink! active:bg-dark-pink! inline-flex items-center justify-center gap-[10px] transition-colors duration-300 ease-out hover:text-white! active:text-white! ${className}`}
       {...(isExternal && { target: "_blank", rel: "noopener noreferrer" })}

@@ -72,6 +72,7 @@ import {
   LuZap,
 } from "react-icons/lu";
 import { SiWoo } from "react-icons/si";
+import { contactPhone } from "./navigation";
 import { RiFileEditFill, RiSuitcaseLine } from "react-icons/ri";
 import {
   TbArrowAutofitHeight,
@@ -89,42 +90,44 @@ import {
   TbUser,
 } from "react-icons/tb";
 
+// Work cards on the home hero. Tycoon, Sunbox and Smokey Carter link to /work
+// until each has its own case study page.
 export const heroPopovers = [
   {
-    id: "branding",
-    title: "Branding",
-    href: "/services",
-    image: "/images/home/popover.jpg",
-    className: "left-[150px] top-[50px] max-xl:left-[27%] max-xl:top-[8.5%]",
-    squareClassName: "size-[8px] bg-white",
-    orientation: "bottom",
-  },
-  {
-    id: "web-desig",
-    title: "Web Design",
-    href: "/services",
-    image: "/images/home/popover.jpg",
+    id: "tycoon",
+    title: "Tycoon",
+    href: "/work",
+    image: "/images/home/tycoon-hero-popover.jpg",
     className: "right-[150px] top-[40px] max-xl:right-[27%] max-xl:top-[7%]",
     squareClassName: "size-[8px] bg-white",
     orientation: "bottom",
   },
   {
-    id: "casa-botanica",
-    title: "Casa Botanica ",
+    id: "sunbox-campers",
+    title: "Sunbox Campers",
     href: "/work",
-    image: "/images/home/casa-popover-img.png",
-    className:
-      "right-[70px] bottom-[290px] max-xl:right-[12.5%] max-xl:bottom-[49%]",
+    image: "/images/home/sunbox-hero-popover.jpg",
+    className: "left-[150px] top-[50px] max-xl:left-[27%] max-xl:top-[8.5%]",
     squareClassName: "size-[8px] bg-white",
     orientation: "bottom",
   },
   {
-    id: "about",
-    title: "About Us",
-    href: "/about",
-    image: "/images/home/popover.jpg",
+    id: "smokey-carter",
+    title: "The Smokey Carter",
+    href: "/work",
+    image: "/images/home/smokey-hero-popover.jpg",
     className:
       "left-[70px] bottom-[290px] max-xl:left-[12.5%] max-xl:bottom-[49%]",
+    squareClassName: "size-[8px] bg-white",
+    orientation: "bottom",
+  },
+  {
+    id: "casa-botanica",
+    title: "Casa Botanica",
+    href: "/work/casa-botanica",
+    image: "/images/home/casa-popover-img.png",
+    className:
+      "right-[70px] bottom-[290px] max-xl:right-[12.5%] max-xl:bottom-[49%]",
     squareClassName: "size-[8px] bg-white",
     orientation: "bottom",
   },
@@ -449,7 +452,7 @@ export const serviceDisciplines = [
         },
         { id: "web-ecommerce-apps", label: "Apps from", price: "£5,000" },
       ],
-      cta: { label: "Explore Web & Ecommerce", href: "/contact" },
+      cta: { label: "Explore Web & Ecommerce", href: "/services/ecommerce" },
     },
     featured: {
       image: "/images/home/peter-jones-foundation-service-img.png",
@@ -506,7 +509,7 @@ export const serviceDisciplines = [
           price: "£1,500",
         },
       ],
-      cta: { label: "Explore Brand & Experience", href: "/contact" },
+      cta: { label: "Explore Brand & Experience", href: "/services/branding" },
     },
     featured: {
       image: "/images/home/sunbox-service-img.png",
@@ -559,7 +562,10 @@ export const serviceDisciplines = [
           suffix: "a month",
         },
       ],
-      cta: { label: "Explore Growth & Performance", href: "/contact" },
+      cta: {
+        label: "Explore Growth & Performance",
+        href: "/services/growth-support",
+      },
     },
     featured: {
       image: "/images/home/drive-uk-service-img.png",
@@ -613,7 +619,10 @@ export const serviceDisciplines = [
           suffix: "a month",
         },
       ],
-      cta: { label: "Explore AI & Automation", href: "/contact" },
+      cta: {
+        label: "Explore AI & Automation",
+        href: "/services/ai-automation",
+      },
     },
     featured: {
       image: "/images/home/smokey-carter-service-img.png",
@@ -814,7 +823,7 @@ export const workReviewProject = {
   title: "Casa Botanica",
   subtitle: "Luxury safari website redesigned.",
   ctaLabel: "Visit live site",
-  href: "https://example.com",
+  href: "/work/casa-botanica",
 };
 
 // Placeholder review for the Casa Botanica project until the client's own
@@ -851,7 +860,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Boutique villa website with a custom booking system",
     ctaLabel: "Case study",
-    href: "/work/casabotanica",
+    href: "/work/casa-botanica",
   },
   {
     id: "sunbox",
@@ -1025,8 +1034,8 @@ export const contactLinks = [
   {
     id: "phone",
     icon: Phone,
-    label: "0161 820 2667",
-    href: "tel:+441618202667",
+    label: contactPhone.label,
+    href: contactPhone.href,
   },
   {
     id: "schedule",
@@ -1320,7 +1329,7 @@ export const webDesignPlatforms = [
     description:
       "Flexible and widely used, great for content-led sites and teams who edit often. We build with Elementor where your team wants to drag and drop.",
     bestFor: ["Marketing sites.", "Blogs and resources.", "WooCommerce."],
-    cta: { label: "Is WordPress right for us?", href: "/contact" },
+    cta: { label: "Is WordPress right for us?", href: "/services/wordpress" },
   },
   {
     id: "shopify",
@@ -1329,7 +1338,7 @@ export const webDesignPlatforms = [
     description:
       "The simplest way to sell online. Hosting, security and checkout are handled by Shopify, so your team can focus on products and orders.",
     bestFor: ["Online stores.", "Low upkeep.", "Fast, trusted checkout."],
-    cta: { label: "Is Shopify right for us?", href: "/contact" },
+    cta: { label: "Is Shopify right for us?", href: "/services/shopify" },
   },
   {
     id: "webflow",
@@ -1338,7 +1347,7 @@ export const webDesignPlatforms = [
     description:
       "Design-led sites your marketing team can edit visually. Hosting is managed by Webflow, so there are no plugins to update.",
     bestFor: ["Marketing sites.", "Landing pages.", "Startups and SaaS."],
-    cta: { label: "Is Webflow right for us?", href: "/contact" },
+    cta: { label: "Is Webflow right for us?", href: "/services/webflow" },
   },
 ];
 
@@ -1886,7 +1895,6 @@ export const aiNeeds = [
     description:
       "The work needs reading or writing: sorting enquiries, drafting replies, answering questions from your documents.",
     cta: { label: "Add an AI agent", href: "/contact" },
-    featured: true,
   },
   {
     id: "systems",
@@ -6285,21 +6293,21 @@ export const socialLinks = [
   {
     id: "facebook",
     label: "Facebook",
-    href: "https://facebook.com",
+    href: "https://www.facebook.com/CPAgencyUK",
     icon: "/icons/fb-icon.svg",
     hoverClassName: "hover:bg-[#1877F2] active:bg-[#1877F2]",
   },
   {
     id: "instagram",
     label: "Instagram",
-    href: "https://instagram.com",
+    href: "https://www.instagram.com/cpagencyuk/",
     icon: "/icons/ig-icon.svg",
     hoverClassName: "hover:bg-[#E1306C] active:bg-[#E1306C]",
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/company/creativepixels/",
     icon: "/icons/linkedin-icon.svg",
     hoverClassName: "hover:bg-[#0A66C2] active:bg-[#0A66C2]",
   },
@@ -6319,7 +6327,7 @@ export const ourBrands = [
     alt: "Creative Hosting",
     width: 71,
     height: 33,
-    href: "https://example.com",
+    href: "https://creativehosting.io/",
   },
   {
     id: "wp-fixed",
@@ -6327,7 +6335,7 @@ export const ourBrands = [
     alt: "WP Fixed",
     width: 87,
     height: 36,
-    href: "https://example.com",
+    href: "https://creativepixels.agency/",
   },
   {
     id: "monthly-designs",
@@ -6335,7 +6343,7 @@ export const ourBrands = [
     alt: "Monthly Designs",
     width: 122,
     height: 21,
-    href: "https://example.com",
+    href: "https://monthlydesigns.com/",
   },
 ];
 

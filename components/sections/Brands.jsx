@@ -24,6 +24,7 @@ const Brands = () => {
             {brandLogos.map(({ id, src, alt, href, width, height }) => (
               <Link
                 key={id}
+                target="_blank"
                 href={href}
                 draggable={false}
                 className="mx-[6px] flex h-[96px] w-[190px] items-center justify-center rounded-[110px] bg-[#EDEDED] max-sm:mx-[5px] max-sm:h-[76px] max-sm:w-[150px]"

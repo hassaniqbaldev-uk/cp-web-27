@@ -1,5 +1,6 @@
 import { ArrowUpRight, ChevronDown, Plus } from "lucide-react";
 import Link from "next/link";
+import { contactPhone } from "@/config/navigation";
 
 export const labelClassName =
   "absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase";
@@ -154,8 +155,8 @@ const ServiceContactForm = ({
         No obligation. A person replies within one working day.
         <br />
         Prefer to talk?{" "}
-        <Link href="tel:+441618202667" className="text-blue">
-          0161 820 2667
+        <Link href={contactPhone.href} className="text-blue">
+          {contactPhone.label}
         </Link>
       </p>
     </form>

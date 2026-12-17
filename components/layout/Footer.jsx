@@ -67,7 +67,7 @@ const Footer = ({ cta = <HomeFooterCta /> }) => {
             <FooterNav />
           </div>
 
-          <ul className="mt-[100px] grid grid-cols-4 max-xl:mt-[60px] max-lg:grid-cols-2 max-lg:gap-[10px] max-sm:mt-[50px]">
+          <ul className="mt-[100px] grid grid-cols-3 max-xl:mt-[60px] max-lg:gap-[10px] max-sm:grid-cols-1 max-sm:mt-[50px]">
             {socialLinks.map(({ id, icon, label, href, hoverClassName }) => (
               <li key={id}>
                 <Link

@@ -84,7 +84,7 @@ const WoocommerceIncluded = () => {
 
           <div className="absolute top-[85px] left-1/2 ml-[395px] max-xl:top-[0px] max-xl:right-[40px] max-xl:left-auto max-xl:ml-0 max-lg:right-[24px] max-sm:top-[-24px] max-sm:right-[20px]">
             <CircularTextButton
-              href="/work/smokey-carter"
+              href="/work"
               image="/images/services/circular-text-live-site-ui-ux-process.png"
               imageWidth={130}
               imageHeight={130}

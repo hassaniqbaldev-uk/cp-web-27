@@ -5,8 +5,8 @@ import CountUp from "../ui/CountUp";
 import DragMarquee from "../ui/DragMarquee";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import Button from "../ui/Button";
+import ScrollLink from "../ui/ScrollLink";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -63,8 +63,9 @@ const AboutHero = () => {
                 </Button>
               </div>
 
-              <Link
+              <ScrollLink
                 href="#team"
+                offset={-120}
                 className="group mt-[30px] inline-flex items-center gap-[8px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:mt-[20px] max-sm:text-[16px]"
               >
                 Meet the team
@@ -73,7 +74,7 @@ const AboutHero = () => {
                   strokeWidth={2.5}
                   className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
                 />
-              </Link>
+              </ScrollLink>
             </div>
 
             <div className="w-[305px] rounded-[20px] bg-white px-[30px] pt-[30px] pb-[40px] max-xl:w-full max-xl:text-center max-sm:p-[35px]">

@@ -42,6 +42,10 @@ export const mainNavigation = [
     href: "/work",
   },
   {
+    label: "Industries",
+    href: "/solutions/by-sector",
+  },
+  {
     label: "Blog",
     href: "/blog",
   },
@@ -52,7 +56,7 @@ export const mainNavigation = [
 ];
 
 export const contactPhone = {
-  label: "+44 161 820 2667",
+  label: "0161 820 2667",
   href: "tel:+441618202667",
   // WhatsApp needs the international number with no + or spaces.
   whatsapp: "441618202667",

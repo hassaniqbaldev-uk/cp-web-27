@@ -162,7 +162,7 @@ export const clientLogos = [
     id: "casabotanica",
     src: "/images/home/casa-logo.png",
     alt: "Casabotanica Client",
-    href: "/work/casabotanica",
+    href: "/work/casa-botanica",
     width: 141,
     height: 30,
     className: "w-[141px] h-[30px]",
@@ -171,7 +171,7 @@ export const clientLogos = [
     id: "ivy-duke",
     src: "/images/home/ivy-duke-logo.png",
     alt: "Ivy & Duke Client",
-    href: "/work/ivy-duke",
+    href: "/work",
     width: 94,
     height: 45,
     className: "w-[94px] h-[45px]",
@@ -180,7 +180,7 @@ export const clientLogos = [
     id: "fultons",
     src: "/images/home/fultons-logo.png",
     alt: "Fultons Client",
-    href: "/work/fultons",
+    href: "/work",
     width: 91,
     height: 21,
     className: "w-[91px] h-[21px]",
@@ -189,7 +189,7 @@ export const clientLogos = [
     id: "game-art-brain",
     src: "/images/home/game-art-logo.png",
     alt: "Game Art Brain Client",
-    href: "/work/game-art-brain",
+    href: "/work",
     width: 73,
     height: 34,
     className: "w-[73px] h-[34px]",
@@ -198,7 +198,7 @@ export const clientLogos = [
     id: "ayoa",
     src: "/images/home/ayoa-logo.png",
     alt: "Ayoa Client",
-    href: "/work/ayoa",
+    href: "/work",
     width: 95,
     height: 29,
     className: "w-[95px] h-[29px]",
@@ -207,7 +207,7 @@ export const clientLogos = [
     id: "peter-jones-foundation",
     src: "/images/home/peter-jones-logo.png",
     alt: "Peter Jones Foundation Client",
-    href: "/work/peter-jones-foundation",
+    href: "/work",
     width: 113,
     height: 35,
     className: "w-[113px] h-[35px]",
@@ -222,7 +222,7 @@ export const heroStats = [
     width: 72,
     height: 43,
     iconClassName: "h-[43px] w-[72px]",
-    value: "+15%",
+    value: "+16%",
     description: "First-week revenue after our WooCommerce changes.",
   },
   {
@@ -270,7 +270,7 @@ export const caseStudyMetrics = [
     id: "result",
     label: "Result",
     labelClassName: "bg-dark-pink",
-    value: "+15%",
+    value: "+16%",
     valueClassName:
       "bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text text-transparent pr-[5px]",
     description: "Revenue in the first full week, with the same sale running",
@@ -315,7 +315,7 @@ export const brandLogos = [
     id: "game-art-brain",
     src: "/images/home/game-art-brain-logo-dark.png",
     alt: "Game Art Brain",
-    href: "/work/game-art-brain",
+    href: "/work",
     width: 73,
     height: 34,
   },
@@ -323,7 +323,7 @@ export const brandLogos = [
     id: "ayoa",
     src: "/images/home/ayoa-logo-dark.png",
     alt: "Ayoa",
-    href: "/work/ayoa",
+    href: "/work",
     width: 95,
     height: 29,
   },
@@ -331,7 +331,7 @@ export const brandLogos = [
     id: "peter-jones-foundation",
     src: "/images/home/peter-jones-foundation-logo-dark.png",
     alt: "Peter Jones Foundation",
-    href: "/work/peter-jones-foundation",
+    href: "/work",
     width: 113,
     height: 35,
   },
@@ -339,7 +339,7 @@ export const brandLogos = [
     id: "ivy-duke",
     src: "/images/home/ivy-duke-logo-dark.png",
     alt: "Ivy & Duke",
-    href: "/work/ivy-duke",
+    href: "/work",
     width: 94,
     height: 45,
   },
@@ -347,7 +347,7 @@ export const brandLogos = [
     id: "fultons",
     src: "/images/home/fultons-logo-dark.png",
     alt: "Fultons",
-    href: "/work/fultons",
+    href: "/work",
     width: 91,
     height: 21,
   },
@@ -355,7 +355,7 @@ export const brandLogos = [
     id: "casabotanica",
     src: "/images/home/casabotanica-logo-dark.png",
     alt: "Casa Botanica",
-    href: "/work/casabotanica",
+    href: "/work/casa-botanica",
     width: 141,
     height: 30,
   },
@@ -462,7 +462,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Tycoon",
       categories: ["Web Design", "WordPress"],
-      href: "/work/tycoon",
+      href: "/work",
     },
   },
   {
@@ -519,7 +519,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Sunbox Campers",
       categories: ["Wordpress"],
-      href: "/work/sunbox-campers",
+      href: "/work",
     },
   },
   {
@@ -575,7 +575,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Drive Uk",
       categories: ["Wordpress"],
-      href: "/work/drive-uk",
+      href: "/work",
     },
   },
   {
@@ -632,7 +632,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Smokey Carter",
       categories: ["Woocommerce"],
-      href: "/work/smokey-carter",
+      href: "/work",
     },
   },
 ];
@@ -727,7 +727,7 @@ export const howWeWorkCaseStudy = {
   title: "£478k",
   subtitle: "raised at one event",
   ctaLabel: "View Case Study",
-  href: "/work/unicef",
+  href: "/work",
 };
 
 export const processSteps = [
@@ -851,7 +851,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Website redesign for the Tycoon enterprise programme",
     ctaLabel: "Case study",
-    href: "/work/peter-jones-foundation",
+    href: "/work",
   },
   {
     id: "casabotanica",
@@ -869,7 +869,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Campervan conversion website, with lead tracking into HubSpot",
     ctaLabel: "Case study",
-    href: "/work/sunbox",
+    href: "/work",
   },
   {
     id: "smokey-carter",
@@ -878,7 +878,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
     ctaLabel: "Case study",
-    href: "/work/smokey-carter",
+    href: "/work",
   },
 ];
 
@@ -2352,7 +2352,7 @@ export const croHeroStats = [
     height: 205,
     iconClassName: "w-[52px] h-auto",
     value: "Ivy & Duke",
-    description: "Revenue +15% in the first\nfull week after launch",
+    description: "Revenue +16% in the first\nfull week after launch",
   },
   {
     id: "implement",
@@ -2564,7 +2564,7 @@ export const ecommerceHeroStats = [
     height: 133,
     iconClassName: "w-[68px] h-auto",
     value: "Ivy & Duke",
-    description: "Revenue +15% in the first\nweek after our changes",
+    description: "Revenue +16% in the first\nweek after our changes",
   },
   {
     id: "trend",
@@ -2791,7 +2791,7 @@ export const ecommerceFeaturedWork = {
     { label: "Role", value: "Design, build, migration" },
     { label: "Platform", value: "WordPress" },
   ],
-  cta: { label: "View case study", href: "/work/casabotanica" },
+  cta: { label: "View case study", href: "/work/casa-botanica" },
 };
 
 export const ecommerceWork = [
@@ -3067,7 +3067,7 @@ export const woocommerceHeroStats = [
     height: 232,
     iconClassName: "w-[58px] h-auto",
     value: "Ivy & Duke",
-    description: "Revenue +15% in the first week\nafter our changes",
+    description: "Revenue +16% in the first week\nafter our changes",
   },
   {
     id: "price",
@@ -4228,7 +4228,7 @@ export const webflowProjects = [
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
     ctaLabel: "See all our work",
-    href: "/work/peter-jones-foundation",
+    href: "/work",
   },
   {
     id: "casabotanica",
@@ -4256,7 +4256,7 @@ export const webflowProjects = [
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
     ctaLabel: "See all our work",
-    href: "/work/casabotanica",
+    href: "/work",
   },
   {
     id: "sunbox",
@@ -4283,7 +4283,7 @@ export const webflowProjects = [
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
     ctaLabel: "See all our work",
-    href: "/work/sunbox",
+    href: "/work",
   },
   {
     id: "drive-uk",
@@ -4309,7 +4309,7 @@ export const webflowProjects = [
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
     ctaLabel: "See all our work",
-    href: "/work/drive-uk",
+    href: "/work",
   },
 ];
 
@@ -4731,7 +4731,7 @@ export const brandingCaseStudies = [
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
     ctaLabel: "See the full project",
-    href: "/work/loop",
+    href: "/work",
   },
   {
     id: "little-astro",
@@ -5193,7 +5193,7 @@ export const customAppCaseStudies = [
     tags: ["WordPress"],
     title: "Website redesign for the Tycoon enterprise programme",
     ctaLabel: "See the full project",
-    href: "/work/peter-jones-foundation",
+    href: "/work",
   },
   {
     id: "casabotanica",
@@ -5204,7 +5204,7 @@ export const customAppCaseStudies = [
     tags: ["WordPress", "Custom booking"],
     title: "Boutique villa website with a custom booking system",
     ctaLabel: "See the full project",
-    href: "/work/casabotanica",
+    href: "/work/casa-botanica",
   },
   {
     id: "ivy-duke",
@@ -5213,9 +5213,9 @@ export const customAppCaseStudies = [
     imageHeight: 766,
     imageAlt: "Ivy & Duke dog bed shop website on a laptop",
     tags: ["WooCommerce"],
-    title: "Dog bed shop. Revenue +15% in the first week after our CRO changes",
+    title: "Dog bed shop. Revenue +16% in the first week after our CRO changes",
     ctaLabel: "See the full project",
-    href: "/work/ivy-duke",
+    href: "/work",
   },
   {
     id: "trend-furnishings",
@@ -5226,7 +5226,7 @@ export const customAppCaseStudies = [
     tags: ["WooCommerce"],
     title: "Curtain shop with made-to-measure pricing",
     ctaLabel: "See the full project",
-    href: "/work/trend-furnishings",
+    href: "/work",
   },
   {
     id: "fultons",
@@ -5237,7 +5237,7 @@ export const customAppCaseStudies = [
     tags: ["WooCommerce"],
     title: "Website Redesign for a Jewellery Shop in Keswick",
     ctaLabel: "See the full project",
-    href: "/work/fultons",
+    href: "/work",
   },
   {
     id: "lola-blake",
@@ -5248,7 +5248,7 @@ export const customAppCaseStudies = [
     tags: ["WooCommerce"],
     title: "Nightwear Store Speed Optimisation & Conversion Rate",
     ctaLabel: "See the full project",
-    href: "/work/lola-blake",
+    href: "/work",
   },
   {
     id: "smokey-carter",
@@ -5259,7 +5259,7 @@ export const customAppCaseStudies = [
     tags: ["WooCommerce"],
     title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
     ctaLabel: "See the full project",
-    href: "/work/smokey-carter",
+    href: "/work",
   },
   {
     id: "sunbox",
@@ -5270,7 +5270,7 @@ export const customAppCaseStudies = [
     tags: ["WordPress"],
     title: "Campervan conversion website, with lead tracking into HubSpot",
     ctaLabel: "See the full project",
-    href: "/work/sunbox",
+    href: "/work",
   },
   {
     id: "biome",
@@ -5281,7 +5281,7 @@ export const customAppCaseStudies = [
     tags: ["Laravel", "Custom software"],
     title: "Custom Pet Microbiome Testing and Reporting Portal",
     ctaLabel: "See the full project",
-    href: "/work/biome",
+    href: "/work",
   },
   {
     id: "drive-uk",
@@ -5292,7 +5292,7 @@ export const customAppCaseStudies = [
     tags: ["WordPress", "SEO"],
     title: "Complete Website Redesign for Drive UK Services",
     ctaLabel: "See the full project",
-    href: "/work/drive-uk",
+    href: "/work",
   },
   {
     id: "ndifo",
@@ -5303,7 +5303,7 @@ export const customAppCaseStudies = [
     tags: ["Shopify"],
     title: "Complete Website Redesign for Ndifo Safari Experiences",
     ctaLabel: "See the full project",
-    href: "/work/ndifo",
+    href: "/work",
   },
 ];
 
@@ -5313,6 +5313,15 @@ export const wordpressCaseStudies = [
   "tycoon",
   "drive-uk",
 ].map((projectId) => customAppCaseStudies.find(({ id }) => id === projectId));
+
+// One image beside the accordion; stays the same whichever item is open.
+// Grey placeholder shows until src is set.
+export const customAppSolutionsImage = {
+  src: null,
+  alt: "",
+  width: 600,
+  height: 600,
+};
 
 export const customAppSolutions = [
   {
@@ -5324,9 +5333,6 @@ export const customAppSolutions = [
     title: "Customer portals",
     description:
       "Secure logins where your customers see orders, documents, bookings and reports.",
-    image: null,
-    imageWidth: 0,
-    imageHeight: 0,
   },
   {
     id: "internal-tools",
@@ -5337,9 +5343,6 @@ export const customAppSolutions = [
     title: "Internal tools",
     description:
       "Replace spreadsheets and copy-paste with tools built around how your team actually works.",
-    image: null,
-    imageWidth: 0,
-    imageHeight: 0,
   },
   {
     id: "dashboards-reporting",
@@ -5350,9 +5353,6 @@ export const customAppSolutions = [
     title: "Dashboards & reporting",
     description:
       "Live figures from your systems in one place, instead of reports pulled together by hand.",
-    image: null,
-    imageWidth: 0,
-    imageHeight: 0,
   },
   {
     id: "saas-products",
@@ -5363,9 +5363,6 @@ export const customAppSolutions = [
     title: "SaaS & digital products",
     description:
       "Subscription products with logins, billing and an admin area, built to launch and grow.",
-    image: null,
-    imageWidth: 0,
-    imageHeight: 0,
   },
   {
     id: "marketplaces",
@@ -5376,9 +5373,6 @@ export const customAppSolutions = [
     title: "Marketplaces & platforms",
     description:
       "Platforms where buyers, sellers or members find each other and do business.",
-    image: null,
-    imageWidth: 0,
-    imageHeight: 0,
   },
   {
     id: "apis-integrations",
@@ -5389,9 +5383,6 @@ export const customAppSolutions = [
     title: "APIs & integrations",
     description:
       "Connect your CRM, accounts, store and booking systems so data moves on its own.",
-    image: null,
-    imageWidth: 0,
-    imageHeight: 0,
   },
 ];
 
@@ -5683,7 +5674,7 @@ export const croFaqs = [
     id: "speed",
     question: "How quickly will conversion improve?",
     answer:
-      "Clear fixes can show results within weeks. For Ivy & Duke, revenue was up 15% in the first full week after launch. Bigger changes take a few months to measure properly.",
+      "Clear fixes can show results within weeks. For Ivy & Duke, revenue was up 16% in the first full week after launch. Bigger changes take a few months to measure properly.",
   },
   {
     id: "review",
@@ -5734,7 +5725,7 @@ export const ecommerceFaqs = [
     id: "conversion",
     question: "Do you improve conversion after launch?",
     answer:
-      "Yes. A CRO review starts from £750, and ongoing CRO from £750 a month. For Ivy & Duke, revenue rose 15% in the first week after our changes.",
+      "Yes. A CRO review starts from £750, and ongoing CRO from £750 a month. For Ivy & Duke, revenue rose 16% in the first week after our changes.",
   },
   {
     id: "timeline",
@@ -6311,13 +6302,14 @@ export const socialLinks = [
     icon: "/icons/linkedin-icon.svg",
     hoverClassName: "hover:bg-[#0A66C2] active:bg-[#0A66C2]",
   },
-  {
-    id: "x",
-    label: "Twitter",
-    href: "https://x.com",
-    icon: "/icons/x-icon.svg",
-    hoverClassName: "hover:bg-[#1DA1F2] active:bg-[#1DA1F2]",
-  },
+  // Hidden until there's a Twitter/X account; uncomment and add the real URL.
+  // {
+  //   id: "x",
+  //   label: "Twitter",
+  //   href: "https://x.com",
+  //   icon: "/icons/x-icon.svg",
+  //   hoverClassName: "hover:bg-[#1DA1F2] active:bg-[#1DA1F2]",
+  // },
 ];
 
 export const ourBrands = [
@@ -7311,7 +7303,7 @@ export const workCaseStudies = [
       "A luxury villa brand moved off Squarespace and rebuilt around the stay, the photography and one clear route to book.",
     role: "Design, build, migration",
     platform: "WordPress",
-    href: "/work/casabotanica",
+    href: "/work/casa-botanica",
     panelClassName: "bg-orange/10",
     imagePanelClassName: "bg-orange/10",
   },
@@ -7366,7 +7358,7 @@ export const workListingProjects = [
     title: "Website redesign for the Tycoon enterprise programme",
     image: "/images/work/tycoon-work-card.jpg",
     imageAlt: "The Tycoon Enterprise website on a laptop",
-    href: "/work/tycoon",
+    href: "/work",
     category: "website-design",
     industry: "Education",
     service: "Website Redesign",
@@ -7399,7 +7391,7 @@ export const workListingProjects = [
     title: "Website Redesign for a Jewellery Shop in Keswick",
     image: "/images/work/fultons-work-card.jpg",
     imageAlt: "The Fultons Jewellery website on a laptop",
-    href: "/work/fultons",
+    href: "/work",
     category: "website-design",
     industry: "Retail",
     service: "Website Redesign",
@@ -7410,7 +7402,7 @@ export const workListingProjects = [
     title: "Campervan conversion website, with lead tracking into HubSpot",
     image: "/images/work/sunbox-work-card.jpg",
     imageAlt: "The Sunbox Campervan website on a laptop",
-    href: "/work/sunbox",
+    href: "/work",
     category: "website-design",
     industry: "Automotive",
     service: "Custom Development",
@@ -7421,7 +7413,7 @@ export const workListingProjects = [
     title: "Complete Website Redesign for Ndifo Safari Experiences",
     image: "/images/work/ndifo-safari-work-card.jpg",
     imageAlt: "The Ndifo Safari website on a laptop",
-    href: "/work/ndifo-safari",
+    href: "/work",
     category: "website-design",
     industry: "Travel",
     service: "Website Redesign",
@@ -7432,7 +7424,7 @@ export const workListingProjects = [
     title: "Nightwear Store Speed Optimisation & Conversion Rate",
     image: "/images/work/lola-blake-work-card.jpg",
     imageAlt: "The Lola & Blake website on a laptop",
-    href: "/work/lola-blake",
+    href: "/work",
     category: "website-design",
     industry: "Fashion",
     service: "CRO",
@@ -7443,7 +7435,7 @@ export const workListingProjects = [
     title: "Curtain shop with made-to-measure pricing",
     image: "/images/work/trend-furnishing-work-card.jpg",
     imageAlt: "The Trend Furnishing website on a laptop",
-    href: "/work/trend-furnishing",
+    href: "/work",
     category: "website-design",
     industry: "Home & Interiors",
     service: "Ecommerce",
@@ -7454,7 +7446,7 @@ export const workListingProjects = [
     title: "Complete Website Redesign for Drive UK Services",
     image: "/images/work/drive-uk-work-card.jpg",
     imageAlt: "The Drive UK website on a laptop",
-    href: "/work/drive-uk",
+    href: "/work",
     category: "website-design",
     industry: "Education",
     service: "Website Redesign",
@@ -7465,7 +7457,7 @@ export const workListingProjects = [
     title: "Complete Website Redesign for Ndifo Safari Experiences",
     image: "/images/work/ndifo-safari-work-card.jpg",
     imageAlt: "The Ndifo Safari website on a laptop",
-    href: "/work/ndifo-safari",
+    href: "/work",
     category: "website-design",
     industry: "Travel",
     service: "Website Redesign",
@@ -7473,10 +7465,10 @@ export const workListingProjects = [
   {
     id: "ivy-duke-dog-beds",
     client: "Ivy & Duke",
-    title: "Dog bed shop. Revenue +15% in the first week after our CRO changes",
+    title: "Dog bed shop. Revenue +16% in the first week after our CRO changes",
     image: "/images/work/ivy-duke-dog-beds-work-card.jpg",
     imageAlt: "The Ivy & Duke dog bed website on a laptop",
-    href: "/work/ivy-duke",
+    href: "/work",
     category: "website-design",
     industry: "Pets",
     service: "CRO",
@@ -7487,7 +7479,7 @@ export const workListingProjects = [
     title: "Custom Pet Microbiome Testing and Reporting Portal",
     image: "/images/work/biome4pets-work-card.jpg",
     imageAlt: "The Biome4Pets website on a laptop",
-    href: "/work/biome4pets",
+    href: "/work",
     category: "website-design",
     industry: "Pets",
     service: "Custom Development",
@@ -7498,7 +7490,7 @@ export const workListingProjects = [
     title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
     image: "/images/work/ivy-duke-bbq-work-card.jpg",
     imageAlt: "The BBQ rubs and sauces website on a desktop screen",
-    href: "/work/ivy-duke-bbq",
+    href: "/work",
     category: "website-design",
     industry: "Food & Drink",
     service: "Ecommerce",

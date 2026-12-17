@@ -42,7 +42,7 @@ const CaseStudy = ({
                 <>
                   How Ivy & Duke grew revenue{" "}
                   <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-                    15%
+                    16%
                   </span>{" "}
                   in a week
                 </>
@@ -54,7 +54,7 @@ const CaseStudy = ({
 
             <div className="mt-[40px] flex items-center gap-[17px] max-sm:mt-[30px] max-sm:w-full max-sm:flex-col max-sm:gap-[12px]">
               <Button
-                href="/work/ivy-duke"
+                href="/work"
                 className="rounded-[60px] bg-white px-[20px] py-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:w-full max-sm:py-[12px] max-sm:text-[16px]"
               >
                 Read the full case study

@@ -1,6 +1,9 @@
 "use client";
 
-import { customAppSolutions } from "@/config/common";
+import {
+  customAppSolutions,
+  customAppSolutionsImage as image,
+} from "@/config/common";
 import Image from "next/image";
 import { useState } from "react";
 import { Container } from "../ui/Container";
@@ -91,12 +94,6 @@ const CustomAppSolutions = () => {
                           </span>
                         </span>
                       </button>
-
-                      <span
-                        className={`absolute top-1/2 -right-[20px] size-[27px] -translate-y-1/2 bg-white transition-opacity duration-500 [clip-path:polygon(0_0,100%_50%,0_100%)] max-xl:hidden ${
-                          isActive ? "opacity-100" : "opacity-0"
-                        }`}
-                      />
                     </li>
                   );
                 },
@@ -104,20 +101,14 @@ const CustomAppSolutions = () => {
             </ul>
 
             <div className="bg-grey relative w-[600px] overflow-hidden rounded-[20px] max-xl:order-1 max-xl:h-[460px] max-xl:w-full max-sm:h-[260px]">
-              {customAppSolutions.map(
-                ({ id, title, image, imageWidth, imageHeight }) =>
-                  image && (
-                    <Image
-                      key={id}
-                      src={image}
-                      alt={title}
-                      width={imageWidth}
-                      height={imageHeight}
-                      className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ease-out ${
-                        id === activeId ? "opacity-100" : "opacity-0"
-                      }`}
-                    />
-                  ),
+              {image.src && (
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  width={image.width}
+                  height={image.height}
+                  className="absolute inset-0 h-full w-full object-cover"
+                />
               )}
             </div>
           </div>

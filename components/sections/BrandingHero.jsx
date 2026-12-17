@@ -99,7 +99,9 @@ const BrandingHero = () => {
             <div className="relative mr-[45px] shrink-0 max-xl:mr-0 max-sm:w-full">
               <div className="h-[430px] w-[560px] overflow-hidden rounded-[20px] bg-white max-sm:aspect-[560/430] max-sm:h-auto max-sm:w-full">
                 <BackgroundVideo
-                  src="/images/services/video-branding-hero.mp4"
+                  src="https://res.cloudinary.com/xsdmtslt/video/upload/f_auto,q_auto,w_1200,ac_none/v1797500191/video-branding-hero"
+                  // f_auto picks the format per browser, so no fixed mp4 type.
+                  type={null}
                   className="h-full w-full object-cover"
                 />
               </div>

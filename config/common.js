@@ -1465,13 +1465,13 @@ export const uiUxNeeds = [
     title: "A UX redesign fits when:",
     description:
       "You know which journey is broken (checkout, booking, sign-up) and want it designed properly.",
-    cta: { label: "A UX redesign", href: "/contact" },
+    cta: { label: "Plan a UX redesign", href: "/contact" },
   },
   {
     id: "product",
     title: "Product UX fits when:",
     description: "You’re building or improving an app, portal or SaaS product.",
-    cta: { label: "About product", href: "/contact" },
+    cta: { label: "Talk about my product", href: "/contact" },
   },
 ];
 
@@ -4937,7 +4937,7 @@ export const brandingPricingPlans = [
     timeline: "2 to 3 weeks.",
     youGet: "Refined logo, colour and type, short guidelines.",
     bestFor: "A recognisable brand that looks dated.",
-    ctaLabel: "Book a discovery sprint",
+    ctaLabel: "Plan a refresh",
     ctaHref: "/contact",
   },
   {
@@ -4949,7 +4949,7 @@ export const brandingPricingPlans = [
     youGet:
       "Strategy session, logo suite, colour, type, imagery, tone of voice, full guidelines.",
     bestFor: "A rebrand or a new business.",
-    ctaLabel: "Get a first-phase estimate",
+    ctaLabel: "Get a brand quote",
     ctaHref: "/contact",
     featured: true,
   },
@@ -4962,7 +4962,7 @@ export const brandingPricingPlans = [
     youGet:
       "Everything in Full, plus website updates, social templates, documents and decks.",
     bestFor: "Software already in use and growing.",
-    ctaLabel: "Talk about a roadmap",
+    ctaLabel: "Plan a full rollout",
     ctaHref: "/contact",
   },
 ];

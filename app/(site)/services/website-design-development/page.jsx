@@ -30,7 +30,7 @@ const WebsiteDesignDevelopment = () => {
             <span className="text-black/50">designed and built</span>
           </>
         }
-        items={customAppCaseStudies.slice(0, 4)}
+        items={customAppCaseStudies}
         background="/images/services/gradient-bg-web-design-case-studies.png"
         outlinedDots
       />

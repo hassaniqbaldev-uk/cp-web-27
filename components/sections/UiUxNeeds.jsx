@@ -39,10 +39,11 @@ const UiUxNeeds = () => {
                   {description}
                 </p>
 
+                {/* Same width on every card so each button sits evenly inside its circle. */}
                 <div className="flex">
                   <Button
                     href={cta.href}
-                    className="mt-[25px] rounded-full bg-black px-[30px] py-[14px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[18px] max-sm:px-[22px] max-sm:py-[11px] max-sm:text-[15px]"
+                    className="mt-[25px] w-[290px] rounded-full bg-black px-[15px] py-[14px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-white uppercase max-sm:mt-[18px] max-sm:w-[260px] max-sm:px-[16px] max-sm:py-[11px] max-sm:text-[14px]"
                   >
                     {cta.label}
                   </Button>

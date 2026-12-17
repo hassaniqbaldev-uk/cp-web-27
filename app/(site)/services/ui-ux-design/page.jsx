@@ -33,7 +33,7 @@ const UiUxDesign = () => {
             <span className="text-black/50">design projects</span>
           </>
         }
-        items={customAppCaseStudies.slice(1, 5)}
+        items={customAppCaseStudies}
         outlinedDots
       />
 

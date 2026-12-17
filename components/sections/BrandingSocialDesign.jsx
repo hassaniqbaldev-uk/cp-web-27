@@ -7,6 +7,7 @@ import {
   HiOutlinePaperAirplane,
 } from "react-icons/hi2";
 import Button from "../ui/Button";
+import ScrollLink from "../ui/ScrollLink";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -37,7 +38,10 @@ const BrandingSocialDesign = () => {
 
               <div className="flex">
                 <Button
-                  href="/contact"
+                  as={ScrollLink}
+                  href="#branding-pricing"
+                  offset={-120}
+                  target="_self"
                   className="mt-[45px] rounded-full bg-black px-[20px] py-[12px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[30px] max-sm:text-[15px]"
                 >
                   See monthly design plans

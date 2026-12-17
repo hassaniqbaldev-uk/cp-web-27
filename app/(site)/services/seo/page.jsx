@@ -32,7 +32,7 @@ const Seo = () => {
             <span className="text-black/50">where rankings were kept</span>
           </>
         }
-        items={customAppCaseStudies.slice(4, 8)}
+        items={customAppCaseStudies}
         outlinedDots
       />
 

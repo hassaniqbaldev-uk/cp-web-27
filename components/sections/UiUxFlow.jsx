@@ -45,7 +45,7 @@ const UiUxFlow = () => {
 
               <Image
                 src="/images/services/browser-ui-ux-flow.png"
-                alt="Example online store page in a browser"
+                alt="Wireframe to final design for a booking flow"
                 width={413}
                 height={374}
                 className="mt-[51px] mb-[-2px] h-[374px] w-[413px] shrink-0 self-end object-cover object-top max-xl:order-3 max-xl:mt-[40px] max-xl:self-center max-sm:mt-[30px] max-sm:h-auto max-sm:w-[280px]"

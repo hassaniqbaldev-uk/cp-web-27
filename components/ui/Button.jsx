@@ -8,12 +8,14 @@ export default function Button({
   iconClassName = "",
   iconSize = 18,
   showArrow = true,
+  // Swap the link component, e.g. as={ScrollLink} for smooth in-page scrolling.
+  as: LinkComponent = Link,
   ...props
 }) {
   const isExternal = /^(https?:)?\/\//.test(href) || href.startsWith("mailto:");
 
   return (
-    <Link
+    <LinkComponent
       target="_blank"
       href={href}
       className={`group hover:bg-dark-pink! active:bg-dark-pink! inline-flex items-center justify-center gap-[10px] transition-colors duration-300 ease-out hover:text-white! active:text-white! ${className}`}
@@ -29,6 +31,6 @@ export default function Button({
           className={`shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45 group-active:rotate-45 ${iconClassName}`}
         />
       )}
-    </Link>
+    </LinkComponent>
   );
 }

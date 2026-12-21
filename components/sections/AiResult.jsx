@@ -4,9 +4,9 @@ import { aiResult } from "@/config/common";
 import { Tabs } from "@base-ui/react/tabs";
 import Image from "next/image";
 import { useState } from "react";
-import { HiOutlineClock } from "react-icons/hi2";
 import { ImQuotesLeft } from "react-icons/im";
 import Button from "../ui/Button";
+import ColorIcon from "../ui/ColorIcon";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -75,13 +75,16 @@ const AiResult = () => {
                   value={id}
                   className="mt-[44px] grid grid-cols-2 gap-[30px] max-sm:mt-[20px] max-sm:gap-[10px]"
                 >
-                  {steps.map(({ id: stepId, icon: Icon, title, text }) => (
+                  {steps.map(({ id: stepId, icon, title, text }) => (
                     <div
                       key={stepId}
                       className="bg-grey/60 flex h-[119px] items-center gap-[20px] rounded-[20px] px-[25px] max-xl:h-auto max-xl:min-h-[119px] max-xl:py-[20px] max-sm:min-h-0 max-sm:flex-col max-sm:items-start max-sm:gap-[10px] max-sm:rounded-[14px] max-sm:p-[14px]"
                     >
-                      <span className="flex size-[70px] shrink-0 items-center justify-center rounded-full bg-white text-black max-sm:size-[44px]">
-                        <Icon size={32} className="max-sm:size-[22px]" />
+                      <span className="flex size-[70px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[44px]">
+                        <ColorIcon
+                          src={icon}
+                          className="size-[38px] text-black max-sm:size-[26px]"
+                        />
                       </span>
 
                       <span className="flex flex-col">
@@ -100,8 +103,11 @@ const AiResult = () => {
             </Tabs.Root>
 
             <div className="flex min-h-[531px] w-[495px] flex-col items-start rounded-[30px] bg-[linear-gradient(45deg,var(--color-dark-pink)_35%,var(--color-orange)_100%)] p-[50px] text-white max-xl:min-h-0 max-xl:w-full max-sm:rounded-[16px] max-sm:p-[22px]">
-              <span className="flex size-[75px] shrink-0 items-center justify-center rounded-[15px] bg-white text-black max-sm:size-[56px] max-sm:rounded-[12px]">
-                <HiOutlineClock size={42} className="max-sm:size-[30px]" />
+              <span className="flex size-[75px] shrink-0 items-center justify-center rounded-[15px] bg-white max-sm:size-[56px] max-sm:rounded-[12px]">
+                <ColorIcon
+                  src="/images/common/stat-icons/clock.svg"
+                  className="size-[46px] text-black max-sm:size-[34px]"
+                />
               </span>
 
               <p className="mt-[25px] text-[45px] leading-[50px] font-bold tracking-[-0.06em] whitespace-nowrap max-sm:mt-[18px] max-sm:text-[30px] max-sm:leading-[34px] max-sm:whitespace-normal">

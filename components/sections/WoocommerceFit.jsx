@@ -6,16 +6,20 @@ import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import ColorIcon from "../ui/ColorIcon";
 
 const cards = woocommerceFit.map(
-  ({ id, icon: Icon, title, points, dark, showNote }) => (
+  ({ id, icon, title, points, dark, showNote }) => (
     <div
       key={id}
       className={`flex h-full min-h-[489px] flex-col items-start rounded-[30px] p-[45px] shadow-[16px_16px_150px_0px_#0000003B] max-xl:min-h-0 max-xl:shadow-none max-sm:rounded-[20px] max-sm:p-[24px] ${
         dark ? "bg-black text-white" : "bg-white text-black"
       }`}
     >
-      <Icon size={56} className="ml-[-4px] shrink-0 max-sm:size-[44px]" />
+      <ColorIcon
+        src={icon}
+        className={`ml-[-4px] size-[56px] max-sm:size-[44px] ${dark ? "text-white" : "text-black"}`}
+      />
 
       <h3 className="mt-[38px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] max-sm:mt-[24px] max-sm:text-[26px] max-sm:leading-[30px]">
         {title}

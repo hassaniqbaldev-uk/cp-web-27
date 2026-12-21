@@ -1,7 +1,7 @@
 import { aiSafetySteps, aiSafetyTiles, aiSafetyTools } from "@/config/common";
 import Image from "next/image";
-import { LuLockKeyhole } from "react-icons/lu";
 import Button from "../ui/Button";
+import ColorIcon from "../ui/ColorIcon";
 import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
@@ -38,7 +38,14 @@ const AiSafety = () => {
 
       <div className={`flex items-center ${diagramClassName}`}>
         <div className="flex size-[150px] shrink-0 flex-col items-center justify-center rounded-[15px] bg-black text-center text-white">
-          <LuLockKeyhole size={30} />
+          <Image
+            src="/images/common/stat-icons/lock.svg"
+            alt=""
+            width={64}
+            height={64}
+            draggable={false}
+            className="size-[44px] shrink-0 object-contain"
+          />
 
           <span className="mt-[12px] text-[16px] leading-[20px] font-bold tracking-[-0.02em]">
             Your Data
@@ -128,7 +135,7 @@ const AiSafety = () => {
 
         <ol className="col-start-1 row-start-1 flex flex-col gap-[29px]">
           {aiSafetySteps.map(
-            ({ id, icon: Icon, iconClassName, title, text, className }) => (
+            ({ id, icon, iconClassName, title, text, className }) => (
               <li
                 key={id}
                 className={`flex h-[76px] w-[195px] items-center gap-[20px] rounded-[15px] bg-white p-[10px] ${className}`}
@@ -136,7 +143,7 @@ const AiSafety = () => {
                 <span
                   className={`flex size-[56px] shrink-0 items-center justify-center rounded-[10px] ${iconClassName}`}
                 >
-                  <Icon size={32} />
+                  <ColorIcon src={icon} className="size-[36px]" />
                 </span>
 
                 <span className="flex flex-col">

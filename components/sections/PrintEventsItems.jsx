@@ -9,6 +9,7 @@ import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
+import Image from "next/image";
 
 // A card plus its gap, and how far a card drops for each one it is from the
 // middle. Phones have smaller cards and a shallower curve.
@@ -102,10 +103,7 @@ const PrintEventsItems = () => {
             slideClassName="shrink-0 pr-[24px] max-sm:pr-[16px]"
           >
             {cards.map(
-              (
-                { id, icon: Icon, iconClassName, title, description },
-                index,
-              ) => (
+              ({ id, icon, iconClassName, title, description }, index) => (
                 <div
                   key={`${id}-${index}`}
                   className="print-item flex min-h-[425px] w-[376px] flex-col items-start rounded-[20px] bg-white p-[40px] max-sm:min-h-[300px] max-sm:w-[260px] max-sm:p-[24px]"
@@ -113,10 +111,13 @@ const PrintEventsItems = () => {
                   <span
                     className={`flex size-[104px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[72px] ${iconClassName}`}
                   >
-                    <Icon
-                      size={50}
-                      strokeWidth={1.5}
-                      className="max-sm:size-[34px]"
+                    <Image
+                      src={icon}
+                      alt=""
+                      width={60}
+                      height={60}
+                      draggable={false}
+                      className="size-[62px] shrink-0 object-contain max-sm:size-[42px]"
                     />
                   </span>
 

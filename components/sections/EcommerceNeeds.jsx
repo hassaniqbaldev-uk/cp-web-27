@@ -5,13 +5,17 @@ import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import ColorIcon from "../ui/ColorIcon";
 
-const NeedCard = ({ icon: Icon, title, description, cta, className = "" }) => (
+const NeedCard = ({ icon, title, description, cta, className = "" }) => (
   <div
     className={`bg-grey/40 relative z-10 flex min-h-[364px] w-[380px] shrink-0 flex-col items-start rounded-[20px] p-[30px] max-xl:min-h-0 max-sm:p-[24px] ${className}`}
   >
-    <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white text-black max-sm:size-[56px]">
-      <Icon size={34} className="max-sm:size-[28px]" />
+    <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[56px]">
+      <ColorIcon
+        src={icon}
+        className="size-[36px] text-black max-sm:size-[30px]"
+      />
     </span>
 
     <h3 className="mt-[35px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] text-black max-sm:mt-[24px] max-sm:text-[22px] max-sm:leading-[26px]">

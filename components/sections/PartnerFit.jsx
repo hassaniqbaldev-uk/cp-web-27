@@ -3,6 +3,7 @@ import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
+import ColorIcon from "../ui/ColorIcon";
 
 const PartnerFit = () => {
   return (
@@ -29,41 +30,38 @@ const PartnerFit = () => {
           />
 
           <div className="mt-[80px] grid grid-cols-2 items-start gap-[30px]">
-            {partnerFit.map(
-              ({ id, icon: Icon, title, points, note, isPositive }) => (
-                <div key={id} className={isPositive ? "" : "mt-[30px]"}>
-                  <div className="group rounded-[20px] bg-[#454545] p-[45px] transition duration-300 hover:bg-white hover:shadow-[0px_4px_84px_0px_#FFFFFFCC] active:bg-white active:shadow-[0px_4px_84px_0px_#FFFFFFCC]">
-                    <Icon
-                      size={30}
-                      strokeWidth={2}
-                      className="shrink-0 text-white transition-colors duration-300 group-hover:text-black group-active:text-black"
-                    />
+            {partnerFit.map(({ id, icon, title, points, note, isPositive }) => (
+              <div key={id} className={isPositive ? "" : "mt-[30px]"}>
+                <div className="group rounded-[20px] bg-[#454545] p-[45px] transition duration-300 hover:bg-white hover:shadow-[0px_4px_84px_0px_#FFFFFFCC] active:bg-white active:shadow-[0px_4px_84px_0px_#FFFFFFCC]">
+                  <ColorIcon
+                    src={icon}
+                    className="size-[40px] text-white transition-colors duration-300 group-hover:text-black group-active:text-black"
+                  />
 
-                    <h3 className="mt-[30px] text-[25px] font-bold tracking-[-0.04em] text-white transition-colors duration-300 group-hover:text-black group-active:text-black">
-                      {title}
-                    </h3>
+                  <h3 className="mt-[30px] text-[25px] font-bold tracking-[-0.04em] text-white transition-colors duration-300 group-hover:text-black group-active:text-black">
+                    {title}
+                  </h3>
 
-                    <ul className="mt-[20px] flex flex-col gap-[10px]">
-                      {points.map((point) => (
-                        <li key={point} className="flex items-start gap-[10px]">
-                          <span className="mt-[10px] size-[4px] shrink-0 rounded-full bg-white transition-colors duration-300 group-hover:bg-black group-active:bg-black" />
+                  <ul className="mt-[20px] flex flex-col gap-[10px]">
+                    {points.map((point) => (
+                      <li key={point} className="flex items-start gap-[10px]">
+                        <span className="mt-[10px] size-[4px] shrink-0 rounded-full bg-white transition-colors duration-300 group-hover:bg-black group-active:bg-black" />
 
-                          <span className="text-[16px] leading-[24px] tracking-[-0.02em] text-white transition-colors duration-300 group-hover:text-black group-active:text-black">
-                            {point}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
+                        <span className="text-[16px] leading-[24px] tracking-[-0.02em] text-white transition-colors duration-300 group-hover:text-black group-active:text-black">
+                          {point}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
 
-                    {note && (
-                      <p className="group-hover:text-text-body group-active:text-text-body mt-[30px] text-[14px] leading-[20px] tracking-[-0.02em] text-white/60 transition-colors duration-300">
-                        {note}
-                      </p>
-                    )}
-                  </div>
+                  {note && (
+                    <p className="group-hover:text-text-body group-active:text-text-body mt-[30px] text-[14px] leading-[20px] tracking-[-0.02em] text-white/60 transition-colors duration-300">
+                      {note}
+                    </p>
+                  )}
                 </div>
-              ),
-            )}
+              </div>
+            ))}
           </div>
         </Container>
       </Section>

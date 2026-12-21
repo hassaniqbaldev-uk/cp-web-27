@@ -6,26 +6,31 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
 
-const cards = ecommerceIncluded.map(
-  ({ id, icon: Icon, title, description }) => (
-    <div
-      key={id}
-      className="flex min-h-[366px] w-full flex-col items-start rounded-[20px] bg-white p-[36px] max-xl:h-full max-xl:min-h-0 max-sm:p-[24px]"
-    >
-      <span className="bg-dark-pink flex size-[99px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[64px]">
-        <Icon size={36} className="max-sm:size-[28px]" />
-      </span>
+const cards = ecommerceIncluded.map(({ id, icon, title, description }) => (
+  <div
+    key={id}
+    className="flex min-h-[366px] w-full flex-col items-start rounded-[20px] bg-white p-[36px] max-xl:h-full max-xl:min-h-0 max-sm:p-[24px]"
+  >
+    <span className="bg-dark-pink flex size-[99px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[64px]">
+      <Image
+        src={icon}
+        alt=""
+        width={60}
+        height={60}
+        draggable={false}
+        className="size-[58px] shrink-0 object-contain max-sm:size-[38px]"
+      />
+    </span>
 
-      <h3 className="mt-[45px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-lg:whitespace-normal max-sm:mt-[24px] max-sm:text-[22px] max-sm:leading-[26px]">
-        {title}
-      </h3>
+    <h3 className="mt-[45px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-lg:whitespace-normal max-sm:mt-[24px] max-sm:text-[22px] max-sm:leading-[26px]">
+      {title}
+    </h3>
 
-      <p className="text-text-body mt-[18px] text-[20px] leading-[33px] tracking-[-0.02em] max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[24px]">
-        {description}
-      </p>
-    </div>
-  ),
-);
+    <p className="text-text-body mt-[18px] text-[20px] leading-[33px] tracking-[-0.02em] max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[24px]">
+      {description}
+    </p>
+  </div>
+));
 
 const EcommerceIncluded = () => {
   return (

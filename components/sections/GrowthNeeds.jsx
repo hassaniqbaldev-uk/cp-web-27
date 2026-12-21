@@ -11,6 +11,7 @@ import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import ColorIcon from "../ui/ColorIcon";
 
 const EASE = "duration-500 ease-out motion-reduce:transition-none";
 
@@ -22,7 +23,7 @@ const cardClassName = "bg-grey/60 overflow-hidden rounded-[20px]";
 // Inside of a card: number or image on top, then icon, title, text and button.
 // Shared by the desktop row and the phone slider.
 const NeedCardBody = ({ item, index, isActive }) => {
-  const { icon: Icon, title, description, cta, image, imageAlt } = item;
+  const { icon, title, description, cta, image, imageAlt } = item;
 
   return (
     <>
@@ -61,7 +62,7 @@ const NeedCardBody = ({ item, index, isActive }) => {
               : "mt-[30px] max-sm:mt-[16px]"
           }`}
         >
-          <Icon size={36} className="max-sm:size-[28px]" />
+          <ColorIcon src={icon} className="size-[42px] max-sm:size-[32px]" />
         </span>
 
         <h3 className="mt-[18px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-lg:whitespace-normal max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">

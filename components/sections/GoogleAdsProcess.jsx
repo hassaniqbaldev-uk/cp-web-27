@@ -1,19 +1,19 @@
 import { googleAdsProcess } from "@/config/common";
 import Image from "next/image";
+import ColorIcon from "../ui/ColorIcon";
 import { Container } from "../ui/Container";
 import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-const cards = googleAdsProcess.map(({ id, icon: Icon, title, description }) => (
+const cards = googleAdsProcess.map(({ id, icon, title, description }) => (
   <div
     key={id}
     className="flex min-h-[349px] flex-col items-start rounded-[20px] bg-white p-[30px] max-xl:h-full max-xl:min-h-[300px] max-sm:min-h-0 max-sm:p-[24px]"
   >
-    <Icon
-      size={70}
-      strokeWidth={1.25}
-      className="text-blue ml-[-6px] shrink-0 max-sm:size-[56px]"
+    <ColorIcon
+      src={icon}
+      className="text-blue size-[60px] max-sm:size-[48px]"
     />
 
     <h3 className="mt-[40px] text-[25px] leading-[33px] font-bold tracking-[-0.06em] whitespace-pre-line text-black max-sm:mt-[24px] max-sm:text-[24px] max-sm:leading-[30px]">

@@ -56,26 +56,31 @@ const ShopifyBuild = () => {
                   trackClassName="flex w-max items-stretch"
                   slideClassName="flex shrink-0 pr-[15px] max-sm:pr-[14px]"
                 >
-                  {shopifyBuild.map(
-                    ({ id, icon: Icon, title, description }) => (
-                      <div
-                        key={id}
-                        className="flex min-h-[315px] w-[275px] flex-col items-start rounded-[20px] bg-white p-[30px] max-sm:min-h-0 max-sm:w-[250px] max-sm:p-[22px]"
-                      >
-                        <span className="flex size-[67px] shrink-0 items-center justify-center rounded-full bg-[#22C05B] text-white max-sm:size-[54px]">
-                          <Icon size={30} className="max-sm:size-[26px]" />
-                        </span>
+                  {shopifyBuild.map(({ id, icon, title, description }) => (
+                    <div
+                      key={id}
+                      className="flex min-h-[315px] w-[275px] flex-col items-start rounded-[20px] bg-white p-[30px] max-sm:min-h-0 max-sm:w-[250px] max-sm:p-[22px]"
+                    >
+                      <span className="flex size-[67px] shrink-0 items-center justify-center rounded-full bg-[#22C05B] text-white max-sm:size-[54px]">
+                        <Image
+                          src={icon}
+                          alt=""
+                          width={60}
+                          height={60}
+                          draggable={false}
+                          className="size-[40px] shrink-0 object-contain max-sm:size-[32px]"
+                        />
+                      </span>
 
-                        <h3 className="mt-[25px] min-h-[58px] text-[25px] leading-[29px] font-bold tracking-[-0.06em] whitespace-pre-line text-black max-sm:mt-[18px] max-sm:min-h-[52px] max-sm:text-[22px] max-sm:leading-[26px]">
-                          {title}
-                        </h3>
+                      <h3 className="mt-[25px] min-h-[58px] text-[25px] leading-[29px] font-bold tracking-[-0.06em] whitespace-pre-line text-black max-sm:mt-[18px] max-sm:min-h-[52px] max-sm:text-[22px] max-sm:leading-[26px]">
+                        {title}
+                      </h3>
 
-                        <p className="text-text-body mt-[18px] text-[16px] leading-[21px] tracking-[-0.02em] max-sm:mt-[12px] max-sm:text-[15px] max-sm:leading-[20px]">
-                          {description}
-                        </p>
-                      </div>
-                    ),
-                  )}
+                      <p className="text-text-body mt-[18px] text-[16px] leading-[21px] tracking-[-0.02em] max-sm:mt-[12px] max-sm:text-[15px] max-sm:leading-[20px]">
+                        {description}
+                      </p>
+                    </div>
+                  ))}
                 </DragMarquee>
               </div>
 

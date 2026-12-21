@@ -1,4 +1,8 @@
-import { customAppHeroHighlights, paidMediaHeroStats } from "@/config/common";
+import {
+  customAppHeroHighlights,
+  showHeroHighlights,
+  paidMediaHeroStats,
+} from "@/config/common";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -152,25 +156,27 @@ const PaidMediaHero = () => {
           </DragMarquee>
         </Container>
 
-        <div className="relative z-10 bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] py-[15px] max-sm:py-[12px]">
-          <DragMarquee
-            as="div"
-            pauseOnHover
-            trackClassName="flex w-max items-center"
-            slideClassName="shrink-0"
-          >
-            {customAppHeroHighlights.map(({ id, icon: Icon, text }) => (
-              <span key={id} className="flex items-center">
-                <span className="flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:gap-[8px] max-sm:text-[14px]">
-                  <Icon size={24} className="shrink-0 max-sm:size-[18px]" />
-                  {text}
-                </span>
+        {showHeroHighlights && (
+          <div className="relative z-10 bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] py-[15px] max-sm:py-[12px]">
+            <DragMarquee
+              as="div"
+              pauseOnHover
+              trackClassName="flex w-max items-center"
+              slideClassName="shrink-0"
+            >
+              {customAppHeroHighlights.map(({ id, icon: Icon, text }) => (
+                <span key={id} className="flex items-center">
+                  <span className="flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:gap-[8px] max-sm:text-[14px]">
+                    <Icon size={24} className="shrink-0 max-sm:size-[18px]" />
+                    {text}
+                  </span>
 
-                <span className="mx-[40px] h-[25px] w-px bg-white max-sm:mx-[24px] max-sm:h-[18px]" />
-              </span>
-            ))}
-          </DragMarquee>
-        </div>
+                  <span className="mx-[40px] h-[25px] w-px bg-white max-sm:mx-[24px] max-sm:h-[18px]" />
+                </span>
+              ))}
+            </DragMarquee>
+          </div>
+        )}
       </Section>
     </>
   );

@@ -1,5 +1,6 @@
 import { wordpressServices } from "@/config/common";
 import { Container } from "../ui/Container";
+import ColorIcon from "../ui/ColorIcon";
 import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -30,23 +31,15 @@ const WordpressServices = () => {
           slideClassName="flex shrink-0 pr-[30px] max-sm:pr-[16px]"
         >
           {wordpressServices.map(
-            ({
-              id,
-              icon: Icon,
-              iconClassName,
-              title,
-              description,
-              className,
-            }) => (
+            ({ id, icon, iconClassName, title, description, className }) => (
               <div
                 key={id}
                 className={`flex min-h-[507px] w-[380px] flex-col rounded-[20px] p-[30px] max-sm:min-h-0 max-sm:w-[270px] max-sm:p-[16px] ${className}`}
               >
                 <span className="flex h-[236px] w-full shrink-0 items-center justify-center rounded-[15px] bg-white max-sm:h-[170px] max-sm:rounded-[12px]">
-                  {/* The mask breaks the icon up into small dots. */}
-                  <Icon
-                    size={160}
-                    className={`mask-[radial-gradient(circle,#000_50%,transparent_62%)] mask-size-[4px_4px] max-sm:size-[112px] ${iconClassName}`}
+                  <ColorIcon
+                    src={icon}
+                    className={`size-[120px] max-sm:size-[88px] ${iconClassName}`}
                   />
                 </span>
 

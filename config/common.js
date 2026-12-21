@@ -1,6 +1,5 @@
 import {
   Ban,
-  Briefcase,
   CalendarClock,
   CalendarDays,
   CircleArrowUp,
@@ -21,46 +20,33 @@ import {
 } from "lucide-react";
 import {
   HiChartBar,
-  HiChatBubbleOvalLeftEllipsis,
   HiCircleStack,
   HiOutlineBriefcase,
   HiOutlineCalendarDays,
   HiOutlineCheckCircle,
   HiOutlineClock,
   HiOutlineCurrencyPound,
-  HiOutlineDocumentText,
   HiOutlineMapPin,
   HiOutlineUserGroup,
   HiOutlineXCircle,
-  HiShoppingBag,
   HiShoppingCart,
   HiUsers,
-  HiWindow,
   HiLink,
 } from "react-icons/hi2";
 import { FcGoogle } from "react-icons/fc";
 import { FaMeta, FaShopify, FaWebflow, FaWordpress } from "react-icons/fa6";
 import {
-  LuBook,
-  LuBot,
-  LuChartNoAxesCombined,
   LuCircleUserRound,
   LuCoins,
   LuFileText,
-  LuFiles,
   LuFolderCode,
   LuLocateFixed,
-  LuMailOpen,
   LuMeh,
   LuMessageSquareText,
-  LuMonitor,
-  LuMonitorPlay,
   LuNavigation,
-  LuNotebookText,
   LuPanelBottom,
   LuPanelsTopLeft,
   LuRoute,
-  LuScrollText,
   LuSearchCheck,
   LuShieldCheck,
   LuSiren,
@@ -73,22 +59,8 @@ import {
 } from "react-icons/lu";
 import { SiWoo } from "react-icons/si";
 import { contactPhone } from "./navigation";
-import { RiFileEditFill, RiSuitcaseLine } from "react-icons/ri";
-import {
-  TbArrowAutofitHeight,
-  TbChartBarPopular,
-  TbLayoutDashboardFilled,
-  TbMessageStar,
-  TbProgressCheck,
-  TbRobot,
-  TbRouteSquare2,
-  TbSend,
-  TbSettings,
-  TbShare,
-  TbStack2,
-  TbTargetArrow,
-  TbUser,
-} from "react-icons/tb";
+import { RiFileEditFill } from "react-icons/ri";
+import { TbChartBarPopular, TbMessageStar } from "react-icons/tb";
 
 // Work cards on the home hero. Tycoon, Sunbox and Smokey Carter link to /work
 // until each has its own case study page.
@@ -1154,6 +1126,9 @@ export const customAppHeroStats = [
   },
 ];
 
+// Gradient highlights bar under every service hero (hidden for now).
+export const showHeroHighlights = false;
+
 export const customAppHeroHighlights = [
   { id: "years", icon: HiOutlineCalendarDays, text: "12+ years in business" },
   { id: "own-work", icon: HiOutlineBriefcase, text: "You own the work" },
@@ -1697,21 +1672,21 @@ export const seoNeeds = [
 export const seoMonthly = [
   {
     id: "keyword-map",
-    icon: HiOutlineDocumentText,
+    icon: "/images/common/stat-icons/map-pin.svg",
     title: "Keyword and page map",
     description:
       "Every search mapped to one page, so pages stop competing with each other.",
   },
   {
     id: "tech-audit",
-    icon: HiOutlineDocumentText,
+    icon: "/images/common/stat-icons/search.svg",
     title: "Tech audit with priorities",
     description:
       "What people search, how much, and which searches actually turn into enquiries or sales.",
   },
   {
     id: "performance",
-    icon: HiOutlineDocumentText,
+    icon: "/images/common/stat-icons/chart-up.svg",
     title: "Monthly performance",
     description:
       "What we did, what moved, and the enquiries it brought in. One page, plain English.",
@@ -1882,7 +1857,7 @@ export const aiHeroTools = [
 export const aiNeeds = [
   {
     id: "workflow",
-    icon: TbRouteSquare2,
+    icon: "/images/common/stat-icons/refresh.svg",
     title: "A workflow fits when:",
     description:
       "Your team repeats the same steps between tools every day: copying, chasing, re‑typing.",
@@ -1890,7 +1865,7 @@ export const aiNeeds = [
   },
   {
     id: "agent",
-    icon: TbRobot,
+    icon: "/images/common/stat-icons/chat.svg",
     title: "An AI agent fits when:",
     description:
       "The work needs reading or writing: sorting enquiries, drafting replies, answering questions from your documents.",
@@ -1898,7 +1873,7 @@ export const aiNeeds = [
   },
   {
     id: "systems",
-    icon: TbShare,
+    icon: "/images/common/stat-icons/globe.svg",
     title: "Connected systems fit when:",
     description:
       "Your team repeats the same steps across tools daily: copying, chasing, re‑typing.",
@@ -1941,25 +1916,25 @@ export const aiResult = {
       steps: [
         {
           id: "data",
-          icon: TbStack2,
+          icon: "/images/common/stat-icons/document.svg",
           title: "Data arrives",
           text: "Emailed as files",
         },
         {
           id: "generate",
-          icon: TbArrowAutofitHeight,
+          icon: "/images/common/stat-icons/pencil.svg",
           title: "Copied into a template",
           text: "By hand, hours each week",
         },
         {
           id: "review",
-          icon: TbUser,
+          icon: "/images/common/stat-icons/person.svg",
           title: "Checked and formatted",
           text: "Manually, one by one",
         },
         {
           id: "reports",
-          icon: TbSend,
+          icon: "/images/common/stat-icons/check.svg",
           title: "Sent out",
           text: "Days later",
         },
@@ -1969,22 +1944,27 @@ export const aiResult = {
       id: "after",
       label: "After",
       steps: [
-        { id: "data", icon: TbStack2, title: "Data in", text: "Trigger" },
+        {
+          id: "data",
+          icon: "/images/common/stat-icons/document.svg",
+          title: "Data in",
+          text: "Trigger",
+        },
         {
           id: "generate",
-          icon: TbArrowAutofitHeight,
+          icon: "/images/common/stat-icons/pencil.svg",
           title: "Report drafted",
           text: "Automated",
         },
         {
           id: "review",
-          icon: TbUser,
+          icon: "/images/common/stat-icons/person.svg",
           title: "Human review",
           text: "A person checks it",
         },
         {
           id: "reports",
-          icon: TbSend,
+          icon: "/images/common/stat-icons/check.svg",
           title: "Report sent",
           text: "Delivered",
         },
@@ -2023,7 +2003,7 @@ export const aiSafetyTools = [
 export const aiSafetySteps = [
   {
     id: "agent",
-    icon: LuBot,
+    icon: "/images/common/stat-icons/gear.svg",
     iconClassName: "bg-blue/15 text-blue",
     title: "Agent",
     text: "Suggests",
@@ -2031,7 +2011,7 @@ export const aiSafetySteps = [
   },
   {
     id: "human",
-    icon: TbUser,
+    icon: "/images/common/stat-icons/person.svg",
     iconClassName: "bg-dark-pink/15 text-dark-pink",
     title: "Human",
     text: "Reviews",
@@ -2039,7 +2019,7 @@ export const aiSafetySteps = [
   },
   {
     id: "action",
-    icon: TbProgressCheck,
+    icon: "/images/common/stat-icons/check.svg",
     iconClassName: "bg-orange/15 text-orange",
     title: "Action",
     text: "Approved",
@@ -2146,7 +2126,7 @@ export const growthHeroStats = [
 export const growthNeeds = [
   {
     id: "care",
-    icon: TbShare,
+    icon: "/images/common/stat-icons/care.svg",
     title: "Care fits when:",
     description:
       "Your site works and you want it kept safe, updated and backed up, with small changes when you need them.",
@@ -2156,7 +2136,7 @@ export const growthNeeds = [
   },
   {
     id: "grow",
-    icon: TbShare,
+    icon: "/images/common/stat-icons/chart-up.svg",
     title: "Grow fits when:",
     description:
       "You want it to get better every month: conversion fixes, new sections, content changes.",
@@ -2166,7 +2146,7 @@ export const growthNeeds = [
   },
   {
     id: "scale",
-    icon: TbShare,
+    icon: "/images/common/stat-icons/team.svg",
     title: "Scale fits when:",
     description:
       "Your site drives a big share of your sales and needs a team on it every week: new features, CRO and fast fixes.",
@@ -2407,7 +2387,7 @@ export const croHeroCards = [
 export const croNeeds = [
   {
     id: "review",
-    icon: TbSettings,
+    icon: "/images/common/stat-icons/search.svg",
     title: "A CRO review\nfits when:",
     description:
       "you have traffic but not enough sales or enquiries, and want to know where they’re lost.",
@@ -2415,7 +2395,7 @@ export const croNeeds = [
   },
   {
     id: "ongoing",
-    icon: TbSettings,
+    icon: "/images/common/stat-icons/refresh.svg",
     title: "Ongoing CRO\nfits when:",
     description:
       "your traffic is steady and you want gains every month, measured against a baseline.",
@@ -2423,7 +2403,7 @@ export const croNeeds = [
   },
   {
     id: "checkout",
-    icon: TbSettings,
+    icon: "/images/common/stat-icons/cart.svg",
     title: "A checkout fix\nfits when:",
     description:
       "people reach the basket or checkout and leave, or payments fail.",
@@ -2460,7 +2440,7 @@ export const croProcess = [
 export const croFixes = [
   {
     id: "messaging",
-    icon: HiChatBubbleOvalLeftEllipsis,
+    icon: "/images/common/stat-icons/chat.svg",
     iconClassName: "text-orange",
     title: "Messaging\nand hierarchy",
     description:
@@ -2469,7 +2449,7 @@ export const croFixes = [
   },
   {
     id: "forms",
-    icon: RiFileEditFill,
+    icon: "/images/common/stat-icons/pencil.svg",
     iconClassName: "text-dark-pink",
     title: "Forms and\nlead journeys",
     description:
@@ -2478,7 +2458,7 @@ export const croFixes = [
   },
   {
     id: "ecommerce",
-    icon: HiShoppingBag,
+    icon: "/images/common/stat-icons/basket.svg",
     iconClassName: "text-blue",
     title: "Ecommerce\njourneys",
     description:
@@ -2487,7 +2467,7 @@ export const croFixes = [
   },
   {
     id: "landing-pages",
-    icon: HiWindow,
+    icon: "/images/common/stat-icons/monitor.svg",
     iconClassName: "text-[#2FAE6A]",
     title: "Landing\npages",
     description:
@@ -2592,7 +2572,7 @@ export const ecommerceHeroStats = [
 export const ecommerceNeeds = [
   {
     id: "rebuild",
-    icon: TbShare,
+    icon: "/images/common/stat-icons/layout.svg",
     title: "A rebuild fits when:",
     description:
       "Your store works but loses sales: slow, hard to use on a phone, or clumsy to manage.",
@@ -2600,7 +2580,7 @@ export const ecommerceNeeds = [
   },
   {
     id: "migration",
-    icon: TbShare,
+    icon: "/images/common/stat-icons/refresh.svg",
     title: "A migration fits when:",
     description:
       "You’re outgrowing your platform, or an old build is holding you back.",
@@ -2759,21 +2739,21 @@ export const platformQuizResults = [
 export const ecommerceIncluded = [
   {
     id: "discovery",
-    icon: TbLayoutDashboardFilled,
+    icon: "/images/common/stat-icons/search.svg",
     title: "Product discovery",
     description:
       "Collections, filters, search & merchandising that help people find the right product fast.",
   },
   {
     id: "product-pages",
-    icon: TbLayoutDashboardFilled,
+    icon: "/images/common/stat-icons/layout.svg",
     title: "Product pages that convert",
     description:
       "Images, options, sizing, delivery and returns where the buyer needs them, on a phone first.",
   },
   {
     id: "checkout",
-    icon: TbLayoutDashboardFilled,
+    icon: "/images/common/stat-icons/basket.svg",
     title: "Basket and checkout",
     description:
       "Express payments, fewer fields, clear delivery costs, and every step tested on real phones.",
@@ -2895,7 +2875,7 @@ export const wordpressHeroStats = [
 export const wordpressFit = [
   {
     id: "good-fit",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/check.svg",
     title: "Good fit:",
     points: [
       "Content-led marketing sites.",
@@ -2909,7 +2889,7 @@ export const wordpressFit = [
   },
   {
     id: "another-route",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/map-pin.svg",
     title: "Consider another route",
     points: [
       "A highly bespoke application workflow may belong in a custom app.",
@@ -2926,7 +2906,7 @@ export const wordpressFit = [
 export const wordpressServices = [
   {
     id: "design-build",
-    icon: LuScrollText,
+    icon: "/images/common/stat-icons/pencil.svg",
     iconClassName: "text-dark-pink",
     title: "Custom design\nand build",
     description:
@@ -2935,7 +2915,7 @@ export const wordpressServices = [
   },
   {
     id: "woocommerce",
-    icon: TbTargetArrow,
+    icon: "/images/common/stat-icons/cart.svg",
     iconClassName: "text-orange",
     title: "WooCommerce\nstore",
     description:
@@ -2944,7 +2924,7 @@ export const wordpressServices = [
   },
   {
     id: "functionality",
-    icon: LuChartNoAxesCombined,
+    icon: "/images/common/stat-icons/gear.svg",
     iconClassName: "text-dark-pink",
     title: "Custom\nfunctionality",
     description:
@@ -2953,7 +2933,7 @@ export const wordpressServices = [
   },
   {
     id: "learndash",
-    icon: LuMonitorPlay,
+    icon: "/images/common/stat-icons/monitor.svg",
     iconClassName: "text-blue",
     title: "LearnDash and\nmembership",
     description:
@@ -3084,7 +3064,7 @@ export const woocommerceHeroStats = [
 export const woocommerceFit = [
   {
     id: "good-fit",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/target.svg",
     title: "Good fit",
     points: [
       "Products need configurators, custom sizes or unusual variants.",
@@ -3095,7 +3075,7 @@ export const woocommerceFit = [
   },
   {
     id: "another-route",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/map-pin.svg",
     title: "Consider another route",
     points: [
       "A standard catalogue where speed to market matters.",
@@ -3125,7 +3105,7 @@ export const woocommerceChecks = [
 export const woocommerceIncluded = [
   {
     id: "product-logic",
-    icon: LuTarget,
+    icon: "/images/common/stat-icons/gear.svg",
     iconClassName: "bg-dark-pink",
     title: "Product logic (first)",
     description:
@@ -3133,7 +3113,7 @@ export const woocommerceIncluded = [
   },
   {
     id: "theme",
-    icon: LuTarget,
+    icon: "/images/common/stat-icons/pencil.svg",
     iconClassName: "bg-orange",
     title: "Custom theme",
     description:
@@ -3141,7 +3121,7 @@ export const woocommerceIncluded = [
   },
   {
     id: "checkout",
-    icon: LuTarget,
+    icon: "/images/common/stat-icons/cart.svg",
     iconClassName: "bg-blue",
     title: "Checkout and payments",
     description:
@@ -3149,7 +3129,7 @@ export const woocommerceIncluded = [
   },
   {
     id: "performance",
-    icon: LuTarget,
+    icon: "/images/common/stat-icons/shield.svg",
     iconClassName: "bg-dark-pink",
     title: "Performance and security",
     description:
@@ -3249,21 +3229,21 @@ export const shopifyHeroStats = [
 export const shopifyBuild = [
   {
     id: "theme",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/pencil.svg",
     title: "Custom\ntheme design:",
     description:
       "Designed for the range, not adapted from a marketplace theme with the logo swapped.",
   },
   {
     id: "integrations",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/gear.svg",
     title: "Integrations:",
     description:
       "Stock, fulfilment, accounting, email and marketplaces connected properly.",
   },
   {
     id: "checkout",
-    icon: RiSuitcaseLine,
+    icon: "/images/common/stat-icons/cart.svg",
     title: "Checkout and\npayments:",
     description:
       "Shopify Payments, Shop Pay, express payments and discount logic, tested on real phones.",
@@ -3512,28 +3492,28 @@ export const googleAdsFit = [
 export const googleAdsProcess = [
   {
     id: "keywords",
-    icon: LuNotebookText,
+    icon: "/images/common/stat-icons/search.svg",
     title: "Keywords\nwith intent",
     description:
       "Searches that mean someone wants to buy or enquire, grouped tightly so each ad group has one clear message.",
   },
   {
     id: "ads",
-    icon: LuMonitor,
+    icon: "/images/common/stat-icons/megaphone.svg",
     title: "Ads that state\nthe offer",
     description:
       "Price, proof and the next step in the ad itself, so the click is already half qualified.",
   },
   {
     id: "landing-page",
-    icon: LuFiles,
+    icon: "/images/common/stat-icons/layout.svg",
     title: "A landing page\nper ad group",
     description:
       "Built with the campaign, using the same components as the site. Reduced header, one primary action, short form.",
   },
   {
     id: "tracking",
-    icon: LuMailOpen,
+    icon: "/images/common/stat-icons/chart-up.svg",
     title: "Tracking past\nthe click",
     description:
       "Conversion events tagged with budget, fit and timing where the form captures them, fed back into bidding.",
@@ -3551,19 +3531,19 @@ export const googleAdsResults = [
     stats: [
       {
         id: "conversion",
-        icon: LuChartNoAxesCombined,
+        icon: "/images/common/stat-icons/chart-up.svg",
         value: "37",
         label: "Conversion",
       },
       {
         id: "enquiries",
-        icon: LuCircleUserRound,
+        icon: "/images/common/stat-icons/person.svg",
         value: "142",
         label: "Enquiries",
       },
       {
         id: "result",
-        icon: HiOutlineCalendarDays,
+        icon: "/images/common/stat-icons/calendar.svg",
         value: "30 Days",
         label: "Result after",
       },
@@ -3579,19 +3559,19 @@ export const googleAdsResults = [
     stats: [
       {
         id: "conversion",
-        icon: HiOutlineCalendarDays,
+        icon: "/images/common/stat-icons/chart-up.svg",
         value: "28",
         label: "Conversion",
       },
       {
         id: "enquiries",
-        icon: LuCircleUserRound,
+        icon: "/images/common/stat-icons/person.svg",
         value: "96",
         label: "Enquiries",
       },
       {
         id: "result",
-        icon: HiOutlineCalendarDays,
+        icon: "/images/common/stat-icons/calendar.svg",
         value: "30 Days",
         label: "Result after",
       },
@@ -3787,19 +3767,19 @@ export const metaAdsResults = [
     stats: [
       {
         id: "conversion",
-        icon: LuChartNoAxesCombined,
+        icon: "/images/common/stat-icons/chart-up.svg",
         value: "37",
         label: "Conversion",
       },
       {
         id: "enquiries",
-        icon: LuCircleUserRound,
+        icon: "/images/common/stat-icons/person.svg",
         value: "142",
         label: "Enquiries",
       },
       {
         id: "result",
-        icon: HiOutlineCalendarDays,
+        icon: "/images/common/stat-icons/calendar.svg",
         value: "30 Days",
         label: "Result after",
       },
@@ -3815,19 +3795,19 @@ export const metaAdsResults = [
     stats: [
       {
         id: "conversion",
-        icon: HiOutlineCalendarDays,
+        icon: "/images/common/stat-icons/chart-up.svg",
         value: "28",
         label: "Conversion",
       },
       {
         id: "enquiries",
-        icon: LuCircleUserRound,
+        icon: "/images/common/stat-icons/person.svg",
         value: "96",
         label: "Enquiries",
       },
       {
         id: "result",
-        icon: HiOutlineCalendarDays,
+        icon: "/images/common/stat-icons/calendar.svg",
         value: "30 Days",
         label: "Result after",
       },
@@ -3918,7 +3898,7 @@ export const printEventsHeroStats = [
 export const printEventsItems = [
   {
     id: "flyers",
-    icon: LuBook,
+    icon: "/images/common/stat-icons/printer.svg",
     iconClassName: "bg-dark-pink",
     title: "Flyers, leaflets\n& postcards",
     description:
@@ -3926,7 +3906,7 @@ export const printEventsItems = [
   },
   {
     id: "brochures",
-    icon: LuBook,
+    icon: "/images/common/stat-icons/document.svg",
     iconClassName: "bg-orange",
     title: "Brochures and\ncatalogues",
     description:
@@ -3934,14 +3914,14 @@ export const printEventsItems = [
   },
   {
     id: "business",
-    icon: LuBook,
+    icon: "/images/common/stat-icons/person.svg",
     iconClassName: "bg-blue",
     title: "Business cards\nand stationery",
     description: "Cards, letterheads, compliment slips, folders.",
   },
   {
     id: "graphics",
-    icon: LuBook,
+    icon: "/images/common/stat-icons/map-pin.svg",
     iconClassName: "bg-dark-pink",
     title: "Signage and vehicles",
     description:
@@ -3949,7 +3929,7 @@ export const printEventsItems = [
   },
   {
     id: "exhibition",
-    icon: LuBook,
+    icon: "/images/common/stat-icons/megaphone.svg",
     iconClassName: "bg-orange",
     title: "Exhibition and\nevent material",
     description:
@@ -7162,7 +7142,7 @@ export const handoverGrowth = [
 export const partnerFit = [
   {
     id: "good-fit",
-    icon: Briefcase,
+    icon: "/images/common/stat-icons/check.svg",
     title: "Good fit",
     points: [
       "You own the client relationship and want to keep it",
@@ -7174,7 +7154,7 @@ export const partnerFit = [
   },
   {
     id: "probably-not",
-    icon: Briefcase,
+    icon: "/images/common/stat-icons/map-pin.svg",
     title: "Probably not",
     points: [
       "Cheapest possible bid on a fixed template",

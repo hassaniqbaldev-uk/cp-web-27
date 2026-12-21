@@ -3,29 +3,27 @@ import { Container } from "../ui/Container";
 import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import ColorIcon from "../ui/ColorIcon";
 
-const cards = croNeeds.map(
-  ({ id, icon: Icon, title, description, className }) => (
-    <div
-      key={id}
-      className={`group bg-grey/60 hover:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white ${className} max-xl:mt-0! max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[26px]`}
-    >
-      <Icon
-        size={50}
-        strokeWidth={1.5}
-        className="text-dark-pink transition-colors duration-300 ease-out group-hover:text-white max-sm:size-[40px]"
-      />
+const cards = croNeeds.map(({ id, icon, title, description, className }) => (
+  <div
+    key={id}
+    className={`group bg-grey/60 hover:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white ${className} max-xl:mt-0! max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[26px]`}
+  >
+    <ColorIcon
+      src={icon}
+      className="size-[50px] text-black transition-colors duration-300 ease-out group-hover:text-white max-sm:size-[40px]"
+    />
 
-      <h3 className="mt-[50px] text-[35px] leading-[35px] font-bold tracking-[-0.07em] whitespace-pre-line max-sm:mt-[30px] max-sm:text-[28px] max-sm:leading-[30px]">
-        {title}
-      </h3>
+    <h3 className="mt-[50px] text-[35px] leading-[35px] font-bold tracking-[-0.07em] whitespace-pre-line max-sm:mt-[30px] max-sm:text-[28px] max-sm:leading-[30px]">
+      {title}
+    </h3>
 
-      <p className="text-text-body mt-[20px] text-[18px] leading-[23px] tracking-[-0.02em] transition-colors duration-300 ease-out group-hover:text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[22px]">
-        {description}
-      </p>
-    </div>
-  ),
-);
+    <p className="text-text-body mt-[20px] text-[18px] leading-[23px] tracking-[-0.02em] transition-colors duration-300 ease-out group-hover:text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[22px]">
+      {description}
+    </p>
+  </div>
+));
 
 const CroNeeds = () => {
   return (

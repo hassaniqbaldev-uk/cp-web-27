@@ -5,16 +5,20 @@ import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import ColorIcon from "../ui/ColorIcon";
 
 const cards = wordpressFit.map(
-  ({ id, icon: Icon, title, points, note, cta, featured }) => (
+  ({ id, icon, title, points, note, cta, featured }) => (
     <div
       key={id}
       className={`flex h-full min-h-[555px] flex-col items-start rounded-[20px] p-[45px] shadow-[0px_4px_74px_0px_#00000014] max-xl:min-h-0 max-xl:shadow-none max-sm:p-[24px] ${
         featured ? "bg-orange text-white" : "bg-white text-black"
       }`}
     >
-      <Icon size={56} className="ml-[-4px] shrink-0 max-sm:size-[44px]" />
+      <ColorIcon
+        src={icon}
+        className="ml-[-4px] size-[56px] max-sm:size-[44px]"
+      />
 
       <h3 className="mt-[45px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] max-sm:mt-[24px] max-sm:text-[26px] max-sm:leading-[30px]">
         {title}

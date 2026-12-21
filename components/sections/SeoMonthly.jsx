@@ -4,6 +4,7 @@ import { Container } from "../ui/Container";
 import DragWheel from "../ui/DragWheel";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import ColorIcon from "../ui/ColorIcon";
 
 const SeoMonthly = () => {
   return (
@@ -50,7 +51,7 @@ const SeoMonthly = () => {
             pauseOnHover
             className="h-[664px] max-sm:h-[345px]"
           >
-            {seoMonthly.map(({ id, icon: Icon, title, description }, index) => (
+            {seoMonthly.map(({ id, icon, title, description }, index) => (
               <div
                 key={id}
                 className="flex h-[308px] w-[343px] flex-col rounded-[20px] bg-white p-[40px] max-sm:h-[250px] max-sm:w-[230px] max-sm:p-[20px]"
@@ -60,10 +61,9 @@ const SeoMonthly = () => {
                     {String(index + 1).padStart(2, "0")}
                   </span>
 
-                  <Icon
-                    size={75}
-                    strokeWidth={1}
-                    className="text-blue shrink-0 max-sm:size-[44px]"
+                  <ColorIcon
+                    src={icon}
+                    className="text-blue size-[56px] max-sm:size-[36px]"
                   />
                 </div>
 

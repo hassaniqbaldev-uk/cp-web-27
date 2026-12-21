@@ -8,7 +8,7 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const cards = woocommerceIncluded.map(
-  ({ id, icon: Icon, iconClassName, title, description }) => (
+  ({ id, icon, iconClassName, title, description }) => (
     <div
       key={id}
       className="flex h-full min-h-[184px] items-start gap-[18px] rounded-[20px] bg-white px-[30px] py-[38px] max-xl:min-h-0 max-xl:flex-col max-xl:gap-[24px] max-xl:p-[35px] max-sm:gap-[18px] max-sm:p-[24px]"
@@ -16,7 +16,14 @@ const cards = woocommerceIncluded.map(
       <span
         className={`flex size-[62px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[54px] ${iconClassName}`}
       >
-        <Icon size={30} className="max-sm:size-[26px]" />
+        <Image
+          src={icon}
+          alt=""
+          width={60}
+          height={60}
+          draggable={false}
+          className="size-[36px] shrink-0 object-contain max-sm:size-[32px]"
+        />
       </span>
 
       <div>

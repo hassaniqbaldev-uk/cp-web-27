@@ -1,4 +1,5 @@
 import { aiNeeds } from "@/config/common";
+import ColorIcon from "../ui/ColorIcon";
 import Button from "../ui/Button";
 import PhoneSlider from "../ui/PhoneSlider";
 import { Container } from "../ui/Container";
@@ -8,13 +9,16 @@ import SectionHeading from "../ui/SectionHeading";
 const AiNeeds = () => {
   // All cards start grey and level; the hovered one turns blue and lifts
   // 60px (desktop only, so the tablet/phone slider never clips it).
-  const cards = aiNeeds.map(({ id, icon: Icon, title, description, cta }) => (
+  const cards = aiNeeds.map(({ id, icon, title, description, cta }) => (
     <div
       key={id}
-      className="group/card bg-grey/60 hover:bg-blue mt-[60px] flex min-h-[376px] w-[380px] flex-col items-start rounded-[20px] p-[30px] text-black transition-[background-color,color,translate] duration-500 ease-out hover:text-white xl:hover:-translate-y-[60px] max-xl:mt-0 max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[22px]"
+      className="group/card bg-grey/60 hover:bg-blue mt-[60px] flex min-h-[376px] w-[380px] flex-col items-start rounded-[20px] p-[30px] text-black transition-[background-color,color,translate] duration-500 ease-out hover:text-white max-xl:mt-0 max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[22px] xl:hover:-translate-y-[60px]"
     >
-      <span className="flex size-[76px] shrink-0 items-center justify-center rounded-full bg-white text-black max-sm:size-[60px]">
-        <Icon size={40} className="max-sm:size-[30px]" />
+      <span className="flex size-[76px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[60px]">
+        <ColorIcon
+          src={icon}
+          className="size-[44px] text-black max-sm:size-[34px]"
+        />
       </span>
 
       <h3 className="mt-[35px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] max-sm:mt-[20px] max-sm:text-[22px] max-sm:leading-[26px]">

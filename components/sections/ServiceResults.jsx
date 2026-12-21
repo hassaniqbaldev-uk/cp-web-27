@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Button from "../ui/Button";
+import ColorIcon from "../ui/ColorIcon";
 import { Container } from "../ui/Container";
 import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
@@ -43,15 +44,18 @@ const ServiceResults = ({
           </p>
 
           <ul className="mt-[40px] flex max-xl:grid max-xl:grid-cols-3 max-sm:mt-[24px]">
-            {stats.map(({ id: statId, icon: Icon, value, label }) => (
+            {stats.map(({ id: statId, icon, value, label }) => (
               <li
                 key={statId}
                 className="flex flex-col items-start border-l border-black/20 px-[41px] first:border-l-0 first:pl-0 last:pr-0 max-xl:px-[16px] max-sm:px-[12px]"
               >
                 <span
-                  className={`flex size-[45px] items-center justify-center rounded-full max-sm:size-[36px] ${iconClassName}`}
+                  className={`flex size-[56px] items-center justify-center rounded-full max-sm:size-[44px] ${iconClassName}`}
                 >
-                  <Icon size={20} className="max-sm:size-[16px]" />
+                  <ColorIcon
+                    src={icon}
+                    className="size-[30px] max-sm:size-[24px]"
+                  />
                 </span>
 
                 <span className="mt-[8px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-xl:text-[28px] max-xl:leading-[34px] max-sm:text-[24px] max-sm:leading-[30px]">

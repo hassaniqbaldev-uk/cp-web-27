@@ -82,6 +82,7 @@ const AiResult = () => {
                     >
                       <span className="flex size-[70px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[44px]">
                         <ColorIcon
+                          soft
                           src={icon}
                           className="size-[38px] text-black max-sm:size-[26px]"
                         />
@@ -105,6 +106,7 @@ const AiResult = () => {
             <div className="flex min-h-[531px] w-[495px] flex-col items-start rounded-[30px] bg-[linear-gradient(45deg,var(--color-dark-pink)_35%,var(--color-orange)_100%)] p-[50px] text-white max-xl:min-h-0 max-xl:w-full max-sm:rounded-[16px] max-sm:p-[22px]">
               <span className="flex size-[75px] shrink-0 items-center justify-center rounded-[15px] bg-white max-sm:size-[56px] max-sm:rounded-[12px]">
                 <ColorIcon
+                  soft
                   src="/images/common/stat-icons/clock.svg"
                   className="size-[46px] text-black max-sm:size-[34px]"
                 />

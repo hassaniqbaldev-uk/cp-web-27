@@ -16,6 +16,7 @@ const AiNeeds = () => {
     >
       <span className="flex size-[76px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[60px]">
         <ColorIcon
+          soft
           src={icon}
           className="size-[44px] text-black max-sm:size-[34px]"
         />

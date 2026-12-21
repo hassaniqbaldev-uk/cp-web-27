@@ -34,6 +34,7 @@ const PartnerFit = () => {
               <div key={id} className={isPositive ? "" : "mt-[30px]"}>
                 <div className="group rounded-[20px] bg-[#454545] p-[45px] transition duration-300 hover:bg-white hover:shadow-[0px_4px_84px_0px_#FFFFFFCC] active:bg-white active:shadow-[0px_4px_84px_0px_#FFFFFFCC]">
                   <ColorIcon
+                    soft
                     src={icon}
                     className="size-[40px] text-white transition-colors duration-300 group-hover:text-black group-active:text-black"
                   />

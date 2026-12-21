@@ -17,6 +17,7 @@ const cards = woocommerceFit.map(
       }`}
     >
       <ColorIcon
+        soft
         src={icon}
         className={`ml-[-4px] size-[56px] max-sm:size-[44px] ${dark ? "text-white" : "text-black"}`}
       />

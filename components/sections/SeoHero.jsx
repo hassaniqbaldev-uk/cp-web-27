@@ -19,7 +19,7 @@ import SectionHeading from "../ui/SectionHeading";
 const stats = seoHeroStats.map(
   ({ id, icon, iconAlt, iconClassName, value, description, width, height }) => (
     <div key={id} className="flex items-center gap-[20px]">
-      <span className="flex size-[100px] shrink-0 items-center justify-center rounded-full bg-white/25 max-sm:size-[80px]">
+      <span className="flex size-[80px] shrink-0 items-center justify-center rounded-full bg-white/25 max-sm:size-[64px]">
         <Image
           src={icon}
           width={width}

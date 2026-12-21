@@ -62,7 +62,11 @@ const NeedCardBody = ({ item, index, isActive }) => {
               : "mt-[30px] max-sm:mt-[16px]"
           }`}
         >
-          <ColorIcon src={icon} className="size-[42px] max-sm:size-[32px]" />
+          <ColorIcon
+            soft
+            src={icon}
+            className="size-[42px] max-sm:size-[32px]"
+          />
         </span>
 
         <h3 className="mt-[18px] text-[25px] leading-[30px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-lg:whitespace-normal max-sm:mt-[14px] max-sm:text-[22px] max-sm:leading-[26px]">

@@ -16,6 +16,7 @@ const cards = wordpressFit.map(
       }`}
     >
       <ColorIcon
+        soft
         src={icon}
         className="ml-[-4px] size-[56px] max-sm:size-[44px]"
       />

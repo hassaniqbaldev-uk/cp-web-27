@@ -11,6 +11,7 @@ const cards = croNeeds.map(({ id, icon, title, description, className }) => (
     className={`group bg-grey/60 hover:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white ${className} max-xl:mt-0! max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[26px]`}
   >
     <ColorIcon
+      soft
       src={icon}
       className="size-[50px] text-black transition-colors duration-300 ease-out group-hover:text-white max-sm:size-[40px]"
     />

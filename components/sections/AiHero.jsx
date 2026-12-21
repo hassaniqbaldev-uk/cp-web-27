@@ -87,7 +87,7 @@ const AiHero = () => {
                 href="/work"
                 className="group mt-[30px] inline-flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[20px] max-sm:text-[16px]"
               >
-                See SEO results
+                See what we&rsquo;ve automated
                 <ArrowUpRight
                   size={18}
                   strokeWidth={2.5}

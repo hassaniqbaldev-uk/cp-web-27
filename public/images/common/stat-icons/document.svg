@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<mask id="document-back" maskUnits="userSpaceOnUse" x="0" y="0" width="60" height="60">
+<rect width="60" height="60" fill="white"/>
+<path d="M22 3H46C50.42 3 54 6.58 54 11V45C54 49.42 50.42 53 46 53H22C17.58 53 14 49.42 14 45V11C14 6.58 17.58 3 22 3Z" fill="black"/>
+</mask>
+</defs>
+<g id="document">
+<path id="Vector" d="M14 9H38C42.42 9 46 12.58 46 17V49C46 53.42 42.42 57 38 57H14C9.58 57 6 53.42 6 49V17C6 12.58 9.58 9 14 9Z" fill="white" fill-opacity="0.3" mask="url(#document-back)"/>
+<path id="Vector_2" d="M22 3H46C50.42 3 54 6.58 54 11V45C54 49.42 50.42 53 46 53H22C17.58 53 14 49.42 14 45V11C14 6.58 17.58 3 22 3ZM23 20.25H45C46.24 20.25 47.25 19.24 47.25 18C47.25 16.76 46.24 15.75 45 15.75H23C21.76 15.75 20.75 16.76 20.75 18C20.75 19.24 21.76 20.25 23 20.25ZM23 30.25H45C46.24 30.25 47.25 29.24 47.25 28C47.25 26.76 46.24 25.75 45 25.75H23C21.76 25.75 20.75 26.76 20.75 28C20.75 29.24 21.76 30.25 23 30.25ZM23 40.25H36C37.24 40.25 38.25 39.24 38.25 38C38.25 36.76 37.24 35.75 36 35.75H23C21.76 35.75 20.75 36.76 20.75 38C20.75 39.24 21.76 40.25 23 40.25Z" fill="white"/>
+</g>
+</svg>

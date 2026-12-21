@@ -6,6 +6,9 @@ import { Container } from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
 import Section from "../ui/Section";
 
+// Team photo marquee is hidden for now; set to true to bring it back.
+const SHOW_TEAM_MARQUEE = false;
+
 const About = () => {
   return (
     <>
@@ -68,8 +71,17 @@ const About = () => {
             </blockquote>
           </div>
 
-          <div className="relative mt-[70px] max-xl:mt-[40px] max-sm:mt-[30px]">
-            <div className="pointer-events-none absolute bottom-0 left-1/2 z-[10] w-max -translate-x-1/2 max-xl:static max-xl:mx-auto max-xl:w-[360px] max-xl:translate-x-0 max-sm:w-[240px]">
+          {/* Without the marquee, the photo runs down to the box's bottom edge. */}
+          <div
+            className={`relative max-xl:mt-[40px] max-sm:mt-[30px] ${
+              SHOW_TEAM_MARQUEE
+                ? "mt-[70px]"
+                : "h-[146px] max-xl:-mb-[40px] max-xl:h-auto max-sm:-mb-[20px]"
+            }`}
+          >
+            <div
+              className={`pointer-events-none absolute left-1/2 z-[10] w-max -translate-x-1/2 max-xl:static max-xl:mx-auto max-xl:w-[360px] max-xl:translate-x-0 max-sm:w-[240px] ${SHOW_TEAM_MARQUEE ? "bottom-0" : "bottom-[-80px]"}`}
+            >
               <Image
                 src="/images/home/hassan-about-img.png"
                 alt=""
@@ -79,32 +91,34 @@ const About = () => {
               />
             </div>
 
-            <div className="relative z-[20] rounded-[10px] bg-white p-[20px] max-sm:p-[8px]">
-              <div className="relative overflow-hidden">
-                <DragMarquee
-                  as="div"
-                  pauseOnHover
-                  trackClassName="flex w-max items-center"
-                  slideClassName="shrink-0"
-                >
-                  {teamMembers.map(({ id, src, width, height }) => (
-                    <Image
-                      key={id}
-                      src={src}
-                      alt=""
-                      width={width}
-                      height={height}
-                      draggable={false}
-                      className="mx-[7.5px] shrink-0 rounded-[10px] max-sm:mx-[4px] max-sm:size-[70px]"
-                    />
-                  ))}
-                </DragMarquee>
+            {SHOW_TEAM_MARQUEE && (
+              <div className="relative z-[20] rounded-[10px] bg-white p-[20px] max-sm:p-[8px]">
+                <div className="relative overflow-hidden">
+                  <DragMarquee
+                    as="div"
+                    pauseOnHover
+                    trackClassName="flex w-max items-center"
+                    slideClassName="shrink-0"
+                  >
+                    {teamMembers.map(({ id, src, width, height }) => (
+                      <Image
+                        key={id}
+                        src={src}
+                        alt=""
+                        width={width}
+                        height={height}
+                        draggable={false}
+                        className="mx-[7.5px] shrink-0 rounded-[10px] max-sm:mx-[4px] max-sm:size-[70px]"
+                      />
+                    ))}
+                  </DragMarquee>
 
-                <span className="pointer-events-none absolute inset-y-0 left-0 w-[120px] bg-linear-to-r from-white to-transparent max-sm:w-[30px]" />
+                  <span className="pointer-events-none absolute inset-y-0 left-0 w-[120px] bg-linear-to-r from-white to-transparent max-sm:w-[30px]" />
 
-                <span className="pointer-events-none absolute inset-y-0 right-0 w-[120px] bg-linear-to-l from-white to-transparent max-sm:w-[30px]" />
+                  <span className="pointer-events-none absolute inset-y-0 right-0 w-[120px] bg-linear-to-l from-white to-transparent max-sm:w-[30px]" />
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </Container>
       </Section>

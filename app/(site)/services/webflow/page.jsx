@@ -1,15 +1,15 @@
 import {
+  customAppCaseStudies,
   webflowFaqs,
   webflowFormServices,
   webflowPricingDetails,
   webflowPricingPlans,
-  webflowProjects,
 } from "@/config/common";
 import ServiceFooterCta from "@/components/layout/ServiceFooterCta";
 import Footer from "@/components/layout/Footer";
 import Faqs from "@/components/sections/Faqs";
+import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
 import ServicePricing from "@/components/sections/ServicePricing";
-import ServiceProjects from "@/components/sections/ServiceProjects";
 import WebflowChoice from "@/components/sections/WebflowChoice";
 import WebflowFit from "@/components/sections/WebflowFit";
 import WebflowHero from "@/components/sections/WebflowHero";
@@ -26,17 +26,17 @@ const Webflow = () => {
 
       <WebflowReview />
 
-      <ServiceProjects
+      <ServiceCaseStudies
         id="webflow-projects"
         title={
           <>
-            Sites <span className="text-black/50">we’ve built</span>
+            Webflow Sites <span className="text-black/50">we’ve built</span>
           </>
         }
         subtitle="Designed by us. Built in the platform that fits."
-        items={webflowProjects}
+        items={customAppCaseStudies}
         background="/images/services/gradient-bg-web-design-case-studies.png"
-        large
+        outlinedDots
       />
 
       <ServicePricing

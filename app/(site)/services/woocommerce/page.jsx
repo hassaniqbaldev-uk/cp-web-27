@@ -1,4 +1,5 @@
 import {
+  customAppCaseStudies,
   woocommerceFaqs,
   woocommerceFormServices,
   woocommercePricingDetails,
@@ -7,6 +8,7 @@ import {
 import ServiceFooterCta from "@/components/layout/ServiceFooterCta";
 import Footer from "@/components/layout/Footer";
 import Faqs from "@/components/sections/Faqs";
+import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
 import ServicePricing from "@/components/sections/ServicePricing";
 import WoocommerceBuilt from "@/components/sections/WoocommerceBuilt";
 import WoocommerceCheck from "@/components/sections/WoocommerceCheck";
@@ -26,6 +28,18 @@ const Woocommerce = () => {
       <WoocommerceCheck />
 
       <WoocommerceIncluded />
+
+      <ServiceCaseStudies
+        id="woocommerce-case-studies"
+        title={
+          <>
+            <span className="text-blue">WooCommerce</span> <br />
+            stores we’ve built
+          </>
+        }
+        items={customAppCaseStudies}
+        outlinedDots
+      />
 
       <ServicePricing
         id="woocommerce-pricing"

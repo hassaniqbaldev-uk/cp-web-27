@@ -14,11 +14,12 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 // Shared case study slider for service pages. Each page passes its own id,
-// heading and projects; background, projects link, dot style and className are
-// optional.
+// heading and projects; subtitle, background, projects link, dot style and
+// className are optional.
 const ServiceCaseStudies = ({
   id,
   title,
+  subtitle,
   items,
   background,
   showProjectsLink = false,
@@ -45,6 +46,8 @@ const ServiceCaseStudies = ({
           <div className="relative flex justify-center text-center max-xl:flex-col max-xl:items-center max-xl:gap-[30px] max-sm:gap-[24px]">
             <SectionHeading
               title={title}
+              subtitle={subtitle}
+              subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
               titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
             />
 

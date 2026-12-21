@@ -98,7 +98,7 @@ const WhoWeHelp = () => {
             className="hidden h-auto w-full max-xl:block"
           />
 
-          <div className="absolute top-[80px] right-[450px] max-2xl:top-[5%] max-2xl:right-[21.5%] max-xl:top-[-40px] max-xl:right-[40px] max-sm:top-[-24px] max-sm:right-[20px]">
+          <div className="absolute top-[8%] right-[21%] max-2xl:top-[5%] max-2xl:right-[21.5%] max-xl:top-[-40px] max-xl:right-[40px] max-sm:top-[-24px] max-sm:right-[20px]">
             <CircularTextButton
               href="/work"
               image="/images/home/circular-text-projects-light.png"

@@ -12,7 +12,7 @@ const TeleqoTechBrand = () => {
       >
         <div className="flex h-[720px] w-[1203px] shrink-0 items-start justify-between max-xl:h-auto max-xl:w-full max-xl:flex-col max-xl:items-center max-xl:gap-[40px]">
           <div className="flex h-full flex-col justify-between pt-[33px] pb-[35px] max-xl:h-auto max-xl:items-center max-xl:gap-[30px] max-xl:p-0 max-xl:text-center">
-            <h2 className="max-w-[410px] text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-sm:text-[36px] max-sm:leading-[38px]">
+            <h2 className="max-w-[410px] text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-xl:max-w-none max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]">
               {title} <span className="text-[#A28458]">{titleHighlight}</span>
             </h2>
 

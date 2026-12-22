@@ -23,7 +23,7 @@ const TeleqoTechCta = () => {
       >
         <div className="relative h-[720px] w-[1203px] shrink-0 max-xl:flex max-xl:h-auto max-xl:w-full max-xl:flex-col">
           <div className="relative z-10 w-[493px] pt-[20px] max-xl:w-full max-xl:pt-0 max-xl:text-center">
-            <h2 className="text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-sm:text-[36px] max-sm:leading-[38px]">
+            <h2 className="text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]">
               {title} <span className="text-[#A28458]">{titleHighlight}</span>
             </h2>
 

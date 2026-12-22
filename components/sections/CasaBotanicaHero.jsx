@@ -58,7 +58,7 @@ const CasaBotanicaHero = () => {
             />
           </div>
 
-          <h1 className="mt-[20px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]">
+          <h1 className="mt-[20px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[40px] max-sm:leading-[42px]">
             <span className="text-[#ffd693]">{titleHighlight}</span> {title}
           </h1>
 

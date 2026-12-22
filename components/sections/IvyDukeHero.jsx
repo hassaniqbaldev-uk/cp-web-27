@@ -52,7 +52,7 @@ const IvyDukeHero = () => {
           </div>
 
           {/* The title runs a little past the column on desktop, as in the design. */}
-          <h1 className="mt-[20px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px] xl:w-[658px]">
+          <h1 className="mt-[20px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[40px] max-sm:leading-[42px] xl:w-[658px]">
             <span className="text-[#C5CC9E]">{titleHighlight}</span> {title}
           </h1>
 

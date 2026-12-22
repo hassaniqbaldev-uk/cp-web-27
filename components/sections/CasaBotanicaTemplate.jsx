@@ -29,7 +29,7 @@ const CasaBotanicaTemplate = () => {
           />
 
           <div className="relative z-10 pt-[71px] pl-[59px] max-xl:px-[40px] max-xl:pt-[50px] max-sm:px-[24px] max-sm:pt-[40px]">
-            <h2 className="max-w-[460px] text-[55px] leading-[60px] font-extrabold tracking-[-0.07em] text-black max-xl:mx-auto max-xl:text-center max-sm:text-[32px] max-sm:leading-[36px]">
+            <h2 className="max-w-[460px] text-[55px] leading-[60px] font-extrabold tracking-[-0.07em] text-black max-xl:mx-auto max-xl:text-center max-xl:text-balance max-sm:text-[32px] max-sm:leading-[36px]">
               {title}
             </h2>
 

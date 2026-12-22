@@ -15,7 +15,7 @@ const TeleqoTechResults = () => {
         <div className="h-[720px] w-[1203px] shrink-0 max-xl:h-auto max-xl:w-full">
           <div className="relative flex h-full gap-[54.8px] rounded-[20px] bg-white p-[50px] max-xl:flex-col max-xl:gap-[50px] max-xl:p-[40px] max-sm:gap-[40px] max-sm:px-[24px] max-sm:py-[40px]">
             <div className="w-[414px] shrink-0 max-xl:w-full">
-              <h2 className="max-w-[356px] text-[55px] leading-[60px] font-extrabold tracking-[-0.07em] text-[#0b1a21] max-xl:mx-auto max-xl:text-center max-sm:text-[32px] max-sm:leading-[36px]">
+              <h2 className="max-w-[356px] text-[55px] leading-[60px] font-extrabold tracking-[-0.07em] text-[#0b1a21] max-xl:mx-auto max-xl:text-center max-xl:text-balance max-sm:text-[32px] max-sm:leading-[36px]">
                 {title}
               </h2>
 

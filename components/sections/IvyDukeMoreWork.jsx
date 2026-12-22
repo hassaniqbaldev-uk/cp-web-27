@@ -40,7 +40,7 @@ const IvyDukeMoreWork = () => {
             </CircularTextButton>
           </div>
 
-          <h2 className="text-center text-[75px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]">
+          <h2 className="text-center text-[75px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]">
             {title}{" "}
             <span className="-mb-[0.15em] bg-[linear-gradient(90deg,var(--color-dark-pink)_66.35%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] pb-[0.15em] text-transparent">
               {titleHighlight}

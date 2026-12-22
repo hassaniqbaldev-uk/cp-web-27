@@ -53,7 +53,7 @@ const CasaBotanicaCta = () => {
             className="pointer-events-none absolute top-[376px] left-[369px] h-[318px] w-[318px] max-w-none -scale-x-100 max-xl:hidden"
           />
 
-          <div className="absolute top-0 right-0 h-full w-[624px] overflow-hidden rounded-[20px] bg-[#d9d9d9] max-xl:static max-xl:mt-[50px] max-xl:aspect-[624/720] max-xl:h-auto max-xl:w-full max-sm:mt-[40px]">
+          <div className="absolute top-0 right-0 h-full w-[624px] overflow-hidden rounded-[20px] bg-[#d9d9d9] max-xl:relative max-xl:inset-auto max-xl:mt-[50px] max-xl:aspect-[624/720] max-xl:h-auto max-xl:w-full max-sm:mt-[40px]">
             {image && (
               <Image
                 src={image}

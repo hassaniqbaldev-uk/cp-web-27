@@ -143,7 +143,7 @@ export const clientLogos = [
     id: "ivy-duke",
     src: "/images/home/ivy-duke-logo.png",
     alt: "Ivy & Duke Client",
-    href: "/work",
+    href: "/work/ivy-duke",
     width: 94,
     height: 45,
     className: "w-[94px] h-[45px]",
@@ -311,7 +311,7 @@ export const brandLogos = [
     id: "ivy-duke",
     src: "/images/home/ivy-duke-logo-dark.png",
     alt: "Ivy & Duke",
-    href: "/work",
+    href: "/work/ivy-duke",
     width: 94,
     height: 45,
   },
@@ -5195,7 +5195,7 @@ export const customAppCaseStudies = [
     tags: ["WooCommerce"],
     title: "Dog bed shop. Revenue +16% in the first week after our CRO changes",
     ctaLabel: "See the full project",
-    href: "/work",
+    href: "/work/ivy-duke",
   },
   {
     id: "trend-furnishings",
@@ -7448,7 +7448,7 @@ export const workListingProjects = [
     title: "Dog bed shop. Revenue +16% in the first week after our CRO changes",
     image: "/images/work/ivy-duke-dog-beds-work-card.jpg",
     imageAlt: "The Ivy & Duke dog bed website on a laptop",
-    href: "/work",
+    href: "/work/ivy-duke",
     category: "website-design",
     industry: "Pets",
     service: "CRO",
@@ -7755,4 +7755,146 @@ export const teleqoTechCta = {
   image: "/images/work/teleqo-tech/cta-laptop.png",
   imageAlt: "Teleqo Tech website on a laptop",
   scrollBackLabel: "Scroll to back",
+};
+
+// Ivy & Duke case study (/work/ivy-duke). Copy is as in the Figma design.
+export const ivyDukeHero = {
+  titleHighlight: "16% more shoppers buying.",
+  title: "Same traffic. 24 days.",
+  description:
+    "We designed and built Ivy & Duke's WooCommerce store, then came back to grow it. After a full audit we rebuilt the product page for phones, fixed the checkout and sped up the site. In 24 days, 16% more product viewers bought, with no extra traffic.",
+  ctaLabel: "Visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Teleqo Tech, US mobile mapping and LiDAR provider",
+  services: [
+    "UI/UX design & branding",
+    "WordPress build",
+    "Outcome-led content",
+    "SEO, CRO & migration",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Ivy & Duke case study video",
+};
+
+export const ivyDukeProblem = {
+  title: "Losing sales on phones",
+  description:
+    "82% of visitors were on phones, but phones bought at a third of the desktop rate. Our audit on 15 October found problems most online shops share.",
+  problems: [
+    "Shoppers scrolled 2.6 screens to reach Add to basket on the best seller",
+    "A 14 MB video downloaded on every homepage visit",
+    "A 5% off popup covered a banner offering 15% off",
+  ],
+  image: "/images/work/ivy-duke/problem-devices.png",
+  imageAlt: "Ivy & Duke homepage and product page",
+};
+
+export const ivyDukeWork = {
+  title: "61 changes",
+  titleHighlight: "in 24 days",
+  description:
+    "Every change was dated and tied to the number it should move, across the product page, checkout, speed, SEO, accessibility, tracking and email.",
+  image: "/images/work/ivy-duke/brand-system.png",
+  imageAlt:
+    "Ivy & Duke design system: dog logo, Cardo typeface, and the Rifle Green, Thistle Green and White colour palette",
+};
+
+export const ivyDukePages = {
+  title: "Every step, rebuilt",
+  titleHighlight: "for phones first",
+  pages: [
+    {
+      id: "about",
+      image: "/images/work/ivy-duke/page-1.png",
+      imageAlt: "Ivy & Duke about page",
+      height: 527,
+    },
+    {
+      id: "fabric-samples",
+      image: "/images/work/ivy-duke/page-2.png",
+      imageAlt: "Ivy & Duke free fabric samples page",
+      height: 527,
+    },
+    {
+      id: "dog-beds",
+      image: "/images/work/ivy-duke/page-3.png",
+      imageAlt: "Ivy & Duke luxury fabric dog beds page",
+      height: 528,
+    },
+    {
+      id: "personalisation",
+      image: "/images/work/ivy-duke/page-4.png",
+      imageAlt: "Ivy & Duke personalisation page",
+      height: 526,
+    },
+    {
+      id: "product",
+      image: "/images/work/ivy-duke/page-5.png",
+      imageAlt: "Ivy & Duke Den Bed product page",
+      height: 528,
+    },
+  ],
+};
+
+export const ivyDukeCheckout = {
+  title: "Luxury Fabric dog beds",
+  quote:
+    "Apple Pay, Google Pay and Link on the product page, basket and checkout. Errors fixed, layout jumps removed and the full address shown before Place order.",
+  name: "Name",
+  role: "Owner, Ivy & Duke",
+  image: "/images/work/ivy-duke/checkout-laptop.png",
+  imageAlt: "Ivy & Duke product page on a laptop",
+};
+
+export const ivyDukeResults = {
+  title: "What changed in 24 days",
+  stats: [
+    {
+      id: "conversion",
+      value: "+16%",
+      label: "More product viewers buying (4.7% to 5.4%)",
+    },
+    {
+      id: "orders",
+      value: "5% to 17%",
+      label: "Orders ahead of the same days last year",
+    },
+    {
+      id: "failed-orders",
+      value: "Halved",
+      label: "Failed or cancelled orders (6.3% to 3.0%)",
+    },
+  ],
+  image: "/images/work/ivy-duke/results.png",
+  imageAlt: "Ivy & Duke website on a laptop on a green sofa",
+  caption:
+    "We still look after Teleqo's SEO and content, with new industry pages planned to win more search traffic.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+};
+
+export const ivyDukeCta = {
+  title: "Paying for traffic",
+  titleHighlight: "that doesn’t buy?",
+  description:
+    "We'll audit your shop and show you where shoppers drop off, from the product page to the checkout.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+  image: "/images/work/ivy-duke/cta-dog.png",
+  imageAlt: "A dog holding a laptop showing the Ivy & Duke website",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const ivyDukeMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["casa-botanica", "teleqo-tech"],
 };

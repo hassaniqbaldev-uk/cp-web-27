@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowUpRight, CreditCard, ShieldCheck } from "lucide-react";
+import { useLenis } from "lenis/react";
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, useEffect, useRef, useState } from "react";
@@ -211,6 +212,39 @@ const Services = () => {
 
   const accordionRef = useRef(null);
   const hasInteracted = useRef(false);
+  const lenis = useLenis();
+
+  // On tablet and phone the open panel is tall, so opening a lower item while
+  // one above closes pulls the page up into the middle of the new content.
+  // Scroll to where the opened item's top will land once the one above has
+  // closed, just under the fixed header.
+  const scrollToOpened = (openedId, closedIds) => {
+    const list = accordionRef.current;
+
+    if (!list || window.innerWidth >= 1280) return;
+
+    const item = list.querySelector(`[data-discipline="${openedId}"]`);
+
+    if (!item) return;
+
+    const itemTop = item.getBoundingClientRect().top;
+    const collapsing = closedIds.reduce((total, id) => {
+      const closed = list.querySelector(`[data-discipline="${id}"]`);
+
+      if (!closed || closed.getBoundingClientRect().top > itemTop) return total;
+
+      const panel = closed.querySelector('[data-slot="accordion-content"]');
+
+      return total + (panel?.offsetHeight ?? 0);
+    }, 0);
+
+    const headerBottom =
+      document.querySelector("header")?.getBoundingClientRect().bottom ?? 0;
+    const target = window.scrollY + itemTop - collapsing - headerBottom - 16;
+
+    if (lenis) lenis.scrollTo(target, { force: true });
+    else window.scrollTo({ top: target, behavior: "smooth" });
+  };
 
   // Open the first discipline once the list scrolls into view, unless the
   // visitor has already opened one themselves.
@@ -268,6 +302,16 @@ const Services = () => {
             value={openItems}
             onValueChange={(value) => {
               hasInteracted.current = true;
+
+              const openedId = value.find((id) => !openItems.includes(id));
+
+              if (openedId) {
+                scrollToOpened(
+                  openedId,
+                  openItems.filter((id) => !value.includes(id)),
+                );
+              }
+
               setOpenItems(value);
             }}
             className="mt-[45px] max-sm:mt-[30px]"
@@ -276,6 +320,7 @@ const Services = () => {
               <AccordionItem
                 key={id}
                 value={id}
+                data-discipline={id}
                 className="border-b border-black/30"
               >
                 <AccordionTrigger

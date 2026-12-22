@@ -15,12 +15,13 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Image from "next/image";
+import ServicesMegaMenu from "./ServicesMegaMenu";
 import { contactPhone, mainNavigation } from "@/config/navigation";
 import { useLenis } from "lenis/react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { HiOutlineBars3BottomRight, HiOutlineXMark } from "react-icons/hi2";
 
 const SCROLL_THRESHOLD = 20;
@@ -43,6 +44,7 @@ const Header = () => {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const lenis = useLenis();
+  const headerRef = useRef(null);
 
   const close = () => setOpen(false);
 
@@ -86,7 +88,10 @@ const Header = () => {
   const textClassName = isDark ? "text-black" : "text-white";
 
   return (
-    <header className="fixed top-0 left-0 z-999 w-full pt-[20px] [--logo-w:145px] [--mark-w:56px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]">
+    <header
+      ref={headerRef}
+      className="fixed top-0 left-0 z-999 w-full pt-[20px] [--logo-w:145px] [--mark-w:56px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]"
+    >
       <Container
         className={`flex items-center justify-between rounded-[60px] border transition-all duration-300 ${
           isScrolled
@@ -141,7 +146,15 @@ const Header = () => {
           <nav className="max-xl:hidden">
             <ul className="group/nav flex items-center gap-[30px]">
               {mainNavigation.map((item) =>
-                item.children ? (
+                item.href === "/services" ? (
+                  <li key={item.href}>
+                    <ServicesMegaMenu
+                      label={item.label}
+                      anchor={headerRef}
+                      triggerClassName={`${NAV_LINK_CLASSNAME} ${textClassName}`}
+                    />
+                  </li>
+                ) : item.children ? (
                   <li key={item.href}>
                     <DropdownMenu modal={false}>
                       <DropdownMenuTrigger

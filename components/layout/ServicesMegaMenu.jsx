@@ -1,0 +1,249 @@
+"use client";
+
+import BookCallButton from "@/components/ui/BookCallButton";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+import { servicesMenu } from "@/config/navigation";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+
+const { categories, cta } = servicesMenu;
+
+// Width of the white pointer above the panel, from the design.
+const POINTER_WIDTH = 29.584;
+
+// The Services link in the desktop header opens this panel: the four service
+// groups on the left, the active group's pages on the right.
+const ServicesMegaMenu = ({ label, triggerClassName, anchor }) => {
+  const [open, setOpen] = useState(false);
+  const [activeId, setActiveId] = useState(categories[0].id);
+  const [pointerLeft, setPointerLeft] = useState(null);
+
+  const labelRef = useRef(null);
+  const popupRef = useRef(null);
+
+  const active = categories.find(({ id }) => id === activeId);
+
+  // The panel is centred under the header, so point the pointer at the
+  // Services label. Work out the panel's left edge from the header and the
+  // panel's layout width: its on-screen box is still scaling while it opens.
+  useEffect(() => {
+    if (!open) return;
+
+    const frame = requestAnimationFrame(() => {
+      const labelRect = labelRef.current?.getBoundingClientRect();
+      const anchorRect = anchor?.current?.getBoundingClientRect();
+      const popupWidth = popupRef.current?.offsetWidth;
+
+      if (!labelRect || !anchorRect || !popupWidth) return;
+
+      const popupLeft = anchorRect.left + (anchorRect.width - popupWidth) / 2;
+
+      setPointerLeft(
+        labelRect.left + labelRect.width / 2 - popupLeft - POINTER_WIDTH / 2,
+      );
+    });
+
+    return () => cancelAnimationFrame(frame);
+  }, [open, anchor]);
+
+  const close = () => setOpen(false);
+
+  return (
+    <Popover
+      open={open}
+      onOpenChange={(nextOpen) => {
+        setOpen(nextOpen);
+
+        // Start from the first group each time the panel opens.
+        if (nextOpen) setActiveId(categories[0].id);
+      }}
+    >
+      <PopoverTrigger
+        className={`inline-flex cursor-pointer items-center gap-[10px] ${triggerClassName}`}
+      >
+        <span ref={labelRef}>{label}</span>
+
+        <ChevronDown
+          size={16}
+          strokeWidth={2.5}
+          className="shrink-0 in-data-popup-open:rotate-180"
+        />
+      </PopoverTrigger>
+
+      <PopoverContent
+        ref={popupRef}
+        anchor={anchor}
+        sideOffset={35}
+        positionerClassName="z-1000"
+        data-lenis-prevent
+        className="w-[min(1283px,calc(100vw-40px))] gap-0 overflow-visible rounded-[30px] bg-white p-0 text-black shadow-[0_20px_60px_rgba(0,0,0,0.15)] ring-0"
+      >
+        <span
+          aria-hidden
+          style={{ left: pointerLeft ?? 0 }}
+          className={`absolute bottom-[calc(100%-1px)] h-[25.621px] w-[29.584px] bg-white [clip-path:polygon(50%_0,100%_100%,0_100%)] ${
+            pointerLeft === null ? "invisible" : ""
+          }`}
+        />
+
+        {/* Scrolls inside the rounded panel on short screens, so the pointer
+            above it stays visible. */}
+        <div className="flex max-h-(--available-height) gap-[25px] overflow-y-auto rounded-[30px] py-[30px] pr-[30px] pl-[40px]">
+          <ul className="flex w-[414px] shrink-0 flex-col gap-[20px] pt-[10px]">
+            {categories.map(
+              ({ id, title, description, icon, iconWidth, iconHeight }) => {
+                const isActive = id === activeId;
+
+                return (
+                  <li key={id} className="relative">
+                    <button
+                      type="button"
+                      aria-pressed={isActive}
+                      onClick={() => setActiveId(id)}
+                      onMouseEnter={() => setActiveId(id)}
+                      onFocus={() => setActiveId(id)}
+                      className={`flex h-[104px] w-full cursor-pointer items-center gap-[15px] rounded-[20px] p-[20px] text-left transition-colors duration-300 ${
+                        isActive
+                          ? "bg-black text-white"
+                          : "bg-[#F3F3F3] text-black"
+                      }`}
+                    >
+                      <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white">
+                        <Image
+                          src={icon}
+                          alt=""
+                          width={iconWidth}
+                          height={iconHeight}
+                          style={{ height: iconHeight }}
+                          className="w-auto"
+                        />
+                      </span>
+
+                      <span>
+                        <span
+                          className={`block text-[22px] leading-[1.1] font-extrabold tracking-[-0.04em] ${
+                            isActive ? "text-white" : "text-[#242424]"
+                          }`}
+                        >
+                          {title}
+                        </span>
+
+                        <span className="mt-[5px] block text-[14px] leading-[20px]">
+                          {description}
+                        </span>
+                      </span>
+                    </button>
+
+                    {/* Points from the active group to its pages. */}
+                    {isActive && (
+                      <span
+                        aria-hidden
+                        className="absolute top-1/2 left-full h-[16.491px] w-[11.316px] -translate-y-1/2 bg-black [clip-path:polygon(0_0,100%_50%,0_100%)]"
+                      />
+                    )}
+                  </li>
+                );
+              },
+            )}
+          </ul>
+
+          <div className="flex min-h-[645px] flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[35px] pt-[35px] pb-[32px]">
+            <p className="text-[35px] leading-[26px] font-bold tracking-[-0.04em] text-[#111114]">
+              {active.title}
+            </p>
+
+            <ul className="mt-[33px] mb-[30px] grid grid-cols-2 gap-x-[17px]">
+              {active.items.map(
+                (
+                  { label: itemLabel, description, href, icon: Icon, iconSrc },
+                  index,
+                ) => {
+                  // Rules sit between items in the same column, not after the
+                  // last one.
+                  const isLastInColumn = index + 2 >= active.items.length;
+
+                  return (
+                    <li
+                      key={href}
+                      className={`${index > 1 ? "pt-[16px]" : ""} ${
+                        isLastInColumn
+                          ? ""
+                          : "border-b border-black/18 pb-[16px]"
+                      }`}
+                    >
+                      <Link
+                        href={href}
+                        onClick={close}
+                        className="group/item flex items-start gap-[15px]"
+                      >
+                        <span className="flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:bg-black group-hover/item:text-white">
+                          {iconSrc ? (
+                            <Image
+                              src={iconSrc}
+                              alt=""
+                              width={19}
+                              height={18}
+                              className="h-[18px] w-auto group-hover/item:invert"
+                            />
+                          ) : (
+                            <Icon size={18} />
+                          )}
+                        </span>
+
+                        <span className="pt-[3.3px]">
+                          <span className="block text-[18px] leading-[20px] font-bold tracking-[-0.02em] text-[#111114]">
+                            {itemLabel}
+                          </span>
+
+                          <span className="mt-[3px] block text-[14px] leading-[18px] text-[#6b6b76]">
+                            {description}
+                          </span>
+                        </span>
+                      </Link>
+                    </li>
+                  );
+                },
+              )}
+            </ul>
+
+            {/* Text on the left, the booking button on the right. */}
+            <div className="mt-auto flex items-center justify-between gap-[30px] rounded-[20px] bg-[linear-gradient(205.66deg,#EC9122_0%,#EC3593_98.87%)] p-[30px] text-white">
+              <div>
+                <p className="text-[18px] leading-[1.1] font-extrabold tracking-[-0.04em]">
+                  {cta.title}
+                  <br />
+                  {cta.titleSecondLine}
+                </p>
+
+                <p className="mt-[13px] max-w-[260px] text-[14px] leading-[18px] tracking-[-0.02em]">
+                  {cta.description}
+                </p>
+              </div>
+
+              <BookCallButton
+                onClick={close}
+                className="group hover:bg-dark-pink shrink-0 gap-[10px] rounded-[60px] bg-white px-[30px] py-[15px] text-[14px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase transition-colors duration-300 ease-out hover:text-white"
+              >
+                {cta.label}
+
+                <ArrowUpRight
+                  size={14}
+                  strokeWidth={2.5}
+                  className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
+                />
+              </BookCallButton>
+            </div>
+          </div>
+        </div>
+      </PopoverContent>
+    </Popover>
+  );
+};
+
+export default ServicesMegaMenu;

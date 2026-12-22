@@ -6,20 +6,22 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import { servicesMenu } from "@/config/navigation";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-const { categories, cta } = servicesMenu;
-
 // Width of the white pointer above the panel, from the design.
 const POINTER_WIDTH = 29.584;
 
-// The Services link in the desktop header opens this panel: the four service
-// groups on the left, the active group's pages on the right.
-const ServicesMegaMenu = ({ label, triggerClassName, anchor }) => {
+// Items per row in the right-hand panel.
+const COLUMNS = 3;
+
+// A desktop header link that opens a large panel: groups on the left, the
+// active group's pages on the right, and a booking box underneath. Used for
+// Services and Solutions; `menu` is their config from config/navigation.js.
+const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
+  const { categories, cta } = menu;
   const [open, setOpen] = useState(false);
   const [activeId, setActiveId] = useState(categories[0].id);
   const [pointerLeft, setPointerLeft] = useState(null);
@@ -115,14 +117,18 @@ const ServicesMegaMenu = ({ label, triggerClassName, anchor }) => {
                       }`}
                     >
                       <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white">
-                        <Image
-                          src={icon}
-                          alt=""
-                          width={iconWidth}
-                          height={iconHeight}
-                          style={{ height: iconHeight }}
-                          className="w-auto"
-                        />
+                        {typeof icon === "string" ? (
+                          <Image
+                            src={icon}
+                            alt=""
+                            width={iconWidth}
+                            height={iconHeight}
+                            style={{ height: iconHeight }}
+                            className="w-auto"
+                          />
+                        ) : (
+                          <IconComponent icon={icon} />
+                        )}
                       </span>
 
                       <span>
@@ -153,75 +159,97 @@ const ServicesMegaMenu = ({ label, triggerClassName, anchor }) => {
             )}
           </ul>
 
-          <div className="flex min-h-[645px] flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[35px] pt-[35px] pb-[32px]">
+          <div className="flex flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[35px] pt-[35px] pb-[32px]">
             <p className="text-[35px] leading-[26px] font-bold tracking-[-0.04em] text-[#111114]">
               {active.title}
             </p>
 
-            <ul className="mt-[33px] mb-[30px] grid grid-cols-2 gap-x-[17px]">
-              {active.items.map(
-                (
-                  { label: itemLabel, description, href, icon: Icon, iconSrc },
-                  index,
-                ) => {
-                  // Rules sit between items in the same column, not after the
-                  // last one.
-                  const isLastInColumn = index + 2 >= active.items.length;
+            {/* Every group's list sits in the same grid cell and only the active
+                one shows, so the panel keeps the tallest group's height while
+                hovering between groups. */}
+            <div className="mt-[33px] mb-[24px] grid">
+              {categories.map(({ id, items }) => {
+                const isActive = id === activeId;
 
-                  return (
-                    <li
-                      key={href}
-                      className={`${index > 1 ? "pt-[16px]" : ""} ${
-                        isLastInColumn
-                          ? ""
-                          : "border-b border-black/18 pb-[16px]"
-                      }`}
-                    >
-                      <Link
-                        href={href}
-                        onClick={close}
-                        className="group/item flex items-start gap-[15px]"
-                      >
-                        <span className="flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:bg-black group-hover/item:text-white">
-                          {iconSrc ? (
-                            <Image
-                              src={iconSrc}
-                              alt=""
-                              width={19}
-                              height={18}
-                              className="h-[18px] w-auto group-hover/item:invert"
-                            />
-                          ) : (
-                            <Icon size={18} />
-                          )}
-                        </span>
+                return (
+                  <ul
+                    key={id}
+                    aria-hidden={!isActive}
+                    inert={!isActive}
+                    className={`grid grid-cols-3 content-start gap-x-[30px] [grid-area:1/1] ${
+                      isActive ? "" : "invisible"
+                    }`}
+                  >
+                    {items.map(
+                      (
+                        {
+                          label: itemLabel,
+                          description,
+                          href,
+                          icon: Icon,
+                          iconSrc,
+                        },
+                        index,
+                      ) => {
+                        // Rules sit between items in the same column, not
+                        // after the last one.
+                        const isLastInColumn = index + COLUMNS >= items.length;
 
-                        <span className="pt-[3.3px]">
-                          <span className="block text-[18px] leading-[20px] font-bold tracking-[-0.02em] text-[#111114]">
-                            {itemLabel}
-                          </span>
+                        return (
+                          <li
+                            key={href}
+                            className={`${index >= COLUMNS ? "pt-[16px]" : ""} ${
+                              isLastInColumn
+                                ? ""
+                                : "border-b border-black/18 pb-[16px]"
+                            }`}
+                          >
+                            <Link
+                              href={href}
+                              onClick={close}
+                              className="group/item flex items-start gap-[15px]"
+                            >
+                              <span className="flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:bg-black group-hover/item:text-white">
+                                {iconSrc ? (
+                                  <Image
+                                    src={iconSrc}
+                                    alt=""
+                                    width={19}
+                                    height={18}
+                                    className="h-[18px] w-auto group-hover/item:invert"
+                                  />
+                                ) : (
+                                  <Icon size={18} />
+                                )}
+                              </span>
 
-                          <span className="mt-[3px] block text-[14px] leading-[18px] text-[#6b6b76]">
-                            {description}
-                          </span>
-                        </span>
-                      </Link>
-                    </li>
-                  );
-                },
-              )}
-            </ul>
+                              <span className="pt-[3.3px]">
+                                <span className="block text-[18px] leading-[20px] font-bold tracking-[-0.02em] text-[#111114]">
+                                  {itemLabel}
+                                </span>
+
+                                <span className="mt-[3px] block text-[14px] leading-[18px] text-[#6b6b76]">
+                                  {description}
+                                </span>
+                              </span>
+                            </Link>
+                          </li>
+                        );
+                      },
+                    )}
+                  </ul>
+                );
+              })}
+            </div>
 
             {/* Text on the left, the booking button on the right. */}
-            <div className="mt-auto flex items-center justify-between gap-[30px] rounded-[20px] bg-[linear-gradient(205.66deg,#EC9122_0%,#EC3593_98.87%)] p-[30px] text-white">
+            <div className="mt-auto flex items-center justify-between gap-[30px] rounded-[20px] bg-[linear-gradient(205.66deg,#EC9122_0%,#EC3593_98.87%)] px-[30px] py-[24px] text-white">
               <div>
                 <p className="text-[18px] leading-[1.1] font-extrabold tracking-[-0.04em]">
-                  {cta.title}
-                  <br />
-                  {cta.titleSecondLine}
+                  {cta.title} {cta.titleSecondLine}
                 </p>
 
-                <p className="mt-[13px] max-w-[260px] text-[14px] leading-[18px] tracking-[-0.02em]">
+                <p className="mt-[8px] text-[14px] leading-[18px] tracking-[-0.02em]">
                   {cta.description}
                 </p>
               </div>
@@ -246,4 +274,9 @@ const ServicesMegaMenu = ({ label, triggerClassName, anchor }) => {
   );
 };
 
-export default ServicesMegaMenu;
+// Renders a react-icons group icon at the size of the design's group icons.
+const IconComponent = ({ icon: Icon }) => (
+  <Icon size={30} className="text-black" />
+);
+
+export default MegaMenu;

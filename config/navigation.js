@@ -1,6 +1,16 @@
 import {
+  HiAcademicCap,
+  HiArrowPathRoundedSquare,
   HiArrowTrendingUp,
+  HiBriefcase,
+  HiBuildingOffice2,
+  HiChatBubbleLeftRight,
+  HiFlag,
+  HiGlobeAlt,
+  HiRocketLaunch,
+  HiTruck,
   HiBanknotes,
+  HiBuildingLibrary,
   HiBuildingStorefront,
   HiCodeBracketSquare,
   HiCpuChip,
@@ -227,6 +237,116 @@ export const servicesMenu = {
     title: "Not sure",
     titleSecondLine: "which service you need?",
     description: "We'll look at your site and point you to the right one.",
+    label: "book a 15-min call",
+  },
+};
+
+// The Solutions mega menu in the desktop header, in the same layout as
+// Services. There's no design or /solutions pages yet.
+// Placeholder: every group, item, one-liner and link here is a stand-in until
+// the final Solutions content and pages arrive. Sectors come from the work
+// listing's industries; goals from what the service pages promise.
+export const solutionsMenu = {
+  categories: [
+    {
+      id: "by-sector",
+      title: "By Sector",
+      description: "Built around how your industry sells.",
+      icon: HiBuildingOffice2,
+      items: [
+        {
+          label: "Retail & Ecommerce",
+          description: "Fashion, pets, homeware and food",
+          href: "/solutions/by-sector/retail-ecommerce",
+          icon: HiShoppingBag,
+        },
+        {
+          label: "Travel & Hospitality",
+          description: "Villas, hotels and tour operators",
+          href: "/solutions/by-sector/travel-hospitality",
+          icon: HiGlobeAlt,
+        },
+        {
+          label: "Education",
+          description: "Schools, programmes and training",
+          href: "/solutions/by-sector/education",
+          icon: HiAcademicCap,
+        },
+        {
+          label: "Automotive",
+          description: "Converters, dealers and garages",
+          href: "/solutions/by-sector/automotive",
+          icon: HiTruck,
+        },
+        {
+          label: "Tech & B2B",
+          description: "Technical firms selling to enterprise",
+          href: "/solutions/by-sector/tech-b2b",
+          icon: HiBuildingLibrary,
+        },
+        {
+          label: "Agencies",
+          description: "White-label design and development",
+          href: "/solutions/by-sector/agencies",
+          icon: HiBriefcase,
+        },
+        {
+          label: "Startups & SaaS",
+          description: "Product sites and custom software",
+          href: "/solutions/by-sector/startups-saas",
+          icon: HiRocketLaunch,
+        },
+      ],
+    },
+    {
+      id: "by-goal",
+      title: "By Goal",
+      description: "Start from what you need to change.",
+      icon: HiFlag,
+      items: [
+        {
+          label: "More enquiries",
+          description: "Turn visitors into leads",
+          href: "/solutions/by-goal/more-enquiries",
+          icon: HiChatBubbleLeftRight,
+        },
+        {
+          label: "More online sales",
+          description: "Shops that convert better",
+          href: "/solutions/by-goal/more-online-sales",
+          icon: HiShoppingCart,
+        },
+        {
+          label: "Get found on Google",
+          description: "Search traffic that fits",
+          href: "/solutions/by-goal/get-found-on-google",
+          icon: HiMagnifyingGlass,
+        },
+        {
+          label: "Better ad returns",
+          description: "Spend less for each sale",
+          href: "/solutions/by-goal/better-ad-returns",
+          icon: HiMegaphone,
+        },
+        {
+          label: "A new website",
+          description: "Redesign or rebuild, done properly",
+          href: "/solutions/by-goal/new-website",
+          icon: HiArrowPathRoundedSquare,
+        },
+        {
+          label: "Less admin",
+          description: "Automate the repetitive work",
+          href: "/solutions/by-goal/less-admin",
+          icon: HiCpuChip,
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Not sure",
+    titleSecondLine: "where to start?",
+    description: "We'll look at your site and tell you what to fix first.",
     label: "book a 15-min call",
   },
 };

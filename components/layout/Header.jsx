@@ -15,8 +15,13 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Image from "next/image";
-import ServicesMegaMenu from "./ServicesMegaMenu";
-import { contactPhone, mainNavigation } from "@/config/navigation";
+import MegaMenu from "./MegaMenu";
+import {
+  contactPhone,
+  mainNavigation,
+  servicesMenu,
+  solutionsMenu,
+} from "@/config/navigation";
 import { useLenis } from "lenis/react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Link from "next/link";
@@ -33,6 +38,9 @@ const LIGHT_ROUTES = ["/about", "/partner-with-us"];
 
 const NAV_LINK_CLASSNAME =
   "text-[18px] font-normal tracking-[-0.02em] capitalize transition-opacity duration-300 group-hover/nav:opacity-40 hover:opacity-100! data-popup-open:opacity-100!";
+
+// Header links that open a mega menu instead of a plain list.
+const MEGA_MENUS = { "/services": servicesMenu, "/solutions": solutionsMenu };
 
 const MENU_POSITIONER_CLASSNAME = "z-1000";
 
@@ -146,10 +154,11 @@ const Header = () => {
           <nav className="max-xl:hidden">
             <ul className="group/nav flex items-center gap-[30px]">
               {mainNavigation.map((item) =>
-                item.href === "/services" ? (
+                MEGA_MENUS[item.href] ? (
                   <li key={item.href}>
-                    <ServicesMegaMenu
+                    <MegaMenu
                       label={item.label}
+                      menu={MEGA_MENUS[item.href]}
                       anchor={headerRef}
                       triggerClassName={`${NAV_LINK_CLASSNAME} ${textClassName}`}
                     />

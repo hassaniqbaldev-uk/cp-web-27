@@ -62,7 +62,7 @@ import { contactPhone } from "./navigation";
 import { RiFileEditFill } from "react-icons/ri";
 import { TbChartBarPopular, TbMessageStar } from "react-icons/tb";
 
-// Work cards on the home hero. Tycoon, Sunbox and Smokey Carter link to /work
+// Work cards on the home hero. Tycoon and Smokey Carter link to /work
 // until each has its own case study page.
 export const heroPopovers = [
   {
@@ -77,7 +77,7 @@ export const heroPopovers = [
   {
     id: "sunbox-campers",
     title: "Sunbox Campers",
-    href: "/work",
+    href: "/work/sunbox",
     image: "/images/home/sunbox-hero-popover.jpg",
     className: "left-[150px] top-[50px] max-xl:left-[27%] max-xl:top-[8.5%]",
     squareClassName: "size-[8px] bg-white",
@@ -5250,7 +5250,7 @@ export const customAppCaseStudies = [
     tags: ["WordPress"],
     title: "Campervan conversion website, with lead tracking into HubSpot",
     ctaLabel: "See the full project",
-    href: "/work",
+    href: "/work/sunbox",
   },
   {
     id: "biome",
@@ -7382,7 +7382,7 @@ export const workListingProjects = [
     title: "Campervan conversion website, with lead tracking into HubSpot",
     image: "/images/work/sunbox-work-card.jpg",
     imageAlt: "The Sunbox Campervan website on a laptop",
-    href: "/work",
+    href: "/work/sunbox",
     category: "website-design",
     industry: "Automotive",
     service: "Custom Development",
@@ -7897,4 +7897,145 @@ export const ivyDukeMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["casa-botanica", "teleqo-tech"],
+};
+
+export const sunboxHero = {
+  titleHighlight: "Hand-built campers,",
+  title: "now easy to compare.",
+  description:
+    "We designed and built Sunbox Campers' new WordPress site, with a page for every van they convert and every enquiry tracked into HubSpot, then kept growing it with content and Google Ads.",
+  ctaLabel: "Visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Sunbox Campers, family-run campervan converter, East Sussex",
+  services: [
+    "Website design & build",
+    "Van conversion pages",
+    "HubSpot lead tracking",
+    "Google Ads & content",
+  ],
+  platform: "WordPress, Elementor, HubSpot",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Sunbox Campers case study video",
+};
+
+export const sunboxProblem = {
+  title: "Beautiful vans, hard to compare",
+  description:
+    "Sunbox converts VWs, Kias, Fiats and electric vans, each with its own layouts and features. Buyers needed to compare options easily, and every enquiry had to reach the team’s CRM.",
+  problems: [
+    "Many van models and layouts to explain",
+    "Enquiries that had to land in HubSpot",
+    "A move from the old site without losing rankings",
+  ],
+  image: "/images/work/sunbox/problem-devices.png",
+  imageAlt: "Sunbox Campers homepage and Sunbox Pod page",
+};
+
+export const sunboxBrand = {
+  title: "Designed from",
+  titleHighlight: "the brand",
+  description:
+    "We built a design system in Figma from the Sunbox brand guide: deep navy, sunshine yellow, Jomolhari headings and Plus Jakarta Sans for the rest.",
+  image: "/images/work/sunbox/brand-system.png",
+  imageAlt:
+    "Sunbox Campers design system: sun logo, Jomolhari typeface, and the Teal Blue, Orange and Yellow colour palette",
+};
+
+export const sunboxPages = {
+  title: "Every van,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/sunbox/page-1.png",
+      imageAlt: "Sunbox Campers homepage",
+      height: 528,
+    },
+    {
+      id: "about",
+      image: "/images/work/sunbox/page-2.png",
+      imageAlt: "Sunbox Campers about us page",
+      height: 527,
+    },
+    {
+      id: "sales",
+      image: "/images/work/sunbox/page-3.png",
+      imageAlt: "Sunbox Campers ready-to-go vans for sale page",
+      height: 528,
+    },
+    {
+      id: "pod",
+      image: "/images/work/sunbox/page-4.png",
+      imageAlt: "Sunbox Pod page",
+      height: 528,
+    },
+    {
+      id: "van",
+      image: "/images/work/sunbox/page-5.png",
+      imageAlt: "Fiat E-Scudo LWB electric campervan for sale page",
+      height: 528,
+    },
+  ],
+};
+
+export const sunboxFeature = {
+  title: "Built to compare vans",
+  quote:
+    "Each conversion has its own page with layouts and features, so buyers can compare a VW ID. Buzz with a Kia PV5 before they enquire.",
+  name: "Name",
+  role: "Owner, Subbox Campers",
+  image: "/images/work/sunbox/feature-laptop.png",
+  imageAlt: "Sunbox Campers homepage on a laptop",
+};
+
+export const sunboxResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "hubspot",
+      value: "HubSpot",
+      label: "Every enquiry tracked into the CRM",
+    },
+    {
+      id: "google-ads",
+      value: "Google Ads",
+      label: "Live campaigns sending buyers to the van pages",
+    },
+    {
+      id: "monthly",
+      value: "Monthly",
+      label: "New guides, blogs and pages every month",
+    },
+  ],
+  image: "/images/work/sunbox/results.png",
+  imageAlt: "Sunbox Campers website on a laptop",
+  caption:
+    "Sunbox is on a monthly plan with us, covering site updates, content and Google Ads.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+};
+
+export const sunboxCta = {
+  title: "Selling something",
+  titleHighlight: "hand-built?",
+  description:
+    "We'll build a site that shows the craft and makes it easy to enquire.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: "/contact",
+  image: "/images/work/sunbox/cta-laptop.png",
+  imageAlt: "A laptop showing the Sunbox Campers website, resting on a tyre",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const sunboxMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["ivy-duke-dog-beds", "teleqo-tech"],
 };

@@ -40,14 +40,19 @@ const TeleqoTechResults = () => {
             </div>
 
             <div className="flex w-[634px] shrink-0 flex-col items-center max-xl:w-full">
-              <div className="relative h-[445px] w-full overflow-hidden rounded-[20px] bg-[#d9d9d9] max-xl:aspect-[634/445] max-xl:h-auto">
+              {/* The image carries its own rounded card and T emblem; the
+                  laptop hangs 26.5px past the card's left edge, as in Figma. */}
+              <div
+                className={`relative h-[445px] w-full rounded-[20px] max-xl:aspect-[634/445] max-xl:h-auto ${image ? "" : "overflow-hidden bg-[#d9d9d9]"}`}
+              >
                 {image && (
                   <Image
                     src={image}
                     alt={imageAlt}
-                    fill
-                    sizes="(max-width: 1279px) 100vw, 634px"
-                    className="object-cover"
+                    width={1322}
+                    height={891}
+                    sizes="(max-width: 1279px) 100vw, 661px"
+                    className="absolute top-0 left-[-4.18%] h-full w-[104.18%] max-w-none"
                   />
                 )}
               </div>
@@ -65,14 +70,6 @@ const TeleqoTechResults = () => {
                 </Button>
               </div>
             </div>
-
-            <Image
-              src="/images/work/teleqo-tech/t-emblem-2x.png"
-              alt=""
-              width={106.29}
-              height={124.707}
-              className="pointer-events-none absolute top-[16.46px] right-[15.03px] h-[124.707px] w-[106.29px] max-w-none max-xl:hidden"
-            />
           </div>
         </div>
       </div>

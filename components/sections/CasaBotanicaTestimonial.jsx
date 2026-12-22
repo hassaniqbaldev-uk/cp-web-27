@@ -57,14 +57,23 @@ const CasaBotanicaTestimonial = () => {
               </blockquote>
 
               <figcaption className="mt-[29px] flex items-center gap-[23px]">
-                <div className="relative size-[58px] shrink-0 overflow-hidden rounded-full bg-[#d9d9d9]">
-                  {avatar && (
+                {/* No photo yet: the Casa Botanica logo on dark teal, as in Figma. */}
+                <div className="relative flex size-[58px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-[#022B32]">
+                  {avatar ? (
                     <Image
                       src={avatar}
                       alt={name}
                       fill
                       sizes="58px"
                       className="object-cover"
+                    />
+                  ) : (
+                    <Image
+                      src="/images/work/casa-botanica/logo-icon.svg"
+                      alt=""
+                      width={39}
+                      height={40}
+                      className="h-[29px] w-auto"
                     />
                   )}
                 </div>

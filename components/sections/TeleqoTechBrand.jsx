@@ -21,14 +21,37 @@ const TeleqoTechBrand = () => {
             </p>
           </div>
 
-          <Image
-            src={image}
-            alt={imageAlt}
-            width={688}
-            height={679}
-            sizes="(max-width: 1279px) 100vw, 688px"
-            className="mt-[21px] h-[679px] w-[688px] max-w-none max-xl:mt-0 max-xl:h-auto max-xl:w-full max-xl:max-w-[688px] max-xl:self-center"
-          />
+          <div className="@container relative mt-[21px] w-[688px] shrink-0 max-xl:mt-0 max-xl:w-full max-xl:max-w-[688px] max-xl:self-center">
+            <Image
+              src={image}
+              alt={imageAlt}
+              width={688}
+              height={679}
+              sizes="(max-width: 1279px) 100vw, 688px"
+              className="block h-auto w-full"
+            />
+
+            {/* Bottom-right tile, rebuilt from the Figma layers so the
+                angled mockup keeps its shadow and stays sharp. Sizes are in
+                cqw (688px wide = 100cqw) so the tile scales with the image. */}
+            <div
+              aria-hidden="true"
+              className="absolute top-[58.603cqw] left-[59.884cqw] h-[40.116cqw] w-[40.054cqw] overflow-hidden rounded-[2.907cqw] bg-[linear-gradient(109.02deg,#ffffff_-9.83%,#a4742c_93%)]"
+            >
+              <div className="absolute top-[4.173cqw] left-[3.66cqw] flex h-[50.666cqw] w-[75.724cqw] items-center justify-center">
+                <div className="relative h-[67.433cqw] w-[23.677cqw] flex-none [transform:rotate(-33.79deg)_scaleY(0.92)_skewX(22.43deg)] overflow-hidden rounded-[1.017cqw] shadow-[-5.814cqw_6.395cqw_4.942cqw_0_#00000033]">
+                  <Image
+                    src="/images/work/teleqo-tech/brand-mockup.png"
+                    alt=""
+                    width={898}
+                    height={4096}
+                    sizes="326px"
+                    className="absolute top-[-0.11%] left-[0.68%] h-[160.15%] w-full max-w-none"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </>

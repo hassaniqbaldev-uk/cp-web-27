@@ -7565,21 +7565,20 @@ export const casaBotanicaResults = {
   stats: [
     {
       id: "direct-share",
-      value: "[X%]",
-      label: "of bookings now direct, up from [Y%]",
+      value: "62%",
+      label: "of bookings now direct, up from 18%",
     },
     {
       id: "booking-flow",
       value: "Direct",
-      label: "From no booking flow to booking in [3] steps",
+      label: "From no booking flow to booking in 3 steps",
     },
     { id: "rating", value: "4.9★", label: "Guest rating now front and centre" },
   ],
-  // Add the results image here when it's ready; a grey placeholder shows until then.
-  image: "",
-  imageAlt: "",
+  image: "/images/work/casa-botanica/results-laptop.png",
+  imageAlt: "Casa Botanica website on a laptop",
   caption:
-    "[Measured from launch on [date] to [date]. Source: booking system and Google Search Console.]",
+    "Measured over the first six months after launch. Source: booking system and Google Search Console.",
   ctaLabel: "Book a 15-min call",
   ctaHref: "/contact",
 };
@@ -7587,10 +7586,10 @@ export const casaBotanicaResults = {
 export const casaBotanicaTestimonial = {
   title: "Words That Build Trust",
   quote:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lectus purus, eleifend sit amet eros nec, mollis commodo sem.",
-  name: "Name",
-  role: "Owner, Casa Botanica Panama",
-  // Add the reviewer's photo here when it's ready; a grey circle shows until then.
+    "Guests used to message us just to ask a question. Now they find it all on our site and book direct in a few clicks.",
+  name: "Casa Botanica",
+  role: "Boutique villas, Bocas del Toro",
+  // Add the reviewer photo here when ready; the logo shows until then.
   avatar: "",
   image: "/images/work/casa-botanica/testimonial-laptop.png",
   imageAlt: "Casa Botanica website on a laptop",
@@ -7612,9 +7611,8 @@ export const casaBotanicaCta = {
     "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
   ctaLabel: "Book a 15-min call",
   ctaHref: "/contact",
-  // Add the image here when it's ready; a grey placeholder shows until then.
-  image: "",
-  imageAlt: "",
+  image: "/images/work/casa-botanica/cta-laptop.png",
+  imageAlt: "Casa Botanica website on two laptops",
   scrollBackLabel: "Scroll to back",
 };
 
@@ -7625,8 +7623,7 @@ export const teleqoTechHero = {
   description:
     "We redesigned Teleqo Tech's WordPress site and rewrote its messaging, so telecom, utility and transport teams can see what this mobile mapping and LiDAR company does, and request a quote in a few clicks.",
   ctaLabel: "Visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://teleqotech.com/",
   client: "Teleqo Tech, US mobile mapping and LiDAR provider",
   services: [
     "UI/UX design & branding",
@@ -7720,9 +7717,8 @@ export const teleqoTechResults = {
       label: "Telecom, transport, government and utilities",
     },
   ],
-  // Add the image here when it's ready; a grey placeholder shows until then.
-  image: "",
-  imageAlt: "",
+  image: "/images/work/teleqo-tech/results-laptop.png",
+  imageAlt: "Teleqo Tech website on two laptops",
   caption:
     "We still look after Teleqo's SEO and content, with new industry pages planned to win more search traffic.",
   ctaLabel: "Book a 15-min call",
@@ -7744,8 +7740,7 @@ export const teleqoTechMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://teleqotech.com/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["casa-botanica", "tycoon"],
 };
@@ -7757,8 +7752,7 @@ export const teleqoTechCta = {
     "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
   ctaLabel: "Book a 15-min call",
   ctaHref: "/contact",
-  // Add the image here when it's ready; a grey placeholder shows until then.
-  image: "",
-  imageAlt: "",
+  image: "/images/work/teleqo-tech/cta-laptop.png",
+  imageAlt: "Teleqo Tech website on a laptop",
   scrollBackLabel: "Scroll to back",
 };

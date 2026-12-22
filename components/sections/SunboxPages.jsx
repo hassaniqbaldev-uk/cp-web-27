@@ -12,7 +12,10 @@ const SunboxPages = () => {
       >
         <div className="relative flex h-[720px] w-[1203px] shrink-0 flex-col items-center max-xl:h-auto max-xl:w-full">
           <h2 className="mt-[16px] text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] whitespace-nowrap text-white max-xl:mt-0 max-xl:text-center max-xl:text-balance max-xl:whitespace-normal max-sm:text-[36px] max-sm:leading-[38px]">
-            {title} <span className="text-[#70B4C4]">{titleHighlight}</span>
+            {title}{" "}
+            <span className="text-[#70B4C4] max-xl:whitespace-nowrap">
+              {titleHighlight}
+            </span>
           </h2>
 
           <div className="relative mt-[44px] h-[575px] w-full overflow-hidden rounded-[20px] max-sm:mt-[30px] max-sm:h-[440px]">

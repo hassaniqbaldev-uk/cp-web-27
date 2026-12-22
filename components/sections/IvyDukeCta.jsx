@@ -22,6 +22,16 @@ const IvyDukeCta = () => {
         className="flex h-full shrink-0 items-center pt-[93px] pb-[22px] max-xl:h-auto max-xl:w-full max-xl:px-[40px] max-xl:py-0 max-sm:px-[20px]"
       >
         <div className="relative h-[720px] w-[1203px] shrink-0 max-xl:flex max-xl:h-auto max-xl:w-full max-xl:flex-col">
+          {/* The hero's glow, mirrored and pinned to the screen's bottom-right
+              corner so it never stops in a hard line on wider or taller screens. */}
+          <Image
+            src="/images/work/ivy-duke/hero-glow.png"
+            alt=""
+            width={1440}
+            height={980}
+            className="pointer-events-none absolute right-[calc((1203px-100vw/var(--panels-zoom,1))/2)] bottom-[calc(-93.62px-(100lvh/var(--panels-zoom,1)-980px)/2)] h-[980px] w-auto max-w-none -scale-x-100 max-xl:hidden"
+          />
+
           <div className="relative z-10 w-[520px] pt-[20px] max-xl:w-full max-xl:pt-0 max-xl:text-center">
             <h2 className="text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]">
               {title} <span className="text-[#C5CC9E]">{titleHighlight}</span>

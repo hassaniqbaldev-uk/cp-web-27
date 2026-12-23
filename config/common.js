@@ -8038,3 +8038,127 @@ export const sunboxMoreWork = {
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["ivy-duke-dog-beds", "teleqo-tech"],
 };
+
+// Industries listing: one card per sector. The sector pages don't exist yet.
+export const industriesSectors = [
+  {
+    id: "recruitment-staffing",
+    icon: "/images/common/stat-icons/team.svg",
+    title: "Recruitment & Staffing",
+    description:
+      "Sites that win clients and candidates, with jobs, CV upload and compliance up front.",
+    recentWork: "Amnis Recruitment",
+    href: "/industries/recruitment-staffing",
+  },
+  {
+    id: "ecommerce-retail",
+    icon: "/images/common/stat-icons/cart.svg",
+    title: "Ecommerce & Retail",
+    description: "Shopify and WooCommerce shops that turn browsers into buyers.",
+    recentWork: "The Smokey Carter, Fultons",
+    href: "/industries/ecommerce-retail",
+  },
+  {
+    id: "trades-home-services",
+    icon: "/images/common/stat-icons/gear.svg",
+    title: "Trades & Home Services",
+    description: "Sites that get the phone ringing and quotes booked in.",
+    recentWork: "Hug Boilers, PMB Landscapes",
+    href: "/industries/trades-home-services",
+  },
+  {
+    id: "health-wellbeing",
+    icon: "/images/common/stat-icons/heart.svg",
+    title: "Health & Wellbeing",
+    description: "Calm, trustworthy sites that make booking easy.",
+    recentWork: "The Infusion Room, Al-Madina Hijama",
+    href: "/industries/health-wellbeing",
+  },
+  {
+    id: "consultants-professional-services",
+    icon: "/images/common/stat-icons/shield.svg",
+    title: "Consultants & Professional Services",
+    description: "Clear, compliant sites for firms that run on trust.",
+    recentWork: "Clark Mortgages, Robert James",
+    href: "/industries/consultants-professional-services",
+  },
+  {
+    id: "tech-b2b",
+    icon: "/images/common/stat-icons/chip.svg",
+    title: "Tech & B2B",
+    description: "Explain complex products simply and bring in better leads.",
+    recentWork: "Asula, Teleqo Tech",
+    href: "/industries/tech-b2b",
+  },
+  {
+    id: "charities-non-profits",
+    icon: "/images/common/stat-icons/care.svg",
+    title: "Charities & Non-profits",
+    description: "Accessible sites that grow sign-ups, donations and support.",
+    recentWork: "Peter Jones Foundation, Crescent Radio",
+    href: "/industries/charities-non-profits",
+  },
+  {
+    id: "travel-hospitality",
+    icon: "/images/common/stat-icons/suitcase.svg",
+    title: "Travel & Hospitality",
+    description: "More direct bookings and less reliance on booking sites.",
+    recentWork: "Casa Botanica, Sunbox Campers",
+    href: "/industries/travel-hospitality",
+  },
+  {
+    id: "driving-schools",
+    icon: "/images/common/stat-icons/car.svg",
+    title: "Driving Schools",
+    description: "Local pages and price checks that fill the diary.",
+    recentWork: "Drive UK, Drivaz",
+    href: "/industries/driving-schools",
+  },
+];
+
+// Industries listing FAQs. The project, existing-site and support answers are
+// the home page's.
+export const industriesFaqs = [
+  {
+    id: "my-industry",
+    question: "Have you worked in my industry before?",
+    // Placeholder: answer to come.
+    answer: "[Answer to come]",
+  },
+  {
+    id: "sector-work",
+    question: "Can I see work from my sector?",
+    // Placeholder: answer to come.
+    answer: "[Answer to come]",
+  },
+  {
+    id: "regulated-sectors",
+    question: "Do you understand rules in regulated sectors?",
+    // Placeholder: answer to come.
+    answer: "[Answer to come]",
+  },
+  {
+    id: "start",
+    question: "How do you start a new project?",
+    answer:
+      "With a discovery session covering your goals, audience and competitors, which becomes the brief everything else works to.",
+  },
+  {
+    id: "existing",
+    question: "Can you improve an existing website?",
+    answer:
+      "Yes. We audit what you have, then improve it in place where that is the better value, and rebuild only where it is not.",
+  },
+  {
+    id: "support",
+    question: "Do you offer ongoing support?",
+    answer:
+      "Yes. Hosting, maintenance, SEO and optimisation continue after launch for as long as you need them.",
+  },
+  {
+    id: "outside-uk",
+    question: "Do you work with businesses outside the UK?",
+    // Placeholder: answer to come.
+    answer: "[Answer to come]",
+  },
+];

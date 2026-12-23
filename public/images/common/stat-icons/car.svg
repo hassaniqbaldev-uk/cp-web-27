@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="car">
+<path id="Vector" d="M19.5 8H40.5C42.6 8 44.47 9.32 45.17 11.3L50 25H10L14.83 11.3C15.53 9.32 17.4 8 19.5 8Z" fill="white" fill-opacity="0.4"/>
+<path id="Vector_2" fill-rule="evenodd" clip-rule="evenodd" d="M10 24H50C53.31 24 56 26.69 56 30V42C56 44.21 54.21 46 52 46V52C52 53.66 50.66 55 49 55H45C43.34 55 42 53.66 42 52V46H18V52C18 53.66 16.66 55 15 55H11C9.34 55 8 53.66 8 52V46C5.79 46 4 44.21 4 42V30C4 26.69 6.69 24 10 24ZM14 31C11.79 31 10 32.79 10 35C10 37.21 11.79 39 14 39C16.21 39 18 37.21 18 35C18 32.79 16.21 31 14 31ZM46 31C43.79 31 42 32.79 42 35C42 37.21 43.79 39 46 39C48.21 39 50 37.21 50 35C50 32.79 48.21 31 46 31ZM24 33C22.9 33 22 33.9 22 35C22 36.1 22.9 37 24 37H36C37.1 37 38 36.1 38 35C38 33.9 37.1 33 36 33H24Z" fill="white"/>
+</g>
+</svg>

@@ -18,14 +18,29 @@ const clientFilm = {
   role: "Little Astro, Founder",
 };
 
-const Testimonials = () => {
+const defaultBannerText = (
+  <>
+    Launched isn&apos;t finished. Care from £300 a month,{" "}
+    <br className="max-xl:hidden" />
+    Grow from £750 a month. Rolling, no lock-in.
+  </>
+);
+
+// The blue banner under the reviews takes its text and button from props, so
+// other pages can reuse the section; the defaults are the home page's.
+const Testimonials = ({
+  id = "testimonials",
+  bannerText = defaultBannerText,
+  bannerCtaLabel = "See the plans",
+  bannerHref = "/services",
+}) => {
   const videoRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
     <>
       <Section
-        id="testimonials"
+        id={id}
         className="relative overflow-hidden py-[120px] max-sm:py-[80px]"
       >
         <Image
@@ -226,18 +241,16 @@ const Testimonials = () => {
               />
 
               <p className="text-[35px] leading-[41px] font-extrabold tracking-[-0.07em] text-white max-xl:text-balance max-sm:text-[24px] max-sm:leading-[30px]">
-                Launched isn&apos;t finished. Care from £300 a month,{" "}
-                <br className="max-xl:hidden" />
-                Grow from £750 a month. Rolling, no lock-in.
+                {bannerText}
               </p>
             </div>
 
             <div className="flex shrink-0">
               <Button
-                href="/services"
+                href={bannerHref}
                 className="rounded-[60px] bg-white px-[20px] py-[10px] text-[16px] font-extrabold tracking-[-0.02em] text-black uppercase"
               >
-                See the plans
+                {bannerCtaLabel}
               </Button>
             </div>
           </div>

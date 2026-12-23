@@ -23,8 +23,9 @@ const CLOSE_SCROLL = 10;
 
 // A desktop header link that opens a large panel: groups on the left, the
 // active group's pages on the right, and a booking box underneath. Used for
-// Services and Solutions; `menu` is their config from config/navigation.js.
-const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
+// Services and Industries; `menu` is their config from config/navigation.js.
+// The label links to `href` and the panel opens on hover.
+const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
   const { categories, cta } = menu;
   const [open, setOpen] = useState(false);
   const [activeId, setActiveId] = useState(categories[0].id);
@@ -32,6 +33,7 @@ const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
 
   const labelRef = useRef(null);
   const popupRef = useRef(null);
+  const clickedRef = useRef(false);
 
   const active = categories.find(({ id }) => id === activeId);
 
@@ -78,7 +80,13 @@ const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
   return (
     <Popover
       open={open}
-      onOpenChange={(nextOpen) => {
+      onOpenChange={(nextOpen, { reason }) => {
+        // After a click the pointer is still on the label while the new page
+        // loads; don't let that count as a fresh hover.
+        if (nextOpen && reason === "trigger-hover" && clickedRef.current) {
+          return;
+        }
+
         setOpen(nextOpen);
 
         // Start from the first group each time the panel opens.
@@ -86,6 +94,21 @@ const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
       }}
     >
       <PopoverTrigger
+        openOnHover
+        delay={100}
+        closeDelay={150}
+        nativeButton={false}
+        render={<Link href={href} />}
+        // Clicking follows the link; skip Base UI's toggle so the panel closes
+        // instead of staying pinned open.
+        onClick={(event) => {
+          event.preventBaseUIHandler();
+          clickedRef.current = true;
+          close();
+        }}
+        onPointerLeave={() => {
+          clickedRef.current = false;
+        }}
         className={`inline-flex cursor-pointer items-center gap-[10px] ${triggerClassName}`}
       >
         <span ref={labelRef}>{label}</span>

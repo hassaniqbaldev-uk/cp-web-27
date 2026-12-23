@@ -59,7 +59,7 @@ export const mainNavigation = [
   },
   {
     label: "Industries",
-    href: "/solutions",
+    href: "/industries",
     children: [
       { label: "Industry One", href: "/solutions/solution-one" },
       { label: "Industry Two", href: "/solutions/solution-two" },

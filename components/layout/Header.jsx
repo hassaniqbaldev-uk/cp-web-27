@@ -46,7 +46,7 @@ const NAV_LINK_CLASSNAME =
   "text-[18px] font-normal tracking-[-0.02em] capitalize transition-opacity duration-300 group-hover/nav:opacity-40 hover:opacity-100! data-popup-open:opacity-100!";
 
 // Header links that open a mega menu instead of a plain list.
-const MEGA_MENUS = { "/services": servicesMenu, "/solutions": solutionsMenu };
+const MEGA_MENUS = { "/services": servicesMenu, "/industries": solutionsMenu };
 
 const MENU_POSITIONER_CLASSNAME = "z-1000";
 
@@ -191,6 +191,7 @@ const Header = () => {
                   <li key={item.href}>
                     <MegaMenu
                       label={item.label}
+                      href={item.href}
                       menu={MEGA_MENUS[item.href]}
                       anchor={headerRef}
                       triggerClassName={`${NAV_LINK_CLASSNAME} ${textClassName}`}
@@ -350,12 +351,22 @@ const Header = () => {
                     value={item.href}
                     className="border-b border-white/10"
                   >
-                    <AccordionTrigger
-                      className="py-[20px] text-[24px] font-bold tracking-[-0.02em]"
-                      indicatorClassName="text-white/70 [&_svg]:size-[20px]"
-                    >
-                      {item.label}
-                    </AccordionTrigger>
+                    {/* The label goes to the page; the icon opens its links. */}
+                    <div className="flex items-center">
+                      <Link
+                        href={item.href}
+                        onClick={close}
+                        className="flex-1 py-[20px] text-[24px] font-bold tracking-[-0.02em]"
+                      >
+                        {item.label}
+                      </Link>
+
+                      <AccordionTrigger
+                        aria-label={`Show ${item.label} links`}
+                        className="py-[20px] pl-[24px]"
+                        indicatorClassName="text-white/70 [&_svg]:size-[20px]"
+                      />
+                    </div>
 
                     <AccordionContent className="flex flex-col pb-[16px]">
                       {item.children.map((child) => (

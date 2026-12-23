@@ -75,6 +75,13 @@ const Header = () => {
       // Stays put while a mega menu is open, since it hangs off the header.
       const delta = y - lastY;
 
+      // A locked section (e.g. Process holding the page while its steps
+      // scroll) nudges the page back; that isn't the user scrolling up.
+      if (document.documentElement.classList.contains("lenis-stopped")) {
+        lastY = y;
+        return;
+      }
+
       if (Math.abs(delta) < HIDE_DELTA) return;
 
       const menuOpen = headerRef.current?.querySelector("[data-popup-open]");

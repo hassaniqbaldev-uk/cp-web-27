@@ -4,7 +4,8 @@ import { processSteps } from "@/config/common";
 
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { useRef } from "react";
+import { useLenis } from "lenis/react";
+import { useEffect, useRef } from "react";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
@@ -61,8 +62,195 @@ const DOT_SHARE = 0.15;
 
 const SCRUB = 0.4;
 
+// Smallest gap kept above and below the panel while the steps are locked.
+const LOCK_GAP = 20;
+
+// How long the steps glide after each wheel tick or finger lift.
+const STEP_GLIDE = 0.6;
+
+// How far a swipe carries on after the finger lifts (ms of its speed).
+const SWIPE_CARRY = 250;
+
 const Process = () => {
   const scrollRef = useRef(null);
+  const lenis = useLenis();
+
+  // When the page scrolls onto the panel, it holds there and the wheel or
+  // swipe moves the steps instead. Once the last (or first) step is reached
+  // the page carries on. No pinning, so the layout is untouched. Where the
+  // whole panel doesn't fit the screen (tablet, phone) the page holds on the
+  // steps box instead.
+  useEffect(() => {
+    const node = scrollRef.current;
+    // The grey panel: steps box -> its relative wrapper -> Container.
+    const panel = node?.parentElement?.parentElement;
+
+    if (!node || !panel || !lenis) return;
+
+    let locked = false;
+    let target = node.scrollTop;
+    // window.scrollY, not lenis.scroll: Lenis lags behind native touch
+    // scrolling, and the box is measured against the real position.
+    let lastScroll = window.scrollY;
+    let lockedY = 0;
+    let glide;
+    let touch = null;
+
+    const maxScroll = () => node.scrollHeight - node.clientHeight;
+
+    const fits = (element) =>
+      element.offsetHeight + LOCK_GAP * 2 <= window.innerHeight;
+
+    // What gets centred in the screen while locked: the panel if it fits,
+    // otherwise just the steps box. Null when even the box is too tall.
+    const frame = () => (fits(panel) ? panel : fits(node) ? node : null);
+
+    const lockY = (element) =>
+      element.getBoundingClientRect().top +
+      window.scrollY -
+      (window.innerHeight - element.offsetHeight) / 2;
+
+    const stepsLeft = (direction) =>
+      direction > 0 ? target < maxScroll() - 1 : target > 1;
+
+    const moveSteps = (delta, duration = STEP_GLIDE) => {
+      target = gsap.utils.clamp(0, maxScroll(), target + delta);
+      glide?.kill();
+      glide = gsap.to(node, {
+        scrollTop: target,
+        duration,
+        ease: "power3.out",
+      });
+    };
+
+    const unlock = () => {
+      locked = false;
+      lenis.start();
+    };
+
+    const onPageScroll = () => {
+      const scroll = window.scrollY;
+      const previous = lastScroll;
+      lastScroll = scroll;
+
+      const element = frame();
+
+      if (locked || !element) return;
+
+      const direction = Math.sign(scroll - previous);
+      const y = lockY(element);
+      const crossed =
+        direction > 0
+          ? previous < y && scroll >= y
+          : previous > y && scroll <= y;
+
+      target = node.scrollTop;
+
+      if (!crossed || !stepsLeft(direction)) return;
+
+      locked = true;
+      lockedY = y;
+      lenis.scrollTo(y, { immediate: true, force: true });
+      lastScroll = y;
+      lenis.stop();
+    };
+
+    // Phones keep a swipe's momentum going natively; hold the page in place.
+    const onNativeScroll = () => {
+      if (locked && Math.abs(window.scrollY - lockedY) > 1) {
+        window.scrollTo(0, lockedY);
+      }
+    };
+
+    const onWheel = (event) => {
+      if (!locked) return;
+
+      const delta = event.deltaY * (event.deltaMode === 1 ? 16 : 1);
+      const direction = Math.sign(delta);
+
+      if (!direction) return;
+
+      // Last step reached: hand the wheel back so the page moves on.
+      if (!stepsLeft(direction)) {
+        unlock();
+        return;
+      }
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      moveSteps(delta);
+    };
+
+    const onTouchStart = (event) => {
+      touch = { y: event.touches[0].clientY, time: event.timeStamp, speed: 0 };
+    };
+
+    const onTouchMove = (event) => {
+      if (!locked || !touch) return;
+
+      const y = event.touches[0].clientY;
+      const delta = touch.y - y;
+      const direction = Math.sign(delta);
+
+      if (!direction) return;
+
+      // Last step reached: let the next swipe move the page on.
+      if (!stepsLeft(direction)) {
+        unlock();
+        touch = null;
+        return;
+      }
+
+      event.preventDefault();
+
+      touch.speed = delta / Math.max(1, event.timeStamp - touch.time);
+      touch.y = y;
+      touch.time = event.timeStamp;
+
+      moveSteps(delta, 0.1);
+    };
+
+    // Let a flick carry the steps on a little, like a native scroll.
+    const onTouchEnd = () => {
+      if (locked && touch?.speed) moveSteps(touch.speed * SWIPE_CARRY);
+
+      touch = null;
+    };
+
+    const unsubscribe = lenis.on("scroll", onPageScroll);
+
+    // Native touch scrolling doesn't always reach Lenis, so listen directly.
+    const onScroll = () => {
+      onNativeScroll();
+      onPageScroll();
+    };
+
+    // Capture phase, so it runs before Lenis' own wheel handler.
+    window.addEventListener("wheel", onWheel, {
+      capture: true,
+      passive: false,
+    });
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchmove", onTouchMove, {
+      capture: true,
+      passive: false,
+    });
+    window.addEventListener("touchend", onTouchEnd, { passive: true });
+
+    return () => {
+      unsubscribe();
+      window.removeEventListener("wheel", onWheel, { capture: true });
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchmove", onTouchMove, { capture: true });
+      window.removeEventListener("touchend", onTouchEnd);
+      glide?.kill();
+      if (locked) unlock();
+    };
+  }, [lenis]);
 
   useGSAP(
     () => {

@@ -29,7 +29,7 @@ const WorkCard = ({ image, imageAlt, tag, title, ctaLabel, href }) => (
       </span>
     </div>
 
-    <div className="flex items-center justify-between gap-[20px] pt-[20px] max-xl:flex-col max-xl:items-start max-xl:gap-[14px] max-sm:pt-[16px]">
+    <div className="flex items-center justify-between gap-[20px] pt-[20px] max-xl:flex-col max-xl:items-center max-xl:gap-[14px] max-xl:text-center max-sm:pt-[16px]">
       <h3 className="max-w-[360px] text-[25px] leading-[31px] font-bold tracking-[-0.05em] text-black max-sm:text-[20px] max-sm:leading-[26px]">
         {title}
       </h3>

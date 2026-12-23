@@ -3,8 +3,47 @@ import { ChevronRight } from "lucide-react";
 import Image from "next/image";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
+import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+
+const MetricCard = ({
+  label,
+  labelClassName,
+  value,
+  valueClassName,
+  description,
+  className = "",
+}) => (
+  <div
+    className={`bg-text-body flex h-full flex-col rounded-[20px] p-[30px] max-sm:p-[20px] ${className}`}
+  >
+    <div className="flex items-center justify-between gap-[20px]">
+      <span
+        className={`rounded-[60px] px-[20px] py-[8px] text-[16px] font-bold tracking-[-0.02em] text-white uppercase max-sm:px-[16px] max-sm:text-[14px] ${labelClassName}`}
+      >
+        {label}
+      </span>
+
+      <span
+        className={`text-[45px] font-bold tracking-[-0.07em] max-sm:text-[36px] ${valueClassName}`}
+      >
+        {value}
+      </span>
+    </div>
+
+    <p className="mt-[30px] text-[16px] leading-[22px] tracking-[-0.02em] text-white max-sm:mt-[20px]">
+      {description}
+    </p>
+  </div>
+);
+
+// Arrow between two metric cards.
+const MetricArrow = () => (
+  <span className="bg-text-body relative left-[-1px] flex h-[40px] w-[25px] shrink-0 items-center [clip-path:polygon(0_0,100%_50%,0_100%)]">
+    <ChevronRight size={14} strokeWidth={3} className="text-white" />
+  </span>
+);
 
 // Home page Ivy & Duke case study. Other pages can swap the background, the
 // image on the right and the stats (icon: an image path or an icon component).
@@ -72,46 +111,40 @@ const CaseStudy = ({
           {media}
         </div>
 
-        <ul className="my-[50px] flex items-stretch max-xl:flex-col max-sm:my-[40px]">
-          {caseStudyMetrics.map(
-            (
-              { id, label, labelClassName, value, valueClassName, description },
-              index,
-            ) => (
-              <li key={id} className="flex flex-1 items-center max-xl:flex-col">
-                <div className="bg-text-body flex h-full w-full flex-col rounded-[20px] p-[30px] max-sm:p-[20px]">
-                  <div className="flex items-center justify-between gap-[20px]">
-                    <span
-                      className={`rounded-[60px] px-[20px] py-[8px] text-[16px] font-bold tracking-[-0.02em] text-white uppercase max-sm:px-[16px] max-sm:text-[14px] ${labelClassName}`}
-                    >
-                      {label}
-                    </span>
+        <ul className="my-[50px] flex items-stretch max-xl:hidden">
+          {caseStudyMetrics.map(({ id, ...metric }, index) => (
+            <li key={id} className="flex flex-1 items-center">
+              <MetricCard {...metric} className="w-full" />
 
-                    <span
-                      className={`text-[45px] font-bold tracking-[-0.07em] max-sm:text-[36px] ${valueClassName}`}
-                    >
-                      {value}
-                    </span>
-                  </div>
-
-                  <p className="mt-[30px] text-[16px] leading-[22px] tracking-[-0.02em] text-white max-sm:mt-[20px]">
-                    {description}
-                  </p>
-                </div>
-
-                {index < caseStudyMetrics.length - 1 && (
-                  <span className="bg-text-body relative left-[-1px] flex h-[40px] w-[25px] shrink-0 items-center [clip-path:polygon(0_0,100%_50%,0_100%)] max-xl:left-0 max-xl:-my-[8px] max-xl:rotate-90">
-                    <ChevronRight
-                      size={14}
-                      strokeWidth={3}
-                      className="text-white"
-                    />
-                  </span>
-                )}
-              </li>
-            ),
-          )}
+              {index < caseStudyMetrics.length - 1 && <MetricArrow />}
+            </li>
+          ))}
         </ul>
+
+        {/* Tablets and phones: the cards run in a drag marquee, edge to edge,
+            still joined by arrows. The last card gets an arrow-wide gap so the
+            loop keeps the same spacing. */}
+        <DragMarquee
+          pauseOnHover
+          className="my-[50px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:my-[40px]"
+          trackClassName="flex w-max items-stretch"
+          slideClassName="flex shrink-0 items-center"
+        >
+          {caseStudyMetrics.map(({ id, ...metric }, index) => (
+            <div key={id} className="flex h-full items-center">
+              <MetricCard
+                {...metric}
+                className="w-[340px] select-none max-sm:w-[280px]"
+              />
+
+              {index < caseStudyMetrics.length - 1 ? (
+                <MetricArrow />
+              ) : (
+                <span className="w-[24px] shrink-0" />
+              )}
+            </div>
+          ))}
+        </DragMarquee>
 
         <ul className="flex items-center justify-between gap-[40px] max-lg:flex-col max-lg:items-start max-lg:gap-[24px]">
           {stats.map(

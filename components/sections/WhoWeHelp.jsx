@@ -56,7 +56,7 @@ const WhoWeHelp = () => {
             }) => (
               <div
                 key={id}
-                className={`bg-text-body flex h-[380px] w-[380px] flex-col justify-between rounded-[20px] p-[45px] transition duration-300 max-sm:h-[300px] max-sm:w-[280px] max-sm:p-[24px] ${hoverClassName}`}
+                className={`bg-text-body flex h-[380px] w-[380px] flex-col justify-between rounded-[20px] p-[45px] transition duration-300 max-sm:h-full max-sm:w-[280px] max-sm:justify-start max-sm:p-[24px] ${hoverClassName}`}
               >
                 <Image
                   src={icon}
@@ -67,7 +67,7 @@ const WhoWeHelp = () => {
                   className="shrink-0 max-sm:h-[46px] max-sm:w-auto max-sm:self-start"
                 />
 
-                <div className="flex flex-col items-start">
+                <div className="flex flex-col items-start max-sm:mt-[30px]">
                   <h3 className="text-[35px] font-bold tracking-[-0.07em] text-white max-sm:text-[26px] max-sm:leading-[30px]">
                     {title}
                   </h3>

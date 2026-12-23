@@ -4,8 +4,23 @@ import Image from "next/image";
 import Link from "next/link";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
+import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+
+const ItemCard = ({ title, description, className = "" }) => (
+  <div
+    className={`border-grey flex flex-col rounded-[20px] border p-[30px] max-sm:p-[24px] ${className}`}
+  >
+    <h3 className="text-[22px] font-bold tracking-[-0.02em] text-black">
+      {title}
+    </h3>
+
+    <p className="text-text-body mt-[20px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:mt-[12px]">
+      {description}
+    </p>
+  </div>
+);
 
 const HowWeWork = () => {
   return (
@@ -28,23 +43,34 @@ const HowWeWork = () => {
             </div>
           </div>
 
-          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-xl:grid-cols-2 max-sm:mt-[30px] max-sm:grid-cols-1">
+          {/* Tablets and phones: the cards run in a drag marquee, edge to edge. */}
+          <DragMarquee
+            pauseOnHover
+            className="mt-[60px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[30px]"
+            trackClassName="flex w-max items-stretch"
+            slideClassName="shrink-0 pr-[10px]"
+          >
             {howWeWorkItems.map(({ id, title, description }) => (
-              <div
+              <ItemCard
                 key={id}
-                className="border-grey flex flex-col rounded-[20px] border p-[30px] max-sm:p-[24px]"
-              >
-                <h3 className="text-[22px] font-bold tracking-[-0.02em] text-black">
-                  {title}
-                </h3>
+                title={title}
+                description={description}
+                className="h-full w-[300px] select-none max-sm:w-[260px]"
+              />
+            ))}
+          </DragMarquee>
 
-                <p className="text-text-body mt-[20px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:mt-[12px]">
-                  {description}
-                </p>
-              </div>
+          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-xl:mt-[10px] max-xl:grid-cols-1">
+            {howWeWorkItems.map(({ id, title, description }) => (
+              <ItemCard
+                key={id}
+                title={title}
+                description={description}
+                className="max-xl:hidden"
+              />
             ))}
 
-            <div className="relative overflow-hidden rounded-[20px] max-xl:col-span-2 max-xl:h-[360px] max-sm:col-span-1 max-sm:h-[300px]">
+            <div className="relative overflow-hidden rounded-[20px] max-xl:h-[360px] max-sm:h-[300px]">
               <Image
                 src={howWeWorkCaseStudy.image}
                 alt={howWeWorkCaseStudy.imageAlt}

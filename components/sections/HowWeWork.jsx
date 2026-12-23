@@ -60,7 +60,7 @@ const HowWeWork = () => {
             ))}
           </DragMarquee>
 
-          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-xl:mt-[10px] max-xl:grid-cols-1">
+          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-xl:mt-[10px] max-xl:grid-cols-1 max-sm:hidden">
             {howWeWorkItems.map(({ id, title, description }) => (
               <ItemCard
                 key={id}

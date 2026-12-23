@@ -126,7 +126,7 @@ const CaseStudy = ({
             loop keeps the same spacing. */}
         <DragMarquee
           pauseOnHover
-          className="my-[50px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:my-[40px]"
+          className="my-[50px] hidden max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:mt-[40px] max-sm:mb-0"
           trackClassName="flex w-max items-stretch"
           slideClassName="flex shrink-0 items-center"
         >
@@ -146,7 +146,7 @@ const CaseStudy = ({
           ))}
         </DragMarquee>
 
-        <ul className="flex items-center justify-between gap-[40px] max-lg:flex-col max-lg:items-start max-lg:gap-[24px]">
+        <ul className="flex items-center justify-between gap-[40px] max-lg:flex-col max-lg:items-start max-lg:gap-[24px] max-sm:hidden">
           {stats.map(
             (
               {

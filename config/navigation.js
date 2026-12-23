@@ -61,9 +61,9 @@ export const mainNavigation = [
     label: "Industries",
     href: "/solutions",
     children: [
-      { label: "Solution One", href: "/solutions/solution-one" },
-      { label: "Solution Two", href: "/solutions/solution-two" },
-      { label: "Solution Three", href: "/solutions/solution-three" },
+      { label: "Industry One", href: "/solutions/solution-one" },
+      { label: "Industry Two", href: "/solutions/solution-two" },
+      { label: "Industry Three", href: "/solutions/solution-three" },
     ],
   },
   {

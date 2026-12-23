@@ -97,3 +97,12 @@ html.has-sparkle-cursor :is(input, textarea) {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* Scrollbars are hidden across the whole site; scrolling still works. */
+* {
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}

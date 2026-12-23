@@ -79,7 +79,8 @@ const Process = () => {
   // swipe moves the steps instead. Once the last (or first) step is reached
   // the page carries on. No pinning, so the layout is untouched. Where the
   // whole panel doesn't fit the screen (tablet, phone) the page holds on the
-  // steps box instead.
+  // steps box instead. The box has no scroll of its own: this is the only way
+  // through the steps.
   useEffect(() => {
     const node = scrollRef.current;
     // The grey panel: steps box -> its relative wrapper -> Container.
@@ -102,13 +103,14 @@ const Process = () => {
       element.offsetHeight + LOCK_GAP * 2 <= window.innerHeight;
 
     // What gets centred in the screen while locked: the panel if it fits,
-    // otherwise just the steps box. Null when even the box is too tall.
-    const frame = () => (fits(panel) ? panel : fits(node) ? node : null);
+    // otherwise just the steps box.
+    const frame = () => (fits(panel) ? panel : node);
 
+    // A box taller than the screen (a phone on its side) sits near the top.
     const lockY = (element) =>
       element.getBoundingClientRect().top +
       window.scrollY -
-      (window.innerHeight - element.offsetHeight) / 2;
+      Math.max(LOCK_GAP, (window.innerHeight - element.offsetHeight) / 2);
 
     const stepsLeft = (direction) =>
       direction > 0 ? target < maxScroll() - 1 : target > 1;
@@ -135,7 +137,7 @@ const Process = () => {
 
       const element = frame();
 
-      if (locked || !element) return;
+      if (locked) return;
 
       const direction = Math.sign(scroll - previous);
       const y = lockY(element);
@@ -318,8 +320,7 @@ const Process = () => {
           <div className="relative w-[480px] max-xl:w-full">
             <div
               ref={scrollRef}
-              data-lenis-prevent
-              className="no-scrollbar h-[500px] overflow-y-auto pb-[30px] max-sm:h-[460px]"
+              className="no-scrollbar h-[500px] overflow-hidden pb-[30px] max-sm:h-[460px]"
             >
               <ol className="flex flex-col gap-[20px]">
                 {processSteps.map((processStep) => (

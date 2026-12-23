@@ -58,7 +58,7 @@ export const mainNavigation = [
     ],
   },
   {
-    label: "Solutions",
+    label: "Industries",
     href: "/solutions",
     children: [
       { label: "Solution One", href: "/solutions/solution-one" },
@@ -69,10 +69,6 @@ export const mainNavigation = [
   {
     label: "Work",
     href: "/work",
-  },
-  {
-    label: "Industries",
-    href: "/solutions/by-sector",
   },
   {
     label: "Blog",

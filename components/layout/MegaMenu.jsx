@@ -15,7 +15,11 @@ import { useEffect, useRef, useState } from "react";
 const POINTER_WIDTH = 29.584;
 
 // Items per row in the right-hand panel.
-const COLUMNS = 3;
+const COLUMNS = 2;
+
+// How far the page may move (a smooth-scroll glide finishing, say) before
+// an open panel closes.
+const CLOSE_SCROLL = 10;
 
 // A desktop header link that opens a large panel: groups on the left, the
 // active group's pages on the right, and a booking box underneath. Used for
@@ -55,6 +59,21 @@ const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
   }, [open, anchor]);
 
   const close = () => setOpen(false);
+
+  // Scrolling the page closes the panel.
+  useEffect(() => {
+    if (!open) return;
+
+    const openedAt = window.scrollY;
+
+    const onScroll = () => {
+      if (Math.abs(window.scrollY - openedAt) > CLOSE_SCROLL) setOpen(false);
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [open]);
 
   return (
     <Popover
@@ -176,7 +195,7 @@ const MegaMenu = ({ label, menu, triggerClassName, anchor }) => {
                     key={id}
                     aria-hidden={!isActive}
                     inert={!isActive}
-                    className={`grid grid-cols-3 content-start gap-x-[30px] [grid-area:1/1] ${
+                    className={`grid grid-cols-2 content-start gap-x-[30px] [grid-area:1/1] ${
                       isActive ? "" : "invisible"
                     }`}
                   >

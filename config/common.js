@@ -8162,3 +8162,68 @@ export const industriesFaqs = [
     answer: "[Answer to come]",
   },
 ];
+
+// Services listing: the cards use the Services mega menu's groups, titles and
+// one-liners (config/navigation.js); these are their duotone icons, by page.
+export const servicesListingIcons = {
+  "/services/website-design-development": "/images/common/stat-icons/layout.svg",
+  "/services/ecommerce": "/images/common/stat-icons/cart.svg",
+  "/services/shopify": "/images/common/stat-icons/basket.svg",
+  "/services/woocommerce": "/images/common/stat-icons/pound-coin.svg",
+  "/services/wordpress": "/images/common/stat-icons/document.svg",
+  "/services/webflow": "/images/common/stat-icons/monitor.svg",
+  "/services/custom-app-development": "/images/common/stat-icons/chip.svg",
+  "/services/seo": "/images/common/stat-icons/search.svg",
+  "/services/cro": "/images/common/stat-icons/target.svg",
+  "/services/google-ads": "/images/common/stat-icons/globe.svg",
+  "/services/meta-ads": "/images/common/stat-icons/megaphone.svg",
+  "/services/paid-media": "/images/common/stat-icons/chart-up.svg",
+  "/services/growth-support": "/images/common/stat-icons/refresh.svg",
+  "/services/branding": "/images/common/stat-icons/pencil.svg",
+  "/services/ui-ux-design": "/images/common/stat-icons/person.svg",
+  "/services/print-events": "/images/common/stat-icons/printer.svg",
+  "/services/ai-automation": "/images/common/stat-icons/chat.svg",
+};
+
+// Services listing FAQs. The project, existing-site, support and location
+// answers are reused from the home and web design FAQs.
+export const servicesFaqs = [
+  {
+    id: "which-service",
+    question: "Which service do I need?",
+    // Placeholder: drafted copy, to be replaced.
+    answer:
+      "Tell us what you're trying to achieve and we'll recommend the mix that fits, even if that's less than you expected.",
+  },
+  {
+    id: "combine",
+    question: "Can I use more than one service?",
+    // Placeholder: drafted copy, to be replaced.
+    answer:
+      "Yes. Most projects combine a few, like a new site with SEO and ongoing support, and one team looks after all of it.",
+  },
+  {
+    id: "start",
+    question: "How do you start a new project?",
+    answer:
+      "With a discovery session covering your goals, audience and competitors, which becomes the brief everything else works to.",
+  },
+  {
+    id: "existing",
+    question: "Can you improve an existing website?",
+    answer:
+      "Yes. We audit what you have, then improve it in place where that is the better value, and rebuild only where it is not.",
+  },
+  {
+    id: "support",
+    question: "Do you offer ongoing support?",
+    answer:
+      "Yes. Hosting, maintenance, SEO and optimisation continue after launch for as long as you need them.",
+  },
+  {
+    id: "location",
+    question: "Do you work with businesses outside Manchester?",
+    answer:
+      "Yes. We work with businesses across the UK, the US and Australia. Everything runs on calls and shared links, so where you are doesn’t matter.",
+  },
+];

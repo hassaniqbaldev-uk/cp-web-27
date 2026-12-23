@@ -24,7 +24,7 @@ const ListingCard = ({
       <ColorIcon
         soft
         src={icon}
-        className="size-[42px] text-black max-sm:size-[34px]"
+        className="group-hover:text-blue size-[42px] text-black transition-colors duration-300 ease-out max-sm:size-[34px]"
       />
     </span>
 

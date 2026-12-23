@@ -25,7 +25,7 @@ const About = () => {
 
           <div className="mt-[60px] flex items-start justify-between gap-[20px] max-xl:items-stretch max-sm:mt-[30px] max-sm:flex-col max-sm:items-stretch max-sm:gap-[24px]">
             <ul className="flex w-[330px] flex-col gap-[28px] rounded-[20px] bg-white p-[30px] max-xl:w-auto max-xl:flex-1 max-xl:justify-center max-sm:w-full max-sm:gap-[24px] max-sm:bg-transparent max-sm:p-0">
-              <li className="flex gap-[15px] max-sm:flex-col max-sm:items-center max-sm:gap-[10px] max-sm:text-center">
+              <li className="flex gap-[15px] max-sm:hidden">
                 <Image
                   src="/images/home/lock-icon.svg"
                   width={45}

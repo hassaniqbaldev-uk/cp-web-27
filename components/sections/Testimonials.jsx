@@ -84,7 +84,7 @@ const Testimonials = ({
         </Container>
 
         <div className="relative z-10 mt-[60px] ml-[max(0px,calc((100%-1200px)/2))] flex items-stretch gap-[30px] max-xl:ml-[40px] max-sm:mt-[40px] max-sm:ml-0 max-sm:flex-col-reverse max-sm:gap-[20px]">
-          <div className="relative w-[370px] shrink-0 overflow-hidden rounded-[20px] max-sm:mx-[20px] max-sm:h-[440px] max-sm:w-auto">
+          <div className="relative w-[370px] shrink-0 overflow-hidden rounded-[20px] max-sm:hidden">
             <video
               ref={videoRef}
               playsInline

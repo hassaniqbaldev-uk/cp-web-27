@@ -391,8 +391,8 @@ export const footerNavigation = [
     ],
   },
   {
-    id: "solution",
-    title: "Solution",
+    id: "industries",
+    title: "Industries",
     links: [
       { label: "By Sector", href: "/solutions/by-sector" },
       { label: "By Goal", href: "/solutions/by-goal" },

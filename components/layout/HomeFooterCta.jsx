@@ -7,20 +7,23 @@ import ContactForm from "../ui/ContactForm";
 import { Container } from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
 
-const HomeFooterCta = () => {
+// Default title is the home page's; other pages pass their own.
+const defaultTitle = (
+  <>
+    <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
+      Got something
+    </span>
+    <br />
+    you need to build, fix or grow?
+  </>
+);
+
+const HomeFooterCta = ({ title = defaultTitle }) => {
   return (
     <Container className="relative z-10 pt-[120px] pb-[150px] max-xl:px-[40px] max-sm:px-[20px] max-sm:pt-[80px] max-sm:pb-[100px]">
       <SectionHeading
         className="text-center"
-        title={
-          <>
-            <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-              Got something
-            </span>
-            <br />
-            you need to build, fix or grow?
-          </>
-        }
+        title={title}
         titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[36px] max-sm:leading-[38px]"
         subtitle="Tell us what you're trying to achieve. We'll tell you the best way forward, even if it's not with us."
         subtitleClassName="mt-[20px] text-[16px] tracking-[-0.02em] text-white"

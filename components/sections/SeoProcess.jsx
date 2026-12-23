@@ -5,11 +5,27 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
 
-const SeoProcess = () => {
+const defaultTitle = (
+  <>
+    How our <br className="max-xl:hidden" />
+    <span className="text-orange">SEO works</span>
+  </>
+);
+
+const defaultSubtitle =
+  "Four steps, in this order. The first month sets the baseline, and the work builds from month two.";
+
+// Reused on industry pages with their own heading and steps.
+const SeoProcess = ({
+  id = "seo-process",
+  title = defaultTitle,
+  subtitle = defaultSubtitle,
+  items = seoProcess,
+}) => {
   return (
     <>
       <Section
-        id="seo-process"
+        id={id}
         className="bg-orange/10 relative overflow-hidden pt-[120px] pb-[110px] max-sm:py-[80px]"
       >
         <Image
@@ -25,14 +41,9 @@ const SeoProcess = () => {
         <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
-            title={
-              <>
-                How our <br className="max-xl:hidden" />
-                <span className="text-orange">SEO works</span>
-              </>
-            }
+            title={title}
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
-            subtitle="Four steps, in this order. The first month sets the baseline, and the work builds from month two."
+            subtitle={subtitle}
             subtitleClassName="text-text-body mx-auto mt-[25px] max-w-[480px] text-[22px] leading-[33px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
@@ -40,7 +51,7 @@ const SeoProcess = () => {
               Offsets and overlaps live in the data. On tablets and phones they
               zig-zag down in the flow instead, each one over the one above. */}
           <ul className="mt-[-115px] flex items-start justify-center max-xl:mx-auto max-xl:mt-[60px] max-xl:max-w-[620px] max-xl:flex-col max-sm:mt-[40px]">
-            {seoProcess.map(
+            {items.map(
               ({
                 id,
                 icon,

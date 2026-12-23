@@ -8,12 +8,21 @@
 // for dark icons, where the 40% layer otherwise reads as a heavy grey.
 const SOFT_FILTER_ID = "color-icon-soft";
 
-export default function ColorIcon({ src, className = "", soft = false }) {
+export default function ColorIcon({
+  src,
+  className = "",
+  soft = false,
+  style,
+}) {
   const icon = (
     <span
       aria-hidden="true"
       className={`inline-block shrink-0 bg-current [mask-size:contain] [mask-position:center] [mask-repeat:no-repeat] ${soft ? "size-full" : className}`}
-      style={{ maskImage: `url(${src})`, WebkitMaskImage: `url(${src})` }}
+      style={{
+        maskImage: `url(${src})`,
+        WebkitMaskImage: `url(${src})`,
+        ...(soft ? null : style),
+      }}
     />
   );
 
@@ -25,7 +34,7 @@ export default function ColorIcon({ src, className = "", soft = false }) {
     <span
       aria-hidden="true"
       className={`inline-flex shrink-0 ${className}`}
-      style={{ filter: `url(#${SOFT_FILTER_ID})` }}
+      style={{ ...style, filter: `url(#${SOFT_FILTER_ID})` }}
     >
       <svg width="0" height="0" className="absolute" focusable="false">
         <filter id={SOFT_FILTER_ID} colorInterpolationFilters="sRGB">

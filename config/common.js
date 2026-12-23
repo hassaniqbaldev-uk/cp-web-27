@@ -8043,7 +8043,8 @@ export const sunboxMoreWork = {
 export const industriesSectors = [
   {
     id: "recruitment-staffing",
-    icon: "/images/common/stat-icons/team.svg",
+    icon: "/images/industries/team.svg",
+    iconSize: { width: 54, height: 54 },
     title: "Recruitment & Staffing",
     description:
       "Sites that win clients and candidates, with jobs, CV upload and compliance up front.",
@@ -8052,7 +8053,8 @@ export const industriesSectors = [
   },
   {
     id: "ecommerce-retail",
-    icon: "/images/common/stat-icons/cart.svg",
+    icon: "/images/industries/basket.svg",
+    iconSize: { width: 46, height: 54 },
     title: "Ecommerce & Retail",
     description: "Shopify and WooCommerce shops that turn browsers into buyers.",
     recentWork: "The Smokey Carter, Fultons",
@@ -8060,7 +8062,8 @@ export const industriesSectors = [
   },
   {
     id: "trades-home-services",
-    icon: "/images/common/stat-icons/gear.svg",
+    icon: "/images/industries/house.svg",
+    iconSize: { width: 49, height: 50 },
     title: "Trades & Home Services",
     description: "Sites that get the phone ringing and quotes booked in.",
     recentWork: "Hug Boilers, PMB Landscapes",
@@ -8068,7 +8071,8 @@ export const industriesSectors = [
   },
   {
     id: "health-wellbeing",
-    icon: "/images/common/stat-icons/heart.svg",
+    icon: "/images/industries/heart.svg",
+    iconSize: { width: 50, height: 45 },
     title: "Health & Wellbeing",
     description: "Calm, trustworthy sites that make booking easy.",
     recentWork: "The Infusion Room, Al-Madina Hijama",
@@ -8076,7 +8080,8 @@ export const industriesSectors = [
   },
   {
     id: "consultants-professional-services",
-    icon: "/images/common/stat-icons/shield.svg",
+    icon: "/images/industries/chat.svg",
+    iconSize: { width: 47, height: 48 },
     title: "Consultants & Professional Services",
     description: "Clear, compliant sites for firms that run on trust.",
     recentWork: "Clark Mortgages, Robert James",
@@ -8084,7 +8089,8 @@ export const industriesSectors = [
   },
   {
     id: "tech-b2b",
-    icon: "/images/common/stat-icons/chip.svg",
+    icon: "/images/industries/gear.svg",
+    iconSize: { width: 48, height: 45 },
     title: "Tech & B2B",
     description: "Explain complex products simply and bring in better leads.",
     recentWork: "Asula, Teleqo Tech",
@@ -8092,7 +8098,8 @@ export const industriesSectors = [
   },
   {
     id: "charities-non-profits",
-    icon: "/images/common/stat-icons/care.svg",
+    icon: "/images/industries/care.svg",
+    iconSize: { width: 52, height: 45 },
     title: "Charities & Non-profits",
     description: "Accessible sites that grow sign-ups, donations and support.",
     recentWork: "Peter Jones Foundation, Crescent Radio",
@@ -8100,7 +8107,8 @@ export const industriesSectors = [
   },
   {
     id: "travel-hospitality",
-    icon: "/images/common/stat-icons/suitcase.svg",
+    icon: "/images/industries/plane.svg",
+    iconSize: { width: 61, height: 45 },
     title: "Travel & Hospitality",
     description: "More direct bookings and less reliance on booking sites.",
     recentWork: "Casa Botanica, Sunbox Campers",
@@ -8108,7 +8116,8 @@ export const industriesSectors = [
   },
   {
     id: "driving-schools",
-    icon: "/images/common/stat-icons/car.svg",
+    icon: "/images/industries/car.svg",
+    iconSize: { width: 73, height: 55 },
     title: "Driving Schools",
     description: "Local pages and price checks that fill the diary.",
     recentWork: "Drive UK, Drivaz",

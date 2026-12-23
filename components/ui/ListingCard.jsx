@@ -3,11 +3,14 @@ import Link from "next/link";
 import ColorIcon from "./ColorIcon";
 
 // Grey card used on the listing pages (industries, services): duotone icon,
-// title, one-liner and an arrow, turning blue on hover. `footerLabel` and
-// `footerText` add a small two-line note next to the arrow; `ctaLabel` puts
-// a single line there instead.
+// title, one-liner and an arrow, turning blue on hover. The icon is black,
+// turning white on hover; `iconSize` ({ width, height }) sets its exact size
+// (industries), otherwise it is 50px square. `footerLabel` and `footerText`
+// add a small two-line note next to the arrow; `ctaLabel` puts a single line
+// there instead.
 const ListingCard = ({
   icon,
+  iconSize,
   title,
   description,
   href,
@@ -20,15 +23,16 @@ const ListingCard = ({
     href={href}
     className={`group bg-grey hover:bg-blue flex h-full flex-col rounded-[20px] p-[40px] text-black transition-colors duration-300 ease-out select-none hover:text-white max-sm:p-[30px] ${className}`}
   >
-    <span className="flex size-[79px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[64px]">
+    {/* Fixed-height slot, icons sit on its bottom edge as in the design. */}
+    <span className="flex h-[55px] shrink-0 items-end">
       <ColorIcon
-        soft
         src={icon}
-        className="group-hover:text-blue size-[42px] text-black transition-colors duration-300 ease-out max-sm:size-[34px]"
+        style={iconSize}
+        className={`text-black transition-colors duration-300 ease-out group-hover:text-white ${iconSize ? "" : "size-[50px]"}`}
       />
     </span>
 
-    <h3 className="mt-[29px] max-w-[269px] text-[35px] leading-[38px] font-bold tracking-[-0.07em] max-sm:mt-[24px] max-sm:text-[30px] max-sm:leading-[33px]">
+    <h3 className="mt-[33px] max-w-[269px] text-[35px] leading-[38px] font-bold tracking-[-0.07em] max-sm:mt-[24px] max-sm:text-[30px] max-sm:leading-[33px]">
       {/* Keep hyphenated words like "Non-profits" whole. */}
       {title.split(" ").map((word, index) => (
         <span key={index}>

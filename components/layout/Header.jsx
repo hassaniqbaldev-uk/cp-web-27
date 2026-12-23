@@ -31,6 +31,12 @@ import { HiOutlineBars3BottomRight, HiOutlineXMark } from "react-icons/hi2";
 
 const SCROLL_THRESHOLD = 20;
 
+// The header only hides once the page is past it, and ignores tiny
+// scroll jitters in either direction.
+const HIDE_AFTER = 120;
+
+const HIDE_DELTA = 5;
+
 const MARK_WIDTH = "var(--mark-w)";
 const LOGO_WIDTH = "var(--logo-w)";
 
@@ -49,6 +55,7 @@ const MENU_ITEM_CLASSNAME =
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isHidden, setIsHidden] = useState(false);
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const lenis = useLenis();
@@ -57,7 +64,24 @@ const Header = () => {
   const close = () => setOpen(false);
 
   useEffect(() => {
-    const onScroll = () => setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
+    let lastY = window.scrollY;
+
+    const onScroll = () => {
+      const y = window.scrollY;
+
+      setIsScrolled(y > SCROLL_THRESHOLD);
+
+      // Slide away while scrolling down, come back on any scroll up.
+      // Stays put while a mega menu is open, since it hangs off the header.
+      const delta = y - lastY;
+
+      if (Math.abs(delta) < HIDE_DELTA) return;
+
+      const menuOpen = headerRef.current?.querySelector("[data-popup-open]");
+
+      setIsHidden(delta > 0 && y > HIDE_AFTER && !menuOpen);
+      lastY = y;
+    };
 
     onScroll();
 
@@ -98,7 +122,9 @@ const Header = () => {
   return (
     <header
       ref={headerRef}
-      className="fixed top-0 left-0 z-999 w-full pt-[20px] [--logo-w:145px] [--mark-w:56px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]"
+      className={`fixed top-0 left-0 z-999 w-full pt-[20px] transition-transform duration-300 ease-out ${
+        isHidden && !open ? "-translate-y-[calc(100%+30px)]" : ""
+      } [--logo-w:145px] [--mark-w:56px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]`}
     >
       <Container
         className={`flex items-center justify-between rounded-[60px] border transition-all duration-300 ${

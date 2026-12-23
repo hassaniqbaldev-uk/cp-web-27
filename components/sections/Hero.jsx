@@ -30,7 +30,7 @@ const stats = heroStats.map(
           {value}
         </span>
 
-        <p className="mt-[10px] max-w-[230px] text-[18px] leading-[24px] tracking-[-0.02em] text-white max-sm:mt-[4px] max-sm:text-[16px] max-sm:leading-[22px]">
+        <p className="mt-[10px] max-w-[260px] text-[18px] leading-[24px] tracking-[-0.02em] text-white max-sm:mt-[4px] max-sm:text-[16px] max-sm:leading-[22px]">
           {description}
         </p>
       </div>

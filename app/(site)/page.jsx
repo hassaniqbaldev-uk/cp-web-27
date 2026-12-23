@@ -11,6 +11,16 @@ import WhoWeHelp from "@/components/sections/WhoWeHelp";
 import Work from "@/components/sections/Work";
 import Footer from "@/components/layout/Footer";
 
+// Placeholder: drafted from the hero copy until the final SEO copy arrives.
+// absolute skips the root layout's "%s | Agency Name" title template.
+export const metadata = {
+  title: {
+    absolute: "Web Design Agency for Growth-Focused Brands | Free Audit",
+  },
+  description:
+    "Elevate your brand with CreativePixels. We craft high-converting websites powerful growth systems for ambitious businesses. Claim your free strategy call now.",
+};
+
 const Home = () => {
   return (
     <>

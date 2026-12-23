@@ -188,35 +188,34 @@ export const clientLogos = [
 
 export const heroStats = [
   {
-    id: "woocommerce",
-    icon: "/images/common/stat-icons/chart-up.svg",
-    iconAlt: "",
-    width: 60,
-    height: 60,
-    iconClassName: "size-[45px] max-sm:size-[36px]",
-    value: "+16%",
-    description: "First-week revenue after our WooCommerce changes.",
-  },
-  {
-    id: "unicef",
-    icon: "/images/common/stat-icons/pound-coin.svg",
-    iconAlt: "",
-    width: 60,
-    height: 60,
-    iconClassName: "size-[45px] max-sm:size-[36px]",
-    value: "£478k",
-    description: "Raised at one event, through the event website we built.",
-  },
-  {
-    id: "teleqo",
+    id: "google-ai",
     icon: "/images/common/stat-icons/globe.svg",
     iconAlt: "",
     width: 60,
     height: 60,
     iconClassName: "size-[45px] max-sm:size-[36px]",
-    value: "Nationwide",
-    description:
-      "The Tycoon schools enterprise competition site, designed and built by us.",
+    value: "Google & AI",
+    description: "Show up when people search on Google or ask AI.",
+  },
+  {
+    id: "more-revenue",
+    icon: "/images/common/stat-icons/pound-coin.svg",
+    iconAlt: "",
+    width: 60,
+    height: 60,
+    iconClassName: "size-[45px] max-sm:size-[36px]",
+    value: "More revenue",
+    description: "Websites and online stores that are easy to buy from.",
+  },
+  {
+    id: "ongoing-support",
+    icon: "/images/common/stat-icons/chart-up.svg",
+    iconAlt: "",
+    width: 60,
+    height: 60,
+    iconClassName: "size-[45px] max-sm:size-[36px]",
+    value: "Ongoing support",
+    description: "We stay after launch to fix, update and improve your site.",
   },
 ];
 

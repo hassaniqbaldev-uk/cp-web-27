@@ -61,11 +61,11 @@ const CaseStudy = ({
   stats = caseStudyStats,
   media = (
     <Image
-      src="/images/home/ivy-duke-casestudy-img.png"
+      src="/images/home/ivy-duke-bean-bag-casestudy.png"
       alt="Ivy & Duke website on a laptop"
-      width={585}
-      height={451}
-      className="h-auto w-[585px] shrink-0 max-sm:w-full"
+      width={564}
+      height={522}
+      className="h-auto w-[564px] shrink-0 max-sm:w-full"
     />
   ),
 }) => {

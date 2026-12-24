@@ -51,9 +51,27 @@ export const mainNavigation = [
     label: "Industries",
     href: "/industries",
     children: [
-      { label: "Industry One", href: "/solutions/solution-one" },
-      { label: "Industry Two", href: "/solutions/solution-two" },
-      { label: "Industry Three", href: "/solutions/solution-three" },
+      {
+        label: "Recruitment & Staffing",
+        href: "/industries/recruitment-staffing",
+      },
+      { label: "Ecommerce & Retail", href: "/industries/ecommerce-retail" },
+      {
+        label: "Trades & Home Services",
+        href: "/industries/trades-home-services",
+      },
+      { label: "Health & Wellbeing", href: "/industries/health-wellbeing" },
+      {
+        label: "Professional Services",
+        href: "/industries/consultants-professional-services",
+      },
+      { label: "Tech & B2B", href: "/industries/tech-b2b" },
+      {
+        label: "Charities & Non-profits",
+        href: "/industries/charities-non-profits",
+      },
+      { label: "Travel & Hospitality", href: "/industries/travel-hospitality" },
+      { label: "Driving Schools", href: "/industries/driving-schools" },
     ],
   },
   {
@@ -429,9 +447,7 @@ export const footerNavigation = [
   {
     id: "industries",
     title: "Industries",
-    links: [
-      { label: "By Sector", href: "/solutions/by-sector" },
-      { label: "By Goal", href: "/solutions/by-goal" },
-    ],
+    // The same sector pages as the mobile menu's Industries links.
+    links: mainNavigation.find(({ href }) => href === "/industries").children,
   },
 ];

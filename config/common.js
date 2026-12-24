@@ -7883,8 +7883,8 @@ export const ivyDukeCta = {
     "We'll audit your shop and show you where shoppers drop off, from the product page to the checkout.",
   ctaLabel: "Book a 15-min call",
   ctaHref: "/contact",
-  image: "/images/work/ivy-duke/cta-dog.png",
-  imageAlt: "A dog holding a laptop showing the Ivy & Duke website",
+  image: "/images/work/ivy-duke/cta-bean-bag.png",
+  imageAlt: "Ivy & Duke website on a laptop",
   scrollBackLabel: "Scroll to back",
 };
 

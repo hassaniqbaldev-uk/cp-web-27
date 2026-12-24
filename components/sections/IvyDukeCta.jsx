@@ -55,15 +55,15 @@ const IvyDukeCta = () => {
             <ScrollBackButton label={scrollBackLabel} />
           </div>
 
-          {/* The dog's head rises above the card, as in the design. */}
+          {/* The dog bed sits a little wider than the card, as in the design. */}
           <div className="absolute top-0 right-0 h-full w-[624px] rounded-[20px] bg-[linear-gradient(180deg,#fff_-29.17%,#889061_100%)] max-xl:relative max-xl:inset-auto max-xl:mt-[90px] max-xl:aspect-[624/720] max-xl:h-auto max-xl:w-full max-sm:mt-[70px]">
             <Image
               src={image}
               alt={imageAlt}
-              width={566.5}
-              height={747}
-              sizes="(max-width: 1279px) 100vw, 567px"
-              className="absolute top-[-3.65%] left-[5.91%] h-auto w-[90.75%] max-w-none"
+              width={695.5}
+              height={630.5}
+              sizes="(max-width: 1279px) 112vw, 696px"
+              className="absolute top-[11.785%] left-[-5.716%] h-auto w-[111.43%] max-w-none"
             />
           </div>
 

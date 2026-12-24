@@ -14,6 +14,9 @@ import PaidMediaJob from "@/components/sections/PaidMediaJob";
 import PaidMediaPages from "@/components/sections/PaidMediaPages";
 import PaidMediaWaste from "@/components/sections/PaidMediaWaste";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/paid-media");
 
 const PaidMedia = () => {
   return (

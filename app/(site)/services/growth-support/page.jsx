@@ -13,6 +13,9 @@ import GrowthMonth from "@/components/sections/GrowthMonth";
 import GrowthNeeds from "@/components/sections/GrowthNeeds";
 import GrowthTimeline from "@/components/sections/GrowthTimeline";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/growth-support");
 
 const GrowthSupport = () => {
   return (

@@ -1,16 +1,6 @@
 import {
-  HiAcademicCap,
-  HiArrowPathRoundedSquare,
   HiArrowTrendingUp,
-  HiBriefcase,
-  HiBuildingOffice2,
-  HiChatBubbleLeftRight,
-  HiFlag,
-  HiGlobeAlt,
-  HiRocketLaunch,
-  HiTruck,
   HiBanknotes,
-  HiBuildingLibrary,
   HiBuildingStorefront,
   HiCodeBracketSquare,
   HiCpuChip,
@@ -237,112 +227,158 @@ export const servicesMenu = {
   },
 };
 
-// The Solutions mega menu in the desktop header, in the same layout as
-// Services. There's no design or /solutions pages yet.
-// Placeholder: every group, item, one-liner and link here is a stand-in until
-// the final Solutions content and pages arrive. Sectors come from the work
-// listing's industries; goals from what the service pages promise.
-export const solutionsMenu = {
+// The Industries mega menu in the desktop header, from the Figma design:
+// sectors on the left, the active sector's summary on the right.
+// Placeholder: the Figma design only has copy for Education & Colleges, which
+// has no page yet. Each sector's one-liner comes from the industries listing
+// and its checklist from "What we build" on its page, until the final copy
+// arrives.
+const sector = (slug, title, icon, iconWidth, iconHeight, rest) => ({
+  id: slug,
+  title,
+  icon: `/images/industries/${icon}.svg`,
+  iconWidth,
+  iconHeight,
+  href: `/industries/${slug}`,
+  ...rest,
+});
+
+export const industriesMenu = {
+  layout: "sectors",
   categories: [
-    {
-      id: "by-sector",
-      title: "By Sector",
-      description: "Built around how your industry sells.",
-      icon: HiBuildingOffice2,
+    sector("recruitment-staffing", "Recruitment & Staffing", "team", 54, 54, {
+      // The team icon is drawn in white; flip it so it shows on the white circle.
+      iconInvert: true,
+      description:
+        "Sites that win clients and candidates, with jobs, CV upload and compliance up front.",
+      listTitle: "What we usually do for recruiters",
       items: [
-        {
-          label: "Retail & Ecommerce",
-          description: "Fashion, pets, homeware and food",
-          href: "/solutions/by-sector/retail-ecommerce",
-          icon: HiShoppingBag,
-        },
-        {
-          label: "Travel & Hospitality",
-          description: "Villas, hotels and tour operators",
-          href: "/solutions/by-sector/travel-hospitality",
-          icon: HiGlobeAlt,
-        },
-        {
-          label: "Education",
-          description: "Schools, programmes and training",
-          href: "/solutions/by-sector/education",
-          icon: HiAcademicCap,
-        },
-        {
-          label: "Automotive",
-          description: "Converters, dealers and garages",
-          href: "/solutions/by-sector/automotive",
-          icon: HiTruck,
-        },
-        {
-          label: "Tech & B2B",
-          description: "Technical firms selling to enterprise",
-          href: "/solutions/by-sector/tech-b2b",
-          icon: HiBuildingLibrary,
-        },
-        {
-          label: "Agencies",
-          description: "White-label design and development",
-          href: "/solutions/by-sector/agencies",
-          icon: HiBriefcase,
-        },
-        {
-          label: "Startups & SaaS",
-          description: "Product sites and custom software",
-          href: "/solutions/by-sector/startups-saas",
-          icon: HiRocketLaunch,
-        },
+        "Job board & search",
+        "CV upload & apply",
+        "Request staff",
+        "Sector & office",
+        "ATS & CRM links",
+        "Google for Jobs",
       ],
-    },
-    {
-      id: "by-goal",
-      title: "By Goal",
-      description: "Start from what you need to change.",
-      icon: HiFlag,
+      linkLabel: "see the recruitment page",
+    }),
+    sector("ecommerce-retail", "Ecommerce & Retail", "basket", 46, 54, {
+      description:
+        "Shopify and WooCommerce shops that turn browsers into buyers.",
+      listTitle: "What we usually do for online shops",
       items: [
-        {
-          label: "More enquiries",
-          description: "Turn visitors into leads",
-          href: "/solutions/by-goal/more-enquiries",
-          icon: HiChatBubbleLeftRight,
-        },
-        {
-          label: "More online sales",
-          description: "Shops that convert better",
-          href: "/solutions/by-goal/more-online-sales",
-          icon: HiShoppingCart,
-        },
-        {
-          label: "Get found on Google",
-          description: "Search traffic that fits",
-          href: "/solutions/by-goal/get-found-on-google",
-          icon: HiMagnifyingGlass,
-        },
-        {
-          label: "Better ad returns",
-          description: "Spend less for each sale",
-          href: "/solutions/by-goal/better-ad-returns",
-          icon: HiMegaphone,
-        },
-        {
-          label: "A new website",
-          description: "Redesign or rebuild, done properly",
-          href: "/solutions/by-goal/new-website",
-          icon: HiArrowPathRoundedSquare,
-        },
-        {
-          label: "Less admin",
-          description: "Automate the repetitive work",
-          href: "/solutions/by-goal/less-admin",
-          icon: HiCpuChip,
-        },
+        "Product pages",
+        "Checkout",
+        "Collections & search",
+        "Stock & orders",
+        "Reviews & trust",
+        "Emails & offers",
       ],
-    },
+      linkLabel: "see the ecommerce page",
+    }),
+    sector("trades-home-services", "Trades & Home Services", "house", 49, 50, {
+      description: "Sites that get the phone ringing and quotes booked in.",
+      listTitle: "What we usually do for trades",
+      items: [
+        "Service pages",
+        "Area pages",
+        "Quote forms",
+        "Online booking",
+        "Reviews & badges",
+        "Google profile",
+      ],
+      linkLabel: "see the trades page",
+    }),
+    sector("health-wellbeing", "Health & Wellbeing", "heart", 50, 45, {
+      description: "Calm, trustworthy sites that make booking easy.",
+      listTitle: "What we usually do for clinics",
+      items: [
+        "Online booking",
+        "Treatment pages",
+        "Practitioner profiles",
+        "Secure forms",
+        "Clinic locations",
+        "Reviews & results",
+      ],
+      linkLabel: "see the health page",
+    }),
+    sector(
+      "consultants-professional-services",
+      "Professional Services",
+      "chat",
+      47,
+      48,
+      {
+        description: "Clear, compliant sites for firms that run on trust.",
+        listTitle: "What we usually do for consultants",
+        items: [
+          "Service pages",
+          "Case studies",
+          "Team profiles",
+          "Call booking",
+          "Insights & guides",
+          "CRM links",
+        ],
+        linkLabel: "see the professional services page",
+      },
+    ),
+    sector("tech-b2b", "Tech & B2B", "gear", 48, 45, {
+      description: "Explain complex products simply and bring in better leads.",
+      listTitle: "What we usually do for tech firms",
+      items: [
+        "Product pages",
+        "Solution pages",
+        "Case studies",
+        "Demo requests",
+        "Integrations",
+        "Security & trust",
+      ],
+      linkLabel: "see the tech & B2B page",
+    }),
+    sector("charities-non-profits", "Charities & Non-profits", "care", 52, 45, {
+      description:
+        "Accessible sites that grow sign-ups, donations and support.",
+      listTitle: "What we usually do for charities",
+      items: [
+        "Donation forms",
+        "Appeal pages",
+        "Impact stories",
+        "Volunteer sign-up",
+        "Events",
+        "Get help pages",
+      ],
+      linkLabel: "see the charities page",
+    }),
+    sector("travel-hospitality", "Travel & Hospitality", "plane", 61, 45, {
+      description: "More direct bookings and less reliance on booking sites.",
+      listTitle: "What we usually do for travel brands",
+      items: [
+        "Booking engine",
+        "Rooms & trips",
+        "Local guides",
+        "Languages",
+        "Guest reviews",
+        "Offers & emails",
+      ],
+      linkLabel: "see the travel page",
+    }),
+    sector("driving-schools", "Driving Schools", "car", 73, 55, {
+      description: "Local pages and price checks that fill the diary.",
+      listTitle: "What we usually do for driving schools",
+      items: [
+        "Lesson booking",
+        "Prices & packages",
+        "Area pages",
+        "Instructor profiles",
+        "Instructor recruitment",
+        "Google profile",
+      ],
+      linkLabel: "see the driving schools page",
+    }),
   ],
   cta: {
-    title: "Not sure",
-    titleSecondLine: "where to start?",
-    description: "We'll look at your site and tell you what to fix first.",
+    title: "Don’t see your sector?",
+    description: "We work across most industries. Tell us about yours.",
     label: "book a 15-min call",
   },
 };

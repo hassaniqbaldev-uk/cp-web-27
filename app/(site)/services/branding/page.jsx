@@ -15,6 +15,9 @@ import BrandingRollout from "@/components/sections/BrandingRollout";
 import BrandingSocialDesign from "@/components/sections/BrandingSocialDesign";
 import Faqs from "@/components/sections/Faqs";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/branding");
 
 const Branding = () => {
   return (

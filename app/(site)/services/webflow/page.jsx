@@ -14,6 +14,9 @@ import WebflowChoice from "@/components/sections/WebflowChoice";
 import WebflowFit from "@/components/sections/WebflowFit";
 import WebflowHero from "@/components/sections/WebflowHero";
 import WebflowReview from "@/components/sections/WebflowReview";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/webflow");
 
 const Webflow = () => {
   return (

@@ -11,6 +11,9 @@ import SunboxProblem from "@/components/sections/SunboxProblem";
 import SunboxResults from "@/components/sections/SunboxResults";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/work/sunbox");
 
 const Sunbox = () => {
   return (

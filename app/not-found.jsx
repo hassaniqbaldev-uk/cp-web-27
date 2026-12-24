@@ -1,4 +1,7 @@
+import { pageMetadata } from "@/lib/seo/metadata";
 import Link from "next/link";
+
+export const metadata = pageMetadata("/404");
 
 export default function NotFound() {
   return (

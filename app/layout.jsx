@@ -3,13 +3,15 @@ import SparkleCursor from "@/components/ui/SparkleCursor";
 import { DM_Sans } from "next/font/google";
 import Script from "next/script";
 import Providers from "@/providers/providers";
+import { pageSeo } from "@/config/seo";
 
+// Fallback for pages without their own entry in config/seo.js.
 export const metadata = {
   title: {
-    default: "Agency Name",
-    template: "%s | Agency Name",
+    default: pageSeo["/"].title,
+    template: "%s | CreativePixels",
   },
-  description: "Agency website description",
+  description: pageSeo["/"].description,
 };
 
 const feedbucketKey = process.env.NEXT_PUBLIC_FEEDBUCKET_KEY;

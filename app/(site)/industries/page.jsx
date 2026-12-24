@@ -5,6 +5,9 @@ import IndustriesHero from "@/components/sections/IndustriesHero";
 import IndustriesSectors from "@/components/sections/IndustriesSectors";
 import Testimonials from "@/components/sections/Testimonials";
 import Work from "@/components/sections/Work";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/industries");
 
 const Industries = () => {
   return (

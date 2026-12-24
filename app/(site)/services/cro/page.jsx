@@ -8,6 +8,9 @@ import CroNeeds from "@/components/sections/CroNeeds";
 import CroProcess from "@/components/sections/CroProcess";
 import Faqs from "@/components/sections/Faqs";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/cro");
 
 const Cro = () => {
   return (

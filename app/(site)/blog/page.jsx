@@ -1,5 +1,8 @@
+import { pageMetadata } from "@/lib/seo/metadata";
 import { getPosts } from "@/lib/wordpress/queries/posts";
 import Footer from "@/components/layout/Footer";
+
+export const metadata = pageMetadata("/blog");
 
 export default async function Blog() {
   const posts = await getPosts();

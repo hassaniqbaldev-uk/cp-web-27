@@ -13,6 +13,9 @@ import UiUxHero from "@/components/sections/UiUxHero";
 import UiUxIncluded from "@/components/sections/UiUxIncluded";
 import UiUxNeeds from "@/components/sections/UiUxNeeds";
 import UiUxProcess from "@/components/sections/UiUxProcess";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/ui-ux-design");
 
 const UiUxDesign = () => {
   return (

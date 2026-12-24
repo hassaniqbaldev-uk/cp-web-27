@@ -11,6 +11,9 @@ import TeleqoTechBrand from "@/components/sections/TeleqoTechBrand";
 import TeleqoTechProblem from "@/components/sections/TeleqoTechProblem";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/work/teleqo-tech");
 
 const TeleqoTech = () => {
   return (

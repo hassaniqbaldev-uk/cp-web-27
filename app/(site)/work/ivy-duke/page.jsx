@@ -11,6 +11,9 @@ import IvyDukeWork from "@/components/sections/IvyDukeWork";
 import IvyDukeProblem from "@/components/sections/IvyDukeProblem";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/work/ivy-duke");
 
 const IvyDuke = () => {
   return (

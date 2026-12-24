@@ -14,6 +14,9 @@ import WordpressFit from "@/components/sections/WordpressFit";
 import WordpressHero from "@/components/sections/WordpressHero";
 import WordpressProcess from "@/components/sections/WordpressProcess";
 import WordpressServices from "@/components/sections/WordpressServices";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/wordpress");
 
 const Wordpress = () => {
   return (

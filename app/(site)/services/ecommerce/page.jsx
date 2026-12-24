@@ -13,6 +13,9 @@ import EcommerceQuiz from "@/components/sections/EcommerceQuiz";
 import EcommerceWork from "@/components/sections/EcommerceWork";
 import Faqs from "@/components/sections/Faqs";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/ecommerce");
 
 const Ecommerce = () => {
   return (

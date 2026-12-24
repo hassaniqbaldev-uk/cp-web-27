@@ -14,6 +14,9 @@ import SeoNeeds from "@/components/sections/SeoNeeds";
 import SeoProcess from "@/components/sections/SeoProcess";
 import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/seo");
 
 const Seo = () => {
   return (

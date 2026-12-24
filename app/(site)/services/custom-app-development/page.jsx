@@ -15,6 +15,9 @@ import Faqs from "@/components/sections/Faqs";
 import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
 import ServiceCostCalculator from "@/components/sections/ServiceCostCalculator";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/custom-app-development");
 
 const CustomAppDevelopment = () => {
   return (

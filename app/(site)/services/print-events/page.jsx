@@ -10,6 +10,9 @@ import PrintEventsProcess from "@/components/sections/PrintEventsProcess";
 import PrintEventsQuote from "@/components/sections/PrintEventsQuote";
 import PrintEventsStand from "@/components/sections/PrintEventsStand";
 import PrintEventsWork from "@/components/sections/PrintEventsWork";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/print-events");
 
 const PrintEvents = () => {
   return (

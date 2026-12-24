@@ -13,6 +13,7 @@ import IndustryProblems from "@/components/sections/IndustryProblems";
 import IndustryProof from "@/components/sections/IndustryProof";
 import SeoProcess from "@/components/sections/SeoProcess";
 import Testimonials from "@/components/sections/Testimonials";
+import { pageMetadata } from "@/lib/seo/metadata";
 import { notFound } from "next/navigation";
 
 // One page per sector in config/industries.js; any other slug is a 404.
@@ -20,6 +21,12 @@ export const dynamicParams = false;
 
 export const generateStaticParams = () =>
   industryDetails.map(({ slug }) => ({ slug }));
+
+export const generateMetadata = async ({ params }) => {
+  const { slug } = await params;
+
+  return pageMetadata(`/industries/${slug}`);
+};
 
 const IndustryDetail = async ({ params }) => {
   const { slug } = await params;

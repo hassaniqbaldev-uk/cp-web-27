@@ -5,6 +5,9 @@ import ServicesGroups from "@/components/sections/ServicesGroups";
 import ServicesHero from "@/components/sections/ServicesHero";
 import Testimonials from "@/components/sections/Testimonials";
 import Work from "@/components/sections/Work";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services");
 
 const Services = () => {
   return (

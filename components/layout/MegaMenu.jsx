@@ -139,182 +139,347 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
         {/* Scrolls inside the rounded panel on short screens, so the pointer
             above it stays visible. */}
         <div className="flex max-h-(--available-height) gap-[25px] overflow-y-auto rounded-[30px] py-[30px] pr-[30px] pl-[40px]">
-          <ul className="flex w-[414px] shrink-0 flex-col gap-[20px] pt-[10px]">
-            {categories.map(
-              ({ id, title, description, icon, iconWidth, iconHeight }) => {
-                const isActive = id === activeId;
+          {menu.layout === "sectors" ? (
+            <SectorsPanel
+              categories={categories}
+              cta={cta}
+              activeId={activeId}
+              setActiveId={setActiveId}
+              close={close}
+            />
+          ) : (
+            <>
+              <ul className="flex w-[414px] shrink-0 flex-col gap-[20px] pt-[10px]">
+                {categories.map(
+                  ({ id, title, description, icon, iconWidth, iconHeight }) => {
+                    const isActive = id === activeId;
 
-                return (
-                  <li key={id} className="relative">
-                    <button
-                      type="button"
-                      aria-pressed={isActive}
-                      onClick={() => setActiveId(id)}
-                      onMouseEnter={() => setActiveId(id)}
-                      onFocus={() => setActiveId(id)}
-                      className={`flex h-[104px] w-full cursor-pointer items-center gap-[15px] rounded-[20px] p-[20px] text-left transition-colors duration-300 ${
-                        isActive
-                          ? "bg-black text-white"
-                          : "bg-[#F3F3F3] text-black"
-                      }`}
-                    >
-                      <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white">
-                        {typeof icon === "string" ? (
-                          <Image
-                            src={icon}
-                            alt=""
-                            width={iconWidth}
-                            height={iconHeight}
-                            style={{ height: iconHeight }}
-                            className="w-auto"
-                          />
-                        ) : (
-                          <IconComponent icon={icon} />
-                        )}
-                      </span>
-
-                      <span>
-                        <span
-                          className={`block text-[22px] leading-[1.1] font-extrabold tracking-[-0.04em] ${
-                            isActive ? "text-white" : "text-[#242424]"
+                    return (
+                      <li key={id} className="relative">
+                        <button
+                          type="button"
+                          aria-pressed={isActive}
+                          onClick={() => setActiveId(id)}
+                          onMouseEnter={() => setActiveId(id)}
+                          onFocus={() => setActiveId(id)}
+                          className={`flex h-[104px] w-full cursor-pointer items-center gap-[15px] rounded-[20px] p-[20px] text-left transition-colors duration-300 ${
+                            isActive
+                              ? "bg-black text-white"
+                              : "bg-[#F3F3F3] text-black"
                           }`}
                         >
-                          {title}
-                        </span>
+                          <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white">
+                            {typeof icon === "string" ? (
+                              <Image
+                                src={icon}
+                                alt=""
+                                width={iconWidth}
+                                height={iconHeight}
+                                style={{ height: iconHeight }}
+                                className="w-auto"
+                              />
+                            ) : (
+                              <IconComponent icon={icon} />
+                            )}
+                          </span>
 
-                        <span className="mt-[5px] block text-[14px] leading-[20px]">
-                          {description}
-                        </span>
-                      </span>
-                    </button>
+                          <span>
+                            <span
+                              className={`block text-[22px] leading-[1.1] font-extrabold tracking-[-0.04em] ${
+                                isActive ? "text-white" : "text-[#242424]"
+                              }`}
+                            >
+                              {title}
+                            </span>
 
-                    {/* Points from the active group to its pages. */}
-                    {isActive && (
-                      <span
-                        aria-hidden
-                        className="absolute top-1/2 left-full h-[16.491px] w-[11.316px] -translate-y-1/2 bg-black [clip-path:polygon(0_0,100%_50%,0_100%)]"
-                      />
-                    )}
-                  </li>
-                );
-              },
-            )}
-          </ul>
+                            <span className="mt-[5px] block text-[14px] leading-[20px]">
+                              {description}
+                            </span>
+                          </span>
+                        </button>
 
-          <div className="flex flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[35px] pt-[35px] pb-[32px]">
-            <p className="text-[35px] leading-[26px] font-bold tracking-[-0.04em] text-[#111114]">
-              {active.title}
-            </p>
+                        {/* Points from the active group to its pages. */}
+                        {isActive && (
+                          <span
+                            aria-hidden
+                            className="absolute top-1/2 left-full h-[16.491px] w-[11.316px] -translate-y-1/2 bg-black [clip-path:polygon(0_0,100%_50%,0_100%)]"
+                          />
+                        )}
+                      </li>
+                    );
+                  },
+                )}
+              </ul>
 
-            {/* Every group's list sits in the same grid cell and only the active
+              <div className="flex flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[35px] pt-[35px] pb-[32px]">
+                <p className="text-[35px] leading-[26px] font-bold tracking-[-0.04em] text-[#111114]">
+                  {active.title}
+                </p>
+
+                {/* Every group's list sits in the same grid cell and only the active
                 one shows, so the panel keeps the tallest group's height while
                 hovering between groups. */}
-            <div className="mt-[33px] mb-[24px] grid">
-              {categories.map(({ id, items }) => {
-                const isActive = id === activeId;
+                <div className="mt-[33px] mb-[24px] grid">
+                  {categories.map(({ id, items }) => {
+                    const isActive = id === activeId;
 
-                return (
-                  <ul
-                    key={id}
-                    aria-hidden={!isActive}
-                    inert={!isActive}
-                    className={`grid grid-cols-2 content-start gap-x-[30px] [grid-area:1/1] ${
-                      isActive ? "" : "invisible"
-                    }`}
+                    return (
+                      <ul
+                        key={id}
+                        aria-hidden={!isActive}
+                        inert={!isActive}
+                        className={`grid grid-cols-2 content-start gap-x-[30px] [grid-area:1/1] ${
+                          isActive ? "" : "invisible"
+                        }`}
+                      >
+                        {items.map(
+                          (
+                            {
+                              label: itemLabel,
+                              description,
+                              href,
+                              icon: Icon,
+                              iconSrc,
+                            },
+                            index,
+                          ) => {
+                            // Rules sit between items in the same column, not
+                            // after the last one.
+                            const isLastInColumn =
+                              index + COLUMNS >= items.length;
+
+                            return (
+                              <li
+                                key={href}
+                                className={`${index >= COLUMNS ? "pt-[16px]" : ""} ${
+                                  isLastInColumn
+                                    ? ""
+                                    : "border-b border-black/18 pb-[16px]"
+                                }`}
+                              >
+                                <Link
+                                  href={href}
+                                  onClick={close}
+                                  className="group/item flex items-start gap-[15px]"
+                                >
+                                  <span className="flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:bg-black group-hover/item:text-white">
+                                    {iconSrc ? (
+                                      <Image
+                                        src={iconSrc}
+                                        alt=""
+                                        width={19}
+                                        height={18}
+                                        className="h-[18px] w-auto group-hover/item:invert"
+                                      />
+                                    ) : (
+                                      <Icon size={18} />
+                                    )}
+                                  </span>
+
+                                  <span className="pt-[3.3px]">
+                                    <span className="block text-[18px] leading-[20px] font-bold tracking-[-0.02em] text-[#111114]">
+                                      {itemLabel}
+                                    </span>
+
+                                    <span className="mt-[3px] block text-[14px] leading-[18px] text-[#6b6b76]">
+                                      {description}
+                                    </span>
+                                  </span>
+                                </Link>
+                              </li>
+                            );
+                          },
+                        )}
+                      </ul>
+                    );
+                  })}
+                </div>
+
+                {/* Text on the left, the booking button on the right. */}
+                <div className="mt-auto flex items-center justify-between gap-[30px] rounded-[20px] bg-[linear-gradient(205.66deg,#EC9122_0%,#EC3593_98.87%)] px-[30px] py-[24px] text-white">
+                  <div>
+                    <p className="text-[18px] leading-[1.1] font-extrabold tracking-[-0.04em]">
+                      {cta.title} {cta.titleSecondLine}
+                    </p>
+
+                    <p className="mt-[8px] text-[14px] leading-[18px] tracking-[-0.02em]">
+                      {cta.description}
+                    </p>
+                  </div>
+
+                  <BookCallButton
+                    onClick={close}
+                    className="group hover:bg-dark-pink shrink-0 gap-[10px] rounded-[60px] bg-white px-[30px] py-[15px] text-[14px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase transition-colors duration-300 ease-out hover:text-white"
                   >
-                    {items.map(
-                      (
-                        {
-                          label: itemLabel,
-                          description,
-                          href,
-                          icon: Icon,
-                          iconSrc,
-                        },
-                        index,
-                      ) => {
-                        // Rules sit between items in the same column, not
-                        // after the last one.
-                        const isLastInColumn = index + COLUMNS >= items.length;
+                    {cta.label}
 
-                        return (
-                          <li
-                            key={href}
-                            className={`${index >= COLUMNS ? "pt-[16px]" : ""} ${
-                              isLastInColumn
-                                ? ""
-                                : "border-b border-black/18 pb-[16px]"
-                            }`}
-                          >
-                            <Link
-                              href={href}
-                              onClick={close}
-                              className="group/item flex items-start gap-[15px]"
-                            >
-                              <span className="flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:bg-black group-hover/item:text-white">
-                                {iconSrc ? (
-                                  <Image
-                                    src={iconSrc}
-                                    alt=""
-                                    width={19}
-                                    height={18}
-                                    className="h-[18px] w-auto group-hover/item:invert"
-                                  />
-                                ) : (
-                                  <Icon size={18} />
-                                )}
-                              </span>
-
-                              <span className="pt-[3.3px]">
-                                <span className="block text-[18px] leading-[20px] font-bold tracking-[-0.02em] text-[#111114]">
-                                  {itemLabel}
-                                </span>
-
-                                <span className="mt-[3px] block text-[14px] leading-[18px] text-[#6b6b76]">
-                                  {description}
-                                </span>
-                              </span>
-                            </Link>
-                          </li>
-                        );
-                      },
-                    )}
-                  </ul>
-                );
-              })}
-            </div>
-
-            {/* Text on the left, the booking button on the right. */}
-            <div className="mt-auto flex items-center justify-between gap-[30px] rounded-[20px] bg-[linear-gradient(205.66deg,#EC9122_0%,#EC3593_98.87%)] px-[30px] py-[24px] text-white">
-              <div>
-                <p className="text-[18px] leading-[1.1] font-extrabold tracking-[-0.04em]">
-                  {cta.title} {cta.titleSecondLine}
-                </p>
-
-                <p className="mt-[8px] text-[14px] leading-[18px] tracking-[-0.02em]">
-                  {cta.description}
-                </p>
+                    <ArrowUpRight
+                      size={14}
+                      strokeWidth={2.5}
+                      className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
+                    />
+                  </BookCallButton>
+                </div>
               </div>
-
-              <BookCallButton
-                onClick={close}
-                className="group hover:bg-dark-pink shrink-0 gap-[10px] rounded-[60px] bg-white px-[30px] py-[15px] text-[14px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase transition-colors duration-300 ease-out hover:text-white"
-              >
-                {cta.label}
-
-                <ArrowUpRight
-                  size={14}
-                  strokeWidth={2.5}
-                  className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
-                />
-              </BookCallButton>
-            </div>
-          </div>
+            </>
+          )}
         </div>
       </PopoverContent>
     </Popover>
   );
 };
+
+// The Industries panel body: a list of sectors on the left and the active
+// sector's summary, checklist and page link on the right.
+const SectorsPanel = ({ categories, cta, activeId, setActiveId, close }) => (
+  <>
+    <ul className="flex w-[414px] shrink-0 flex-col gap-[12px] py-[10px]">
+      {categories.map(
+        ({ id, title, icon, iconWidth, iconHeight, iconInvert }) => {
+          const isActive = id === activeId;
+
+          return (
+            <li key={id}>
+              <button
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => setActiveId(id)}
+                onMouseEnter={() => setActiveId(id)}
+                onFocus={() => setActiveId(id)}
+                className={`flex h-[56.393px] w-full cursor-pointer items-center gap-[13px] rounded-[15px] px-[10px] text-left text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] transition-colors duration-300 ${
+                  isActive ? "bg-blue text-white" : "bg-[#F3F3F3] text-black"
+                }`}
+              >
+                <span className="flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white">
+                  <Image
+                    src={icon}
+                    alt=""
+                    width={iconWidth}
+                    height={iconHeight}
+                    style={{ height: 18 }}
+                    className={`w-auto max-w-[24px] object-contain ${iconInvert ? "invert" : ""}`}
+                  />
+                </span>
+
+                {title}
+              </button>
+            </li>
+          );
+        },
+      )}
+    </ul>
+
+    <div className="flex flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[30px] pt-[45px] pb-[30px]">
+      {/* Every sector's summary sits in the same grid cell and only the
+          active one shows, so the panel keeps its height while hovering. */}
+      <div className="mb-[30px] grid px-[15px]">
+        {categories.map(
+          ({ id, title, description, listTitle, items, href, linkLabel }) => {
+            const isActive = id === activeId;
+            const half = Math.ceil(items.length / 2);
+
+            return (
+              <div
+                key={id}
+                aria-hidden={!isActive}
+                inert={!isActive}
+                className={`[grid-area:1/1] ${isActive ? "" : "invisible"}`}
+              >
+                <p className="text-[35px] leading-[26px] font-bold tracking-[-0.04em] text-[#111114]">
+                  {title}
+                </p>
+
+                <p className="mt-[20px] max-w-[676px] text-[18px] leading-[24px] text-black">
+                  {description}
+                </p>
+
+                <span
+                  aria-hidden
+                  className="mt-[24px] block h-px bg-black/20"
+                />
+
+                <p className="mt-[29px] text-[16px] leading-[18px] font-bold text-black uppercase">
+                  {listTitle}
+                </p>
+
+                <div className="mt-[26px] flex">
+                  {[items.slice(0, half), items.slice(half)].map(
+                    (column, columnIndex) => (
+                      <ul
+                        key={columnIndex}
+                        className={`flex w-[301px] flex-col gap-[18px] ${
+                          columnIndex
+                            ? "border-l border-black/20 pl-[61px]"
+                            : ""
+                        }`}
+                      >
+                        {column.map((item) => (
+                          <li
+                            key={item}
+                            className="flex items-center gap-[10px] text-[16px] leading-[20px] font-medium text-[#111114]"
+                          >
+                            <span className="flex size-[16px] shrink-0 items-center justify-center">
+                              <Image
+                                src="/icons/menu-circle-tick.svg"
+                                alt=""
+                                width={14}
+                                height={14}
+                              />
+                            </span>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    ),
+                  )}
+                </div>
+
+                <Link
+                  href={href}
+                  onClick={close}
+                  className="group hover:bg-dark-pink mt-[39px] inline-flex items-center gap-[10px] rounded-[60px] bg-black px-[30px] py-[15px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase transition-colors duration-300 ease-out"
+                >
+                  {linkLabel}
+
+                  <ArrowUpRight
+                    size={14}
+                    strokeWidth={2.5}
+                    className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
+                  />
+                </Link>
+              </div>
+            );
+          },
+        )}
+      </div>
+
+      <div className="mt-auto flex items-center justify-between gap-[30px] rounded-[20px] bg-[linear-gradient(205.66deg,#EC9122_0%,#EC3593_98.87%)] p-[30px] text-white">
+        <div>
+          <p className="text-[22px] leading-[1.1] font-extrabold tracking-[-0.04em]">
+            {cta.title}
+          </p>
+
+          <p className="mt-[10px] text-[14px] leading-[18px] tracking-[-0.02em]">
+            {cta.description}
+          </p>
+        </div>
+
+        <BookCallButton
+          onClick={close}
+          className="group hover:bg-dark-pink shrink-0 gap-[10px] rounded-[60px] bg-white px-[30px] py-[15px] text-[14px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase transition-colors duration-300 ease-out hover:text-white"
+        >
+          {cta.label}
+
+          <ArrowUpRight
+            size={14}
+            strokeWidth={2.5}
+            className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
+          />
+        </BookCallButton>
+      </div>
+    </div>
+  </>
+);
 
 // Renders a react-icons group icon at the size of the design's group icons.
 const IconComponent = ({ icon: Icon }) => (

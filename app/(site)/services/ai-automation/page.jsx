@@ -9,6 +9,9 @@ import AiSafety from "@/components/sections/AiSafety";
 import Faqs from "@/components/sections/Faqs";
 import ServiceCostCalculator from "@/components/sections/ServiceCostCalculator";
 import ServicePricing from "@/components/sections/ServicePricing";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/ai-automation");
 
 const AiAutomation = () => {
   return (

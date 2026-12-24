@@ -3,6 +3,9 @@ import Footer from "@/components/layout/Footer";
 import ServiceFooterCta from "@/components/layout/ServiceFooterCta";
 import WorkHero from "@/components/sections/WorkHero";
 import WorkProjects from "@/components/sections/WorkProjects";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/work");
 
 const Work = () => {
   return (

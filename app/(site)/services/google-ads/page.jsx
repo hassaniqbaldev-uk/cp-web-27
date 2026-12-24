@@ -15,6 +15,9 @@ import GoogleAdsHero from "@/components/sections/GoogleAdsHero";
 import GoogleAdsProcess from "@/components/sections/GoogleAdsProcess";
 import ServicePricing from "@/components/sections/ServicePricing";
 import ServiceResults from "@/components/sections/ServiceResults";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/services/google-ads");
 
 const GoogleAds = () => {
   return (

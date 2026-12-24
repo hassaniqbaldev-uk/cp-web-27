@@ -8,6 +8,9 @@ import AboutTeam from "@/components/sections/AboutTeam";
 import Brands from "@/components/sections/Brands";
 import Footer from "@/components/layout/Footer";
 import AboutFooterCta from "@/components/layout/AboutFooterCta";
+import { pageMetadata } from "@/lib/seo/metadata";
+
+export const metadata = pageMetadata("/about");
 
 const About = () => {
   return (

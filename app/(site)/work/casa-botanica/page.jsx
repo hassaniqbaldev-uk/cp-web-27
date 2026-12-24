@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo/metadata";
 import { paidMediaFormServices } from "@/config/common";
 import Footer from "@/components/layout/Footer";
 import ServiceFooterCta from "@/components/layout/ServiceFooterCta";
@@ -11,6 +12,8 @@ import CasaBotanicaBrand from "@/components/sections/CasaBotanicaBrand";
 import CasaBotanicaTemplate from "@/components/sections/CasaBotanicaTemplate";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
+
+export const metadata = pageMetadata("/work/casa-botanica");
 
 const CasaBotanica = () => {
   return (

@@ -20,7 +20,7 @@ import {
   contactPhone,
   mainNavigation,
   servicesMenu,
-  solutionsMenu,
+  industriesMenu,
 } from "@/config/navigation";
 import { useLenis } from "lenis/react";
 import { ArrowRight, ChevronDown } from "lucide-react";
@@ -46,7 +46,7 @@ const NAV_LINK_CLASSNAME =
   "text-[18px] font-normal tracking-[-0.02em] capitalize transition-opacity duration-300 group-hover/nav:opacity-40 hover:opacity-100! data-popup-open:opacity-100!";
 
 // Header links that open a mega menu instead of a plain list.
-const MEGA_MENUS = { "/services": servicesMenu, "/industries": solutionsMenu };
+const MEGA_MENUS = { "/services": servicesMenu, "/industries": industriesMenu };
 
 const MENU_POSITIONER_CLASSNAME = "z-1000";
 

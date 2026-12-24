@@ -5,6 +5,7 @@ import { Container } from "../ui/Container";
 import ParticleLogo from "../ui/ParticleLogo";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 const AboutFooterCta = () => {
   return (
@@ -32,7 +33,7 @@ const AboutFooterCta = () => {
 
             <div className="flex">
               <Button
-                href="/contact"
+                href={BOOK_CALL_HREF}
                 className="mt-[45px] rounded-full bg-white px-[20px] py-[10px] text-[16px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:mt-[30px]"
               >
                 Book a 15-min call

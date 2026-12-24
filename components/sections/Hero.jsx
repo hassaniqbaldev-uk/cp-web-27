@@ -9,6 +9,7 @@ import HeroPopover from "@/components/ui/HeroPopover";
 import { heroBadges, heroPopovers, heroStats } from "@/config/common";
 import DragMarquee from "@/components/ui/DragMarquee";
 import Image from "next/image";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 // Desktop shows these in a row; phones scroll them in a drag marquee.
 const stats = heroStats.map(
@@ -92,7 +93,7 @@ const Hero = () => {
 
               <div className="flex">
                 <Button
-                  href="/contact"
+                  href={BOOK_CALL_HREF}
                   className="rounded-[60px] bg-white px-[20px] py-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[16px]"
                 >
                   Book a 15-min call

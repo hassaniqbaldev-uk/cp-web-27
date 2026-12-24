@@ -6,6 +6,7 @@ import Button from "../ui/Button";
 import ContactForm from "../ui/ContactForm";
 import { Container } from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 // Default title is the home page's; other pages pass their own.
 const defaultTitle = (
@@ -64,7 +65,7 @@ const HomeFooterCta = ({ title = defaultTitle }) => {
           </p>
 
           <Button
-            href="/contact"
+            href={BOOK_CALL_HREF}
             className="mt-[30px] w-full rounded-[60px] bg-white px-[20px] py-[15px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:mt-[24px] max-sm:text-[16px]"
           >
             Book a 15-min call

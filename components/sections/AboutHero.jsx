@@ -10,6 +10,7 @@ import ScrollLink from "../ui/ScrollLink";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 const BLUR_LAYERS = [0.7, 1.4, 2.8, 5.6, 11.25, 22.5, 45, 90];
 
@@ -56,7 +57,7 @@ const AboutHero = () => {
 
               <div className="flex">
                 <Button
-                  href="/contact"
+                  href={BOOK_CALL_HREF}
                   className="mt-[30px] rounded-full bg-black px-[20px] py-[10px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[24px]"
                 >
                   Book a 15-min call

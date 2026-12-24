@@ -7,6 +7,7 @@ import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 const ItemCard = ({ title, description, className = "" }) => (
   <div
@@ -35,7 +36,7 @@ const HowWeWork = () => {
 
             <div className="flex">
               <Button
-                href="/contact"
+                href={BOOK_CALL_HREF}
                 className="min-w-max rounded-[60px] bg-black px-[20px] py-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:text-[16px]"
               >
                 Book a 15-min call

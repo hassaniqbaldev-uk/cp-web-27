@@ -1,3 +1,4 @@
+import { BOOK_CALL_HREF } from "@/lib/cal";
 import {
   Ban,
   CalendarClock,
@@ -3636,7 +3637,7 @@ export const googleAdsPricingPlans = [
     includes:
       "Search campaign · Keyword and negative keyword lists · Conversion tracking · Monthly report.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
   },
   {
     id: "growth",
@@ -3650,7 +3651,7 @@ export const googleAdsPricingPlans = [
     includes:
       "Everything in Starter · Shopping or Performance Max · Remarketing · Monthly call.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
     featured: true,
   },
   {
@@ -3665,7 +3666,7 @@ export const googleAdsPricingPlans = [
     includes:
       "Everything in Growth · Several campaigns and locations · Landing page testing · Fortnightly check-ins.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
   },
 ];
 
@@ -3828,7 +3829,7 @@ export const metaAdsPricingPlans = [
     includes:
       "One campaign · Ad copy and static creative · Pixel and conversion tracking · Monthly report.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
   },
   {
     id: "growth",
@@ -3841,7 +3842,7 @@ export const metaAdsPricingPlans = [
     includes:
       "Everything in Starter · Short video direction · Remarketing · Creative tested weekly · Monthly call.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
     featured: true,
   },
   {
@@ -3855,7 +3856,7 @@ export const metaAdsPricingPlans = [
     includes:
       "Everything in Growth · Several campaigns · Landing page testing · Fortnightly check-ins.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
   },
 ];
 
@@ -4306,7 +4307,7 @@ export const webflowPricingPlans = [
     includes:
       "Custom design · Up to [5] pages · Contact form · SEO basics · Training.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
   },
   {
     id: "business",
@@ -4318,7 +4319,7 @@ export const webflowPricingPlans = [
     includes:
       "Everything in Starter · CMS collections · Integrations · More pages · Interactions.",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
     featured: true,
   },
   {
@@ -4590,7 +4591,7 @@ export const paidMediaPricingPlans = [
     includes:
       "Everything in both · One combined monthly report · Budget moved between channels based on results",
     ctaLabel: "Book a 15-min call",
-    ctaHref: "/contact",
+    ctaHref: BOOK_CALL_HREF,
   },
 ];
 
@@ -7579,7 +7580,7 @@ export const casaBotanicaResults = {
   caption:
     "Measured over the first six months after launch. Source: booking system and Google Search Console.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
 };
 
 export const casaBotanicaTestimonial = {
@@ -7609,7 +7610,7 @@ export const casaBotanicaCta = {
   description:
     "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
   image: "/images/work/casa-botanica/cta-laptop.png",
   imageAlt: "Casa Botanica website on two laptops",
   scrollBackLabel: "Scroll to back",
@@ -7721,7 +7722,7 @@ export const teleqoTechResults = {
   caption:
     "We still look after Teleqo's SEO and content, with new industry pages planned to win more search traffic.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
 };
 
 export const teleqoTechTestimonial = {
@@ -7750,7 +7751,7 @@ export const teleqoTechCta = {
   description:
     "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
   image: "/images/work/teleqo-tech/cta-laptop.png",
   imageAlt: "Teleqo Tech website on a laptop",
   scrollBackLabel: "Scroll to back",
@@ -7873,7 +7874,7 @@ export const ivyDukeResults = {
   caption:
     "We still look after Teleqo's SEO and content, with new industry pages planned to win more search traffic.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
 };
 
 export const ivyDukeCta = {
@@ -7882,7 +7883,7 @@ export const ivyDukeCta = {
   description:
     "We'll audit your shop and show you where shoppers drop off, from the product page to the checkout.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
   image: "/images/work/ivy-duke/cta-bean-bag.png",
   imageAlt: "Ivy & Duke website on a laptop",
   scrollBackLabel: "Scroll to back",
@@ -8014,7 +8015,7 @@ export const sunboxResults = {
   caption:
     "Sunbox is on a monthly plan with us, covering site updates, content and Google Ads.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
 };
 
 export const sunboxCta = {
@@ -8023,7 +8024,7 @@ export const sunboxCta = {
   description:
     "We'll build a site that shows the craft and makes it easy to enquire.",
   ctaLabel: "Book a 15-min call",
-  ctaHref: "/contact",
+  ctaHref: BOOK_CALL_HREF,
   image: "/images/work/sunbox/cta-laptop.png",
   imageAlt: "A laptop showing the Sunbox Campers website, resting on a tyre",
   scrollBackLabel: "Scroll to back",

@@ -11,6 +11,7 @@ import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 // Desktop shows these in a row; tablets and phones scroll them in a drag marquee.
 const stats = googleAdsHeroStats.map(
@@ -77,7 +78,7 @@ const GoogleAdsHero = () => {
 
               <div className="flex">
                 <Button
-                  href="/contact"
+                  href={BOOK_CALL_HREF}
                   className="rounded-[60px] bg-white px-[20px] py-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[15px]"
                 >
                   Book a 15-min call

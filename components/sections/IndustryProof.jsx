@@ -1,18 +1,16 @@
-import { recruitmentProofStats } from "@/config/common";
 import Image from "next/image";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-// Placeholder: no Amnis case study page yet, so this goes to the work listing.
-const CASE_STUDY_HREF = "/work";
+const IndustryProof = ({ proof }) => {
+  const { label, title, image, href, stats } = proof;
 
-const RecruitmentProof = () => {
   return (
     <>
       <Section
-        id="recruitment-proof"
+        id="industry-proof"
         className="pt-[140px] pb-[140px] max-xl:pt-[100px] max-xl:pb-[100px] max-sm:pt-[70px] max-sm:pb-[70px]"
       >
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
@@ -27,28 +25,27 @@ const RecruitmentProof = () => {
           />
 
           <div className="mt-[80px] flex items-center gap-[84px] rounded-[20px] bg-white p-[30px] shadow-[16px_16px_124px_0px_#00000017] max-xl:mt-[50px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:mt-[30px] max-sm:gap-[30px] max-sm:p-[16px] max-sm:pb-[30px]">
-            <div className="relative h-[514px] w-[562px] shrink-0 overflow-hidden rounded-[20px] bg-[linear-gradient(216deg,#fff1cf_0%,#ffda7d_100%)] max-xl:aspect-[16/10] max-xl:h-auto max-xl:w-full max-sm:aspect-[562/514] max-sm:rounded-[14px]">
-              {/* Amnis site mockups exported from Figma. */}
+            <div className="bg-grey relative h-[514px] w-[562px] shrink-0 overflow-hidden rounded-[20px] max-xl:aspect-[16/10] max-xl:h-auto max-xl:w-full max-sm:aspect-[562/514] max-sm:rounded-[14px]">
               <Image
-                src="/images/industries/amnis-recruitment-mockups.png"
-                alt="Amnis Recruitment website pages"
+                src={image.src}
+                alt={image.alt}
                 fill
                 sizes="(max-width: 1279px) 100vw, 562px"
-                className="object-cover"
+                className={image.className}
               />
             </div>
 
             <div className="flex flex-col items-start max-sm:px-[8px]">
               <p className="text-[18px] leading-[18px] font-bold tracking-[0.06em] text-black/95 uppercase max-sm:text-[15px]">
-                Amnis Recruitment
+                {label}
               </p>
 
               <h3 className="mt-[20px] max-w-[410px] text-[34px] leading-[41px] font-bold tracking-[-0.06em] text-black max-xl:max-w-none max-sm:mt-[14px] max-sm:text-[26px] max-sm:leading-[32px]">
-                Three divisions, one site for clients and candidates
+                {title}
               </h3>
 
               <ul className="mt-[40px] flex flex-col gap-[17px] max-sm:mt-[30px] max-sm:gap-[14px]">
-                {recruitmentProofStats.map(({ id, label, text }, index) => (
+                {stats.map(({ id, label, text }, index) => (
                   <li
                     key={id}
                     className="flex items-center gap-[18px] max-sm:gap-[14px]"
@@ -65,7 +62,7 @@ const RecruitmentProof = () => {
               </ul>
 
               <Button
-                href={CASE_STUDY_HREF}
+                href={href}
                 className="mt-[40px] rounded-[60px] bg-black px-[30px] py-[15px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[30px] max-sm:px-[22px] max-sm:py-[12px] max-sm:text-[15px]"
               >
                 Read the case study
@@ -78,4 +75,4 @@ const RecruitmentProof = () => {
   );
 };
 
-export default RecruitmentProof;
+export default IndustryProof;

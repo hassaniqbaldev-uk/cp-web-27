@@ -1,6 +1,5 @@
 "use client";
 
-import { recruitmentBuilds } from "@/config/common";
 import Image from "next/image";
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -32,11 +31,11 @@ const BuildCard = ({ icon, title, description }) => (
   </div>
 );
 
-const RecruitmentBuild = () => {
+const IndustryBuild = ({ title, cta, items }) => {
   return (
     <>
       <Section
-        id="recruitment-build"
+        id="industry-build"
         className="relative overflow-hidden pt-[140px] pb-[140px] max-xl:pt-[100px] max-xl:pb-[100px] max-sm:pt-[70px] max-sm:pb-[70px]"
       >
         <Image
@@ -49,12 +48,12 @@ const RecruitmentBuild = () => {
         <Container className="relative z-10 flex flex-col items-center max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
-            title="What we build for recruiters"
+            title={title}
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[40px]"
           />
 
           <ul className="mt-[60px] grid w-full grid-cols-3 gap-[33px] max-xl:hidden">
-            {recruitmentBuilds.map((build) => (
+            {items.map((build) => (
               <li key={build.id}>
                 <BuildCard {...build} />
               </li>
@@ -78,7 +77,7 @@ const RecruitmentBuild = () => {
               }}
               className="pb-[40px]!"
             >
-              {recruitmentBuilds.map((build) => (
+              {items.map((build) => (
                 <SwiperSlide key={build.id} className="h-auto!">
                   <BuildCard {...build} />
                 </SwiperSlide>
@@ -87,10 +86,10 @@ const RecruitmentBuild = () => {
           </div>
 
           <Button
-            href="/services/website-design-development"
+            href={cta.href}
             className="mt-[50px] rounded-[60px] bg-black px-[30px] py-[15px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-xl:mt-[30px] max-sm:mt-[40px] max-sm:px-[22px] max-sm:py-[12px] max-sm:text-[15px]"
           >
-            See our web services
+            {cta.label}
           </Button>
         </Container>
       </Section>
@@ -98,4 +97,4 @@ const RecruitmentBuild = () => {
   );
 };
 
-export default RecruitmentBuild;
+export default IndustryBuild;

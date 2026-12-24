@@ -1,4 +1,3 @@
-import { recruitmentHeroFeatures } from "@/config/common";
 import Image from "next/image";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
@@ -7,8 +6,8 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 // Desktop spreads these across one row; tablets and phones scroll them in a drag marquee.
-const features = recruitmentHeroFeatures.map(
-  ({ id, icon, title, description }) => (
+const renderFeatures = (items) =>
+  items.map(({ id, icon, title, description }) => (
     <div key={id} className="flex items-center gap-[20px] max-sm:gap-[14px]">
       <span className="flex size-[102px] shrink-0 items-center justify-center rounded-full bg-white/25 max-sm:size-[70px]">
         <Image
@@ -31,14 +30,16 @@ const features = recruitmentHeroFeatures.map(
         </p>
       </div>
     </div>
-  ),
-);
+  ));
 
-const RecruitmentHero = () => {
+const IndustryHero = ({ hero, features: featureItems }) => {
+  const features = renderFeatures(featureItems);
+  const { gradient, rest, subtitle, image, card } = hero;
+
   return (
     <>
       <Section
-        id="recruitment-hero"
+        id="industry-hero"
         className="relative overflow-hidden bg-black pt-[182px] pb-[60px] max-xl:pt-[150px] max-sm:pt-[130px] max-sm:pb-[40px]"
       >
         <Image
@@ -57,15 +58,13 @@ const RecruitmentHero = () => {
                 title={
                   <>
                     <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-                      Recruitment <br className="max-sm:hidden" />
-                      websites
+                      {gradient}
                     </span>{" "}
-                    that <br />
-                    fill roles.
+                    {rest}
                   </>
                 }
-                titleClassName="text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
-                subtitle="Separate routes for employers and candidates, jobs that are easy to find, CV upload in a few taps, and your compliance shown where clients can see it."
+                titleClassName="max-w-[560px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
+                subtitle={subtitle}
                 subtitleClassName="mt-[25px] max-w-[457px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-xl:mx-auto max-sm:mt-[20px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
@@ -86,12 +85,12 @@ const RecruitmentHero = () => {
               whole group down and shrink the cards from their outer corners. */}
             <div className="relative h-[467px] w-[617px] shrink-0 max-xl:mx-auto max-sm:aspect-[617/467] max-sm:h-auto max-sm:w-full">
               <Image
-                src="/images/industries/magnifier-recruitment-hero.png"
-                alt="3D magnifying glass over a candidate icon"
-                width={691}
-                height={737}
+                src={image.src}
+                alt={image.alt}
+                width={image.width}
+                height={image.height}
                 priority
-                className="pointer-events-none absolute top-0 left-[78px] h-full w-[438px] max-w-none max-sm:left-[12.6%] max-sm:w-[71%]"
+                className="pointer-events-none absolute top-0 left-[78px] h-full w-[438px] max-w-none object-contain max-sm:left-[12.6%] max-sm:w-[71%]"
               />
 
               <div className="gradient-border absolute top-[17px] left-[415px] z-10 flex w-[202px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[26px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[2%] max-sm:right-[-8px] max-sm:left-auto max-sm:origin-top-right max-sm:scale-[0.62]">
@@ -105,16 +104,15 @@ const RecruitmentHero = () => {
                 </span>
               </div>
 
-              {/* Placeholder: Meta ads copy carried over in the Figma design. */}
               <div className="gradient-border absolute top-[281px] left-0 z-10 flex w-[202px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[26px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[58%] max-sm:left-[-8px] max-sm:origin-top-left max-sm:scale-[0.62]">
-                <span className="text-[20px] leading-[26px] font-bold tracking-[-0.07em] whitespace-nowrap text-white">
-                  Meta ads from <br />
-                  <span className="text-orange">£500</span> a month + <br />
-                  ad spend.
+                <span className="text-[20px] leading-[26px] font-bold tracking-[-0.07em] text-balance text-white">
+                  {card.before}
+                  <span className="text-orange">{card.highlight}</span>
+                  {card.after}
                 </span>
 
                 <span className="mt-[11px] text-[12px] leading-[16px] tracking-[-0.02em] text-white">
-                  Creative and copy included.
+                  {card.note}
                 </span>
               </div>
             </div>
@@ -142,4 +140,4 @@ const RecruitmentHero = () => {
   );
 };
 
-export default RecruitmentHero;
+export default IndustryHero;

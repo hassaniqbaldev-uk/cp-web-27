@@ -1,6 +1,5 @@
 "use client";
 
-import { recruitmentProblems } from "@/config/common";
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -29,11 +28,11 @@ const ProblemCard = ({ title, fix, index }) => (
   </div>
 );
 
-const RecruitmentProblems = () => {
+const IndustryProblems = ({ intro, items }) => {
   return (
     <>
       <Section
-        id="recruitment-problems"
+        id="industry-problems"
         className="pt-[140px] pb-[140px] max-xl:pt-[100px] max-xl:pb-[100px] max-sm:pt-[70px] max-sm:pb-[70px]"
       >
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
@@ -44,13 +43,12 @@ const RecruitmentProblems = () => {
             />
 
             <p className="text-text-body w-[560px] text-[22px] leading-[29px] font-medium tracking-[-0.02em] max-xl:w-auto max-xl:max-w-[560px] max-sm:text-[16px] max-sm:leading-[24px]">
-              The same four problems come up with almost every recruiter we talk
-              to. Here is what we do about each one.
+              {intro}
             </p>
           </div>
 
           <ul className="mt-[50px] grid grid-cols-2 gap-x-[33px] gap-y-[35px] max-xl:hidden">
-            {recruitmentProblems.map(({ id, title, fix }, index) => (
+            {items.map(({ id, title, fix }, index) => (
               <li key={id}>
                 <ProblemCard title={title} fix={fix} index={index} />
               </li>
@@ -74,7 +72,7 @@ const RecruitmentProblems = () => {
               }}
               className="pb-[40px]!"
             >
-              {recruitmentProblems.map(({ id, title, fix }, index) => (
+              {items.map(({ id, title, fix }, index) => (
                 <SwiperSlide key={id} className="h-auto!">
                   <ProblemCard title={title} fix={fix} index={index} />
                 </SwiperSlide>
@@ -87,4 +85,4 @@ const RecruitmentProblems = () => {
   );
 };
 
-export default RecruitmentProblems;
+export default IndustryProblems;

@@ -4,11 +4,13 @@ import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import Starfield from "../ui/Starfield";
 
-const RecruitmentDivisions = () => {
+const IndustryBanner = ({ banner }) => {
+  const { title, text, ctaLabel } = banner;
+
   return (
     <>
       <Section
-        id="recruitment-divisions"
+        id="industry-banner"
         className="pt-[150px] pb-[140px] max-xl:pt-[100px] max-xl:pb-[100px] max-sm:pt-[70px] max-sm:pb-[70px]"
       >
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
@@ -20,19 +22,18 @@ const RecruitmentDivisions = () => {
 
             <div className="relative z-10 max-w-[564px] max-xl:max-w-[600px]">
               <h2 className="max-w-[445px] text-[44px] leading-[52px] font-extrabold tracking-[-0.05em] text-white max-xl:mx-auto max-sm:text-[30px] max-sm:leading-[36px]">
-                Running more than one division or brand?
+                {title}
               </h2>
 
               <p className="mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]">
-                One site with a section for each sector, or a family of sites
-                sharing one job feed. We&apos;ll tell you which suits you.
+                {text}
               </p>
 
               <Button
                 href="/contact"
                 className="mt-[50px] rounded-[60px] bg-white px-[30px] py-[15px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:mt-[30px] max-sm:px-[22px] max-sm:py-[12px] max-sm:text-[15px]"
               >
-                Book a free call
+                {ctaLabel}
               </Button>
             </div>
 
@@ -55,4 +56,4 @@ const RecruitmentDivisions = () => {
   );
 };
 
-export default RecruitmentDivisions;
+export default IndustryBanner;

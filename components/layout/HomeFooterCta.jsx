@@ -30,7 +30,7 @@ const HomeFooterCta = ({ title = defaultTitle }) => {
       />
 
       <div className="mt-[45px] flex items-stretch justify-center gap-[30px] max-xl:flex-col max-xl:gap-[20px] max-sm:mt-[35px]">
-        <div className="w-[740px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:p-[20px]">
+        <div className="w-[740px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:px-[20px]">
           <ContactForm />
         </div>
 

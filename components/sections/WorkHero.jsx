@@ -32,9 +32,9 @@ const WorkHero = () => {
           className="pointer-events-none absolute top-0 right-0 z-0 h-[1147px] w-[765px] max-w-none mix-blend-lighten"
         />
 
-        <Starfield className="absolute top-0 left-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)]" />
+        <Starfield className="absolute top-0 left-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)] max-sm:hidden" />
 
-        <Starfield className="absolute top-0 right-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)]" />
+        <Starfield className="absolute top-0 right-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)] max-sm:hidden" />
 
         <Container className="relative z-10 flex flex-col items-center max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading

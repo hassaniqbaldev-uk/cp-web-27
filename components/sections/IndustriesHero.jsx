@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Button from "../ui/Button";
+import ParticleLogo from "../ui/ParticleLogo";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -19,8 +20,8 @@ const IndustriesHero = () => {
           className="pointer-events-none z-0 object-cover"
         />
 
-        <Container className="relative z-10 max-xl:px-[40px] max-sm:px-[20px]">
-          <div className="flex w-[460px] flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
+        <Container className="relative z-10 flex items-center justify-between gap-[40px] max-xl:flex-col max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="flex w-[460px] shrink-0 flex-col items-start max-xl:w-full max-xl:items-center max-xl:text-center">
             <SectionHeading
               as="h1"
               title={
@@ -51,6 +52,12 @@ const IndustriesHero = () => {
               {"  "}4.9/5 from 120+ clients on Clutch
             </p>
           </div>
+
+          {/* Briefcase in the same interactive particles as the home hero logo. */}
+          <ParticleLogo
+            svgSrc="/images/common/briefcase-particle.svg"
+            className="my-[-80px] aspect-square w-[540px] max-xl:my-0 max-xl:w-[min(480px,100%)] max-sm:w-full"
+          />
         </Container>
       </Section>
     </>

@@ -18,6 +18,12 @@ export const pageSeo = {
     description:
       "Tell us about your project. Call 0161 820 2667, email hello@cp.agency or book a free 15-minute call with our team.",
   },
+  // Placeholder: /call is not in the SEO document yet; drafted until it is.
+  "/call": {
+    title: "Book a 15-Minute Call | CreativePixels",
+    description:
+      "Pick a time for a free 15-minute call with Hassan, our founder. Tell us about your website or project and get honest advice on the next step.",
+  },
   "/website-review": {
     title: "Free Website Audit | CreativePixels",
     description:

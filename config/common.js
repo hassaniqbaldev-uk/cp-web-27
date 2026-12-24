@@ -1013,7 +1013,7 @@ export const contactLinks = [
     id: "schedule",
     icon: CalendarClock,
     label: "Schedule a time",
-    href: "/contact",
+    href: "/call",
   },
 ];
 

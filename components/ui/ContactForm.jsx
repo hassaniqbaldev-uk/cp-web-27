@@ -92,7 +92,7 @@ const ContactForm = ({ showAssurances = false }) => {
       <div className="relative">
         <label
           htmlFor="contact-project"
-          className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
+          className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:text-[12px]"
         >
           Tell us about your project{" "}
           <span className="text-text-body font-medium">(required)</span>

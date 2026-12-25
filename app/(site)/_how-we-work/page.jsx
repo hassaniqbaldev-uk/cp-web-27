@@ -1,3 +1,6 @@
+// Hidden until launch: the "_" folder prefix keeps this page out of routing.
+// Rename the folder back to "how-we-work" to put /how-we-work live again.
+
 import { howWeWorkFaqs } from "@/config/common";
 import BookCall from "@/components/sections/BookCall";
 import Faqs from "@/components/sections/Faqs";

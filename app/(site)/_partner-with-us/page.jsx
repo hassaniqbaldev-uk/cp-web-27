@@ -1,3 +1,6 @@
+// Hidden until launch: the "_" folder prefix keeps this page out of routing.
+// Rename the folder back to "partner-with-us" to put /partner-with-us live again.
+
 import { partnerFaqs, partnerReview, partnerShowcase } from "@/config/common";
 import BookCall from "@/components/sections/BookCall";
 import Faqs from "@/components/sections/Faqs";

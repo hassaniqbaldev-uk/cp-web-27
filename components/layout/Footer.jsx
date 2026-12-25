@@ -4,6 +4,7 @@ import Link from "next/link";
 import FooterNav from "./FooterNav";
 import HomeFooterCta from "./HomeFooterCta";
 import { Container } from "../ui/Container";
+import TiltOnCursor from "../ui/TiltOnCursor";
 
 // The footer uses its own white icon files; other places keep the shared
 // contactLinks icons.
@@ -31,13 +32,15 @@ const Footer = ({ cta = <HomeFooterCta /> }) => {
             href="/"
             className="absolute top-[-50px] left-0 max-xl:left-[40px] max-sm:top-[-40px] max-sm:left-[20px]"
           >
-            <Image
-              src="/images/common/cp-3d-logo-footer.png"
-              alt="CreativePixels"
-              width={152}
-              height={165}
-              className="h-[165px] w-auto max-sm:h-[105px]"
-            />
+            <TiltOnCursor>
+              <Image
+                src="/images/common/cp-3d-logo-footer.png"
+                alt="CreativePixels"
+                width={152}
+                height={165}
+                className="h-[165px] w-auto max-sm:h-[105px]"
+              />
+            </TiltOnCursor>
           </Link>
 
           <div className="flex items-end justify-between gap-[45px] max-xl:flex-col max-xl:items-start max-xl:gap-[50px] max-sm:gap-[40px]">

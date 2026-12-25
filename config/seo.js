@@ -205,6 +205,12 @@ export const pageSeo = {
     description:
       "A website for Sunbox Campers, a campervan converter, with every enquiry tracked in HubSpot. See the design and the build.",
   },
+  // Placeholder: not in the SEO doc yet, drafted until the real copy arrives.
+  "/work/asula": {
+    title: "Asula Geospatial: Rebrand Website | CreativePixels",
+    description:
+      "How we launched New Compass’s new name, Asula Geospatial, with a WordPress site for its cloud LiDAR products and a clear route to book a demo.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

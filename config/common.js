@@ -7366,6 +7366,18 @@ export const workListingProjects = [
     service: "Website Redesign",
   },
   {
+    id: "asula",
+    client: "Asula Geospatial",
+    // Placeholder title: send the real card copy when ready.
+    title: "A new name for cloud LiDAR software, built to book demos",
+    image: "/images/work/asula-work-card.jpg",
+    imageAlt: "The Asula Geospatial website on a laptop",
+    href: "/work/asula",
+    category: "website-design",
+    industry: "Mobile Mapping",
+    service: "Website Redesign",
+  },
+  {
     id: "fultons",
     client: "Fultons Jewellery",
     title: "Website Redesign for a Jewellery Shop in Keswick",
@@ -8038,6 +8050,148 @@ export const sunboxMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["ivy-duke-dog-beds", "teleqo-tech"],
+};
+
+export const asulaHero = {
+  titleHighlight: "A new name,",
+  title: "built to book demos.",
+  description:
+    "New Compass became Asula Geospatial. We designed and built the new WordPress site for its cloud LiDAR platform, with clear pages for Asula Extract and Asula Visualize, and a route to book a demo throughout.",
+  ctaLabel: "Visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Asula Geospatial, cloud LiDAR and mobile mapping software",
+  services: [
+    "Website design in Figma",
+    "WordPress & Elementor build",
+    "Rebrand launch & motion",
+    "SEO & migration",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Asula Geospatial case study video",
+};
+
+export const asulaProblem = {
+  title: "A rebrand, and two products to explain",
+  description:
+    "New Compass was becoming Asula Geospatial, and its tools were being renamed: Ranger to Asula Extract, Pathfinder to Asula Visualize. The site had to launch the new name without losing search traffic or confusing customers.",
+  problems: [
+    "Old names and links spread across the web and partner sites",
+    "Complex cloud LiDAR software that buyers need to understand quickly",
+    "A move from the old site without losing rankings",
+  ],
+  image: "/images/work/asula/problem-devices.png",
+  imageAlt: "Asula Geospatial homepage and Asula Visualize page",
+};
+
+export const asulaBrand = {
+  title: "Designed from the",
+  titleHighlight: "new brand",
+  description:
+    "We built a design system in Figma from the Asula identity: deep green and bright green, clean Avenir Next type and the A mark, brought to life with animated logo and line drawings.",
+  image: "/images/work/asula/brand-system.png",
+  imageAlt:
+    "Asula Geospatial design system: Asula logo, Avenir Next typeface, and the Dark Grey, Green and White colour palette",
+};
+
+export const asulaPages = {
+  title: "Every product and plan,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/asula/page-1.png",
+      imageAlt: "Asula Geospatial homepage",
+      height: 527,
+    },
+    {
+      id: "visualize",
+      image: "/images/work/asula/page-2.png",
+      imageAlt: "Asula Visualize page",
+      height: 527,
+    },
+    {
+      id: "extract",
+      image: "/images/work/asula/page-3.png",
+      imageAlt: "Asula Extract page",
+      height: 528,
+    },
+    {
+      id: "practitioners",
+      image: "/images/work/asula/page-4.png",
+      imageAlt: "Asula Geospatial built by practitioners page",
+      height: 526,
+    },
+    {
+      id: "blog",
+      image: "/images/work/asula/page-5.png",
+      imageAlt: "Asula Geospatial blogs and insights page",
+      height: 528,
+    },
+  ],
+};
+
+export const asulaFeature = {
+  title: "Two products, one clear story",
+  quote:
+    "Extract maps assets from LiDAR. Visualize shares 3D data in the browser. Each has its own page and route to a demo.",
+  name: "Name",
+  role: "Owner, Asula geospatial",
+  image: "/images/work/asula/feature-laptop.png",
+  imageAlt: "Asula Geospatial homepage on a laptop",
+};
+
+export const asulaResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "new-name",
+      value: "New name",
+      label: "A notice on every page links visitors to the news",
+    },
+    {
+      id: "book-demo",
+      value: "Book a demo",
+      label: "A clear route to a demo throughout the site",
+    },
+    {
+      id: "seo-plan",
+      value: "SEO plan",
+      label: "Full audit done, with fixes rolled out by our team",
+    },
+  ],
+  image: "/images/work/asula/results.png",
+  imageAlt: "Asula Geospatial website on a laptop",
+  caption:
+    "We still look after the site, from SEO fixes to new pages such as careers.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const asulaCta = {
+  title: "Rebranding a",
+  titleHighlight: "tech product?",
+  description:
+    "We'll plan the site and the redirects, so your new name launches without losing traffic.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  // Add the CTA image here when it's ready; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const asulaMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["teleqo-tech", "sunbox"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

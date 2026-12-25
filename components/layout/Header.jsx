@@ -37,7 +37,6 @@ const HIDE_AFTER = 120;
 
 const HIDE_DELTA = 5;
 
-const MARK_WIDTH = "var(--mark-w)";
 const LOGO_WIDTH = "var(--logo-w)";
 
 const LIGHT_ROUTES = ["/about", "/partner-with-us"];
@@ -131,7 +130,7 @@ const Header = () => {
       ref={headerRef}
       className={`fixed top-0 left-0 z-999 w-full pt-[20px] transition-transform duration-300 ease-out ${
         isHidden && !open ? "-translate-y-[calc(100%+30px)]" : ""
-      } [--logo-w:145px] [--mark-w:56px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]`}
+      } [--logo-w:145px] max-xl:px-[40px] max-sm:px-[12px] max-sm:pt-[12px]`}
     >
       <Container
         className={`flex items-center justify-between rounded-[60px] border transition-all duration-300 ${
@@ -151,31 +150,21 @@ const Header = () => {
               className="hidden h-[48px] w-auto max-xl:block max-sm:h-[40px]"
             />
 
-            <span
-              style={{
-                width: isScrolled
-                  ? LOGO_WIDTH
-                  : `calc(${LOGO_WIDTH} - ${MARK_WIDTH})`,
-              }}
-              className="block overflow-hidden transition-[width] duration-500 max-xl:hidden"
-            >
-              <Image
-                src={
-                  isDark
-                    ? "/images/common/cp-logo-with-text-dark.svg"
-                    : "/images/common/cp-logo-with-text.svg"
-                }
-                alt=""
-                width={171}
-                height={65}
-                priority
-                style={{
-                  width: LOGO_WIDTH,
-                  marginLeft: isScrolled ? 0 : `calc(${MARK_WIDTH} * -1)`,
-                }}
-                className="h-auto max-w-none transition-[margin] duration-500"
-              />
-            </span>
+            {/* The full logo always shows; it only switches to the dark
+                version on a white header. */}
+            <Image
+              src={
+                isDark
+                  ? "/images/common/cp-logo-with-text-dark.svg"
+                  : "/images/common/cp-logo-with-text.svg"
+              }
+              alt=""
+              width={171}
+              height={65}
+              priority
+              style={{ width: LOGO_WIDTH }}
+              className="h-auto max-w-none max-xl:hidden"
+            />
           </Link>
 
           <span

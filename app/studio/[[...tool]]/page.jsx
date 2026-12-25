@@ -1,7 +1,7 @@
 import { NextStudio } from "next-sanity/studio";
 import config from "../../../sanity.config";
 
-// The Sanity Studio for writing blog posts. It sits outside the (site) group,
+// The Sanity Studio for writing blog posts It sits outside the (site) group,
 // so it has no site header or footer.
 export const dynamic = "force-static";
 

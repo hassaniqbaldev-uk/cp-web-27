@@ -50,7 +50,7 @@ const LegalDocumentContent = ({ sections }) => {
         className="pt-[110px] pb-[130px] max-xl:pt-[90px] max-xl:pb-[100px] max-sm:pt-[60px] max-sm:pb-[80px]"
       >
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
-          <div className="text-text-body mx-auto max-w-[850px] text-[18px] leading-[1.6] tracking-[-0.02em] max-sm:text-[16px]">
+          <div className="text-text-body text-[18px] leading-[1.6] tracking-[-0.02em] max-sm:text-[16px]">
             {sections.map(({ title, content }, index) => (
               <div
                 key={index}

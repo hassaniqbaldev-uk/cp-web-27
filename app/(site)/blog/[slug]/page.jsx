@@ -56,7 +56,7 @@ const BlogDetail = async ({ params }) => {
           className="pt-[90px] pb-[140px] max-sm:pt-[50px] max-sm:pb-[90px]"
         >
           <Container className="max-xl:px-[40px] max-sm:px-[20px]">
-            <PortableText value={post.body} className="mx-auto max-w-[790px]" />
+            <PortableText value={post.body} />
           </Container>
         </Section>
 

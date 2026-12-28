@@ -90,7 +90,7 @@ const GrowthCheck = () => {
                 </svg>
 
                 <Image
-                  src="/images/services/browser-growth-check.png"
+                  src="/images/services/browser-store-growth-check.png"
                   alt="Example online store page in a browser"
                   width={269}
                   height={299}

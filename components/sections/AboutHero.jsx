@@ -17,7 +17,7 @@ const BLUR_LAYERS = [0.7, 1.4, 2.8, 5.6, 11.25, 22.5, 45, 90];
 const BLUR_START = 12.45;
 
 const StatCard = ({ value, label }) => (
-  <div className="flex w-full items-center gap-[14px] rounded-[20px] bg-white px-[16px] py-[20px] select-none max-xl:w-[340px] max-xl:gap-[20px] max-xl:p-[20px] max-sm:w-[190px] max-sm:flex-col max-sm:items-start max-sm:gap-[6px] max-sm:p-[16px]">
+  <div className="flex w-full items-center justify-center gap-[14px] rounded-[20px] bg-white px-[16px] py-[20px] select-none max-xl:w-[340px] max-xl:gap-[20px] max-xl:p-[20px] max-sm:w-[190px] max-sm:flex-col max-sm:items-start max-sm:justify-start max-sm:gap-[6px] max-sm:p-[16px]">
     <p className="shrink-0 text-[65px] font-extrabold tracking-[-0.07em] text-black max-sm:text-[36px] max-sm:leading-[40px]">
       <CountUp value={value} />
     </p>

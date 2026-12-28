@@ -3471,7 +3471,7 @@ export const googleAdsFit = [
     id: "good-fit",
     title: "Good fit:",
     description:
-      "People already search for what you sell, you can handle more enquiries, and you have at least [£500 to £1,000] a month for ad spend on top of our fee.",
+      "People already search for what you sell, you can handle more enquiries, and you have at least £500 to £1,000 a month for ad spend on top of our fee.",
     cta: { label: "Get audit", href: "/contact" },
   },
   {
@@ -3485,7 +3485,7 @@ export const googleAdsFit = [
     id: "not-a-fit",
     title: "Not a fit:",
     description:
-      "Nobody searches for your product yet, or the budget is under [£500] a month. We’ll suggest SEO or Meta ads instead.",
+      "Nobody searches for your product yet, or the budget is under £500 a month. We’ll suggest SEO or Meta ads instead.",
     cta: { label: "Get audit", href: "/contact" },
   },
 ];
@@ -3633,7 +3633,7 @@ export const googleAdsPricingPlans = [
     price: "£500",
     suffix: "a month",
     priceNote: "ad spend up to £2,000 a month",
-    adSpend: "Up to [£2,000] a month.",
+    adSpend: "Up to £2,000 a month.",
     bestFor: "Local and niche services.",
     includes:
       "Search campaign · Keyword and negative keyword lists · Conversion tracking · Monthly report.",
@@ -3647,7 +3647,7 @@ export const googleAdsPricingPlans = [
     price: "£750",
     suffix: "a month",
     priceNote: "(up to £5,000)",
-    adSpend: "Up to [£5,000] a month.",
+    adSpend: "Up to £5,000 a month.",
     bestFor: "Growing businesses and online stores.",
     includes:
       "Everything in Starter · Shopping or Performance Max · Remarketing · Monthly call.",
@@ -3662,7 +3662,7 @@ export const googleAdsPricingPlans = [
     price: "£1,000",
     suffix: "a month",
     priceNote: "(£5,000+)",
-    adSpend: "[£5,000+] a month.",
+    adSpend: "£5,000+ a month.",
     bestFor: "Bigger budgets, several campaigns.",
     includes:
       "Everything in Growth · Several campaigns and locations · Landing page testing · Fortnightly check-ins.",

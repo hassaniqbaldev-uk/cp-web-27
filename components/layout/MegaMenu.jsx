@@ -8,16 +8,13 @@ import {
 } from "@/components/ui/popover";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import Image from "next/image";
+import { VISIBLE_SECTORS } from "@/config/navigation";
 import Link from "next/link";
 import { HiOutlineSquares2X2 } from "react-icons/hi2";
 import { useEffect, useRef, useState } from "react";
 
 // Width of the white pointer above the panel, from the design.
 const POINTER_WIDTH = 29.584;
-
-// Sectors listed in the Industries panel; the rest are reached through the
-// "View all industries" link under them.
-const VISIBLE_SECTORS = 6;
 
 // Items per row in the right-hand panel.
 const COLUMNS = 2;

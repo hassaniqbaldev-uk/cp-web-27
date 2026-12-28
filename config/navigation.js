@@ -17,6 +17,11 @@ import {
   HiUserGroup,
 } from "react-icons/hi2";
 
+// Sectors listed in the header's Industries menus (desktop panel and mobile
+// menu); the rest are reached through "View all industries". The footer
+// still lists every sector.
+export const VISIBLE_SECTORS = 6;
+
 export const mainNavigation = [
   {
     label: "Services",

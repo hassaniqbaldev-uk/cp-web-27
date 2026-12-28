@@ -9,10 +9,15 @@ import {
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { HiOutlineSquares2X2 } from "react-icons/hi2";
 import { useEffect, useRef, useState } from "react";
 
 // Width of the white pointer above the panel, from the design.
 const POINTER_WIDTH = 29.584;
+
+// Sectors listed in the Industries panel; the rest are reached through the
+// "View all industries" link under them.
+const VISIBLE_SECTORS = 6;
 
 // Items per row in the right-hand panel.
 const COLUMNS = 2;
@@ -141,7 +146,8 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
         <div className="flex max-h-(--available-height) gap-[25px] overflow-y-auto rounded-[30px] py-[30px] pr-[30px] pl-[40px]">
           {menu.layout === "sectors" ? (
             <SectorsPanel
-              categories={categories}
+              categories={categories.slice(0, VISIBLE_SECTORS)}
+              allHref={href}
               cta={cta}
               activeId={activeId}
               setActiveId={setActiveId}
@@ -164,7 +170,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                           onFocus={() => setActiveId(id)}
                           className={`flex h-[104px] w-full cursor-pointer items-center gap-[15px] rounded-[20px] p-[20px] text-left transition-colors duration-300 ${
                             isActive
-                              ? "bg-black text-white"
+                              ? "bg-blue text-white"
                               : "bg-[#F3F3F3] text-black"
                           }`}
                         >
@@ -202,7 +208,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                         {isActive && (
                           <span
                             aria-hidden
-                            className="absolute top-1/2 left-full h-[16.491px] w-[11.316px] -translate-y-1/2 bg-black [clip-path:polygon(0_0,100%_50%,0_100%)]"
+                            className="bg-blue absolute top-1/2 left-full h-[16.491px] w-[11.316px] -translate-y-1/2 [clip-path:polygon(0_0,100%_50%,0_100%)]"
                           />
                         )}
                       </li>
@@ -331,19 +337,26 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
 
 // The Industries panel body: a list of sectors on the left and the active
 // sector's summary, checklist and page link on the right.
-const SectorsPanel = ({ categories, cta, activeId, setActiveId, close }) => (
+const SectorsPanel = ({
+  categories,
+  allHref,
+  cta,
+  activeId,
+  setActiveId,
+  close,
+}) => (
   <>
     <ul className="flex w-[414px] shrink-0 flex-col gap-[12px] py-[10px]">
       {categories.map(
-        ({ id, title, icon, iconWidth, iconHeight, iconInvert }) => {
+        ({ id, title, href, icon, iconWidth, iconHeight, iconInvert }) => {
           const isActive = id === activeId;
 
           return (
             <li key={id}>
-              <button
-                type="button"
-                aria-pressed={isActive}
-                onClick={() => setActiveId(id)}
+              {/* Hovering previews the sector; clicking opens its page. */}
+              <Link
+                href={href}
+                onClick={close}
                 onMouseEnter={() => setActiveId(id)}
                 onFocus={() => setActiveId(id)}
                 className={`flex h-[56.393px] w-full cursor-pointer items-center gap-[13px] rounded-[15px] px-[10px] text-left text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] transition-colors duration-300 ${
@@ -362,11 +375,29 @@ const SectorsPanel = ({ categories, cta, activeId, setActiveId, close }) => (
                 </span>
 
                 {title}
-              </button>
+              </Link>
             </li>
           );
         },
       )}
+
+      <li>
+        <Link
+          href={allHref}
+          onClick={close}
+          className="group hover:bg-blue flex h-[56.393px] w-full items-center gap-[13px] rounded-[15px] bg-[#F3F3F3] px-[10px] text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] text-black transition-colors duration-300 hover:text-white"
+        >
+          <span className="flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white text-black">
+            <HiOutlineSquares2X2 size={18} />
+          </span>
+          View all industries
+          <ArrowUpRight
+            size={16}
+            strokeWidth={2.5}
+            className="mr-[10px] ml-auto shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
+          />
+        </Link>
+      </li>
     </ul>
 
     <div className="flex flex-1 flex-col rounded-[30px] bg-[#F3F3F3] px-[30px] pt-[45px] pb-[30px]">

@@ -29,17 +29,22 @@ const projects = printEventsWork.map(
             {title}
           </h3>
 
-          <p className="text-text-body mt-[4px] text-[16px] leading-[24px] tracking-[-0.02em]">
-            <span className="font-bold text-[#22C05B]">{growth}</span> {period}
-          </p>
+          {growth && (
+            <p className="text-text-body mt-[4px] text-[16px] leading-[24px] tracking-[-0.02em]">
+              <span className="font-bold text-[#22C05B]">{growth}</span>{" "}
+              {period}
+            </p>
+          )}
         </div>
 
-        <Button
-          href={cta.href}
-          className="bg-grey/80 shrink-0 rounded-full px-[24px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:px-[20px] max-sm:py-[11px] max-sm:text-[15px] [&:active]:bg-black! [&:hover]:bg-black!"
-        >
-          {cta.label}
-        </Button>
+        {cta && (
+          <Button
+            href={cta.href}
+            className="bg-grey/80 shrink-0 rounded-full px-[24px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:px-[20px] max-sm:py-[11px] max-sm:text-[15px] [&:active]:bg-black! [&:hover]:bg-black!"
+          >
+            {cta.label}
+          </Button>
+        )}
       </div>
     </div>
   ),

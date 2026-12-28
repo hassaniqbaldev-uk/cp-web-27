@@ -3945,9 +3945,6 @@ export const printEventsWork = [
     imageAlt: "Davis Hughes parking flyer held in two hands",
     tag: "Flyer design",
     title: "Davis Hughes Flyer",
-    growth: "+15%",
-    period: "Revenue growth in one week",
-    cta: { label: "Case study", href: "/work" },
   },
   {
     id: "upheat",
@@ -3955,9 +3952,6 @@ export const printEventsWork = [
     imageAlt: "Upheat plumbing and heating flyer held in two hands",
     tag: "Flyer design",
     title: "Upheat Plumbing Flyer",
-    growth: "+22%",
-    period: "Revenue growth in three weeks",
-    cta: { label: "Case study", href: "/work" },
   },
   {
     id: "virtue",
@@ -3965,9 +3959,6 @@ export const printEventsWork = [
     imageAlt: "Virtue live webinar flyer held in two hands",
     tag: "Flyer design",
     title: "Virtue Property",
-    growth: "+22%",
-    period: "Revenue growth in three weeks",
-    cta: { label: "Case study", href: "/work" },
   },
   {
     id: "get-grade-5",
@@ -3975,9 +3966,6 @@ export const printEventsWork = [
     imageAlt: "Get Grade 5 Theory flyer held in two hands",
     tag: "Flyer design",
     title: "Get grade 5 theory",
-    growth: "+15%",
-    period: "Revenue growth in one week",
-    cta: { label: "Case study", href: "/work" },
   },
 ];
 

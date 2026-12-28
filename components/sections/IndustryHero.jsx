@@ -64,7 +64,7 @@ const IndustryHero = ({ hero, features: featureItems }) => {
                     {rest}
                   </>
                 }
-                titleClassName="max-w-[560px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
+                titleClassName="max-w-[560px] text-[75px] leading-[74px] font-extrabold tracking-[-0.06em] text-white [&_.bg-clip-text]:-mb-[0.15em] [&_.bg-clip-text]:pb-[0.15em] max-sm:text-[40px] max-sm:leading-[42px]"
                 subtitle={subtitle}
                 subtitleClassName="mt-[25px] max-w-[457px] text-[18px] leading-[28px] tracking-[-0.02em] text-white max-xl:mx-auto max-sm:mt-[20px] max-sm:text-[16px] max-sm:leading-[24px]"
               />

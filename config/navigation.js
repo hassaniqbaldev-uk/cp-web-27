@@ -17,10 +17,9 @@ import {
   HiUserGroup,
 } from "react-icons/hi2";
 
-// Sectors listed in the header's Industries menus (desktop panel and mobile
-// menu); the rest are reached through "View all industries". The footer
-// still lists every sector.
-export const VISIBLE_SECTORS = 6;
+// Links listed per menu before a "View all" link: Industries in the desktop
+// panel, mobile menu and footer, and Services in the mobile menu.
+export const VISIBLE_MENU_LINKS = 6;
 
 export const mainNavigation = [
   {
@@ -452,7 +451,12 @@ export const footerNavigation = [
   {
     id: "industries",
     title: "Industries",
-    // The same sector pages as the mobile menu's Industries links.
-    links: mainNavigation.find(({ href }) => href === "/industries").children,
+    // The same six sectors as the header menus, then the full list.
+    links: [
+      ...mainNavigation
+        .find(({ href }) => href === "/industries")
+        .children.slice(0, VISIBLE_MENU_LINKS),
+      { label: "View all industries", href: "/industries" },
+    ],
   },
 ];

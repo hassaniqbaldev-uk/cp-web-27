@@ -21,7 +21,7 @@ import {
   mainNavigation,
   servicesMenu,
   industriesMenu,
-  VISIBLE_SECTORS,
+  VISIBLE_MENU_LINKS,
 } from "@/config/navigation";
 import { useLenis } from "lenis/react";
 import { ArrowRight, ChevronDown } from "lucide-react";
@@ -359,32 +359,29 @@ const Header = () => {
                     </div>
 
                     <AccordionContent className="flex flex-col pb-[16px]">
-                      {(item.href === "/industries"
-                        ? item.children.slice(0, VISIBLE_SECTORS)
-                        : item.children
-                      ).map((child) => (
-                        <Link
-                          key={child.href}
-                          href={child.href}
-                          onClick={close}
-                          className="py-[8px] text-[16px] tracking-[-0.02em] text-white/70"
-                        >
-                          {child.label}
-                        </Link>
-                      ))}
+                      {item.children
+                        .slice(0, VISIBLE_MENU_LINKS)
+                        .map((child) => (
+                          <Link
+                            key={child.href}
+                            href={child.href}
+                            onClick={close}
+                            className="py-[8px] text-[16px] tracking-[-0.02em] text-white/70"
+                          >
+                            {child.label}
+                          </Link>
+                        ))}
 
-                      {/* Like the desktop Industries panel: six sectors, then
-                          a link to the full list. */}
-                      {item.href === "/industries" && (
-                        <Link
-                          href={item.href}
-                          onClick={close}
-                          className="flex items-center gap-[8px] py-[8px] text-[16px] tracking-[-0.02em] text-white"
-                        >
-                          View all industries
-                          <ArrowRight size={16} strokeWidth={2} />
-                        </Link>
-                      )}
+                      {/* Six links, then the full list (Services and
+                          Industries). */}
+                      <Link
+                        href={item.href}
+                        onClick={close}
+                        className="flex items-center gap-[8px] py-[8px] text-[16px] tracking-[-0.02em] text-white"
+                      >
+                        View all {item.label.toLowerCase()}
+                        <ArrowRight size={16} strokeWidth={2} />
+                      </Link>
                     </AccordionContent>
                   </AccordionItem>
                 ) : (

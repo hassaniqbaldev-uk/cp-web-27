@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/popover";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import Image from "next/image";
-import { VISIBLE_SECTORS } from "@/config/navigation";
+import { VISIBLE_MENU_LINKS } from "@/config/navigation";
 import Link from "next/link";
 import { HiOutlineSquares2X2 } from "react-icons/hi2";
 import { useEffect, useRef, useState } from "react";
@@ -143,7 +143,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
         <div className="flex max-h-(--available-height) gap-[25px] overflow-y-auto rounded-[30px] py-[30px] pr-[30px] pl-[40px]">
           {menu.layout === "sectors" ? (
             <SectorsPanel
-              categories={categories.slice(0, VISIBLE_SECTORS)}
+              categories={categories.slice(0, VISIBLE_MENU_LINKS)}
               allHref={href}
               cta={cta}
               activeId={activeId}

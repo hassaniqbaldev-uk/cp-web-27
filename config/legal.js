@@ -40,7 +40,7 @@ export const legalDocuments = [
     description:
       "A mutual non-disclosure agreement used where confidential information is shared, including agency, white-label, and sensitive projects.",
     group: "client",
-    icon: "/images/legal/nda-template.svg",
+    icon: "/images/common/stat-icons/lock.svg",
     updated: "09/02/2026",
     sections: [
       {
@@ -216,7 +216,7 @@ export const legalDocuments = [
     description:
       "What’s included in ongoing support and maintenance, how requests are handled, response times, and what falls outside standard support.",
     group: "client",
-    icon: "/images/legal/support-and-maintenance-schedule.svg",
+    icon: "/images/common/stat-icons/gear.svg",
     updated: null,
     sections: [
       {
@@ -513,7 +513,7 @@ export const legalDocuments = [
     description:
       "The core agreement covering how we work with clients, including services, payments, intellectual property, hosting, third-party tools, and responsibilities.",
     group: "client",
-    icon: "/images/legal/terms-of-service.svg",
+    icon: "/images/common/stat-icons/document.svg",
     updated: null,
     sections: [
       {
@@ -801,7 +801,7 @@ export const legalDocuments = [
     description:
       "Information about cookies and similar technologies used on our website, including analytics and marketing tools.",
     group: "policies",
-    icon: "/images/legal/cookies-policy.svg",
+    icon: "/images/common/stat-icons/monitor.svg",
     updated: "09/02/2026",
     sections: [
       {
@@ -947,7 +947,7 @@ export const legalDocuments = [
     description:
       "These policies explain how we operate, how we protect data, and how our website should be used.",
     group: "policies",
-    icon: "/images/legal/data-processing-agreement.svg",
+    icon: "/images/common/stat-icons/database.svg",
     updated: "09/02/2026",
     sections: [
       {
@@ -1212,7 +1212,7 @@ export const legalDocuments = [
     description:
       "This Schedule applies only where paid advertising services are included in an agreed Proposal",
     group: "policies",
-    icon: "/images/legal/paid-ads-schedule.svg",
+    icon: "/images/common/stat-icons/megaphone.svg",
     updated: null,
     sections: [
       {
@@ -1545,7 +1545,7 @@ export const legalDocuments = [
     description:
       "How we collect, use, store, and protect personal information when you visit our website, contact us, or work with CreativePixels.",
     group: "policies",
-    icon: "/images/legal/privacy-policy.svg",
+    icon: "/images/common/stat-icons/shield.svg",
     updated: "09/02/2026",
     sections: [
       {

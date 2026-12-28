@@ -17,15 +17,18 @@ const BLUR_LAYERS = [0.7, 1.4, 2.8, 5.6, 11.25, 22.5, 45, 90];
 const BLUR_START = 12.45;
 
 const StatCard = ({ value, label }) => (
-  <div className="flex w-full items-center gap-[20px] rounded-[20px] bg-white p-[20px] select-none max-xl:w-[340px] max-sm:w-[190px] max-sm:flex-col max-sm:items-start max-sm:gap-[6px] max-sm:p-[16px]">
+  <div className="flex w-full items-center gap-[14px] rounded-[20px] bg-white px-[16px] py-[20px] select-none max-xl:w-[340px] max-xl:gap-[20px] max-xl:p-[20px] max-sm:w-[190px] max-sm:flex-col max-sm:items-start max-sm:gap-[6px] max-sm:p-[16px]">
     <p className="shrink-0 text-[65px] font-extrabold tracking-[-0.07em] text-black max-sm:text-[36px] max-sm:leading-[40px]">
       <CountUp value={value} />
     </p>
 
     <span className="h-[40px] w-px shrink-0 bg-black max-sm:hidden" />
 
-    <p className="text-text-body text-[16px] leading-[24px] font-medium tracking-[-0.02em] max-sm:text-[14px] max-sm:leading-[20px]">
-      {label}
+    {/* Always two lines: each line is kept whole. */}
+    <p className="text-text-body text-[16px] leading-[24px] font-medium tracking-[-0.02em] whitespace-nowrap max-sm:text-[14px] max-sm:leading-[20px]">
+      {label[0]}
+      <br />
+      {label[1]}
     </p>
   </div>
 );
@@ -51,7 +54,7 @@ const AboutHero = () => {
                   </>
                 }
                 titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.07em] text-black max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"
-                subtitle="A UK agency with a team of [20+] designers and developers, and senior people on every project."
+                subtitle="A UK agency with a team of 20+ designers and developers, and senior people on every project."
                 subtitleClassName="text-text-body mt-[20px] text-[22px] leading-[28px] tracking-[-0.02em] max-sm:mt-[16px] max-sm:text-[15px] max-sm:leading-[22px]"
               />
 

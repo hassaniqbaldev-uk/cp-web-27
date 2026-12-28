@@ -12,6 +12,7 @@ import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 
 const glassCardClassName =
   "gradient-border absolute z-10 flex flex-col items-center rounded-[15px] bg-white/15 text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px]";
@@ -80,7 +81,7 @@ const BrandingHero = () => {
 
               <div className="flex">
                 <Button
-                  href="/contact"
+                  href={BOOK_CALL_HREF}
                   className="rounded-[60px] bg-white px-[20px] py-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[15px]"
                 >
                   Book a 15-min scoping call

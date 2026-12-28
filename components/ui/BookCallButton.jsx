@@ -1,36 +1,16 @@
-"use client";
+import { BOOK_CALL_HREF } from "@/lib/cal";
+import Link from "next/link";
 
-import { CAL_LINK, CAL_NAMESPACE } from "@/lib/cal";
-import { useEffect } from "react";
-
+// "Book a 15-min call" link for places that don't use Button (mega menu,
+// WhatsApp widget, Black Friday page): goes to the /call page.
 export default function BookCallButton({ className = "", children, ...props }) {
-  useEffect(() => {
-    (async () => {
-      const { getCalApi } = await import("@calcom/embed-react");
-      const cal = await getCalApi({ namespace: CAL_NAMESPACE });
-
-      cal("ui", {
-        theme: "dark",
-        cssVarsPerTheme: {
-          light: { "cal-brand": "#292929" },
-          dark: { "cal-brand": "#FF37B3" },
-        },
-        hideEventTypeDetails: false,
-        layout: "month_view",
-      });
-    })();
-  }, []);
-
   return (
-    <button
-      type="button"
-      data-cal-namespace={CAL_NAMESPACE}
-      data-cal-link={CAL_LINK}
-      data-cal-config='{"layout":"month_view","theme":"dark"}'
+    <Link
+      href={BOOK_CALL_HREF}
       className={`inline-flex cursor-pointer items-center justify-center ${className}`}
       {...props}
     >
       {children}
-    </button>
+    </Link>
   );
 }

@@ -5088,7 +5088,7 @@ export const customAppFit = [
         text: "You need everything built at once with no first phase. We start small on purpose.",
       },
     ],
-    cta: { label: "Book a 15-min scoping call", href: "/contact" },
+    cta: { label: "Book a 15-min scoping call", href: BOOK_CALL_HREF },
     image: "/images/services/dashboard-custom-app-fit.png",
     imageWidth: 495,
     imageHeight: 304,
@@ -6319,26 +6319,27 @@ export const ourBrands = [
   },
 ];
 
+// Each label is its two lines.
 export const aboutStats = [
   {
     id: "years",
     value: "12+",
-    label: "years building digital products",
+    label: ["years building", "digital products"],
   },
   {
     id: "team",
-    value: "+20",
-    label: "people on the team",
+    value: "20+",
+    label: ["people on", "the team"],
   },
   {
     id: "clients",
     value: "85+",
-    label: "Clients in the UK, US and beyond",
+    label: ["Clients in the UK,", "US and beyond"],
   },
   {
     id: "returning-clients",
     value: "94%",
-    label: "Clients who came back",
+    label: ["Clients who", "came back"],
   },
 ];
 

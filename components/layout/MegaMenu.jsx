@@ -171,7 +171,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                               : "bg-[#F3F3F3] text-black"
                           }`}
                         >
-                          <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-white">
+                          <span className="relative isolate flex size-[64px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white">
                             {typeof icon === "string" ? (
                               <Image
                                 src={icon}
@@ -184,6 +184,8 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                             ) : (
                               <IconComponent icon={icon} />
                             )}
+
+                            <ActiveIconTint isActive={isActive} />
                           </span>
 
                           <span>
@@ -352,7 +354,7 @@ const SectorsPanel = ({
                   isActive ? "bg-blue text-white" : "bg-[#F3F3F3] text-black"
                 }`}
               >
-                <span className="flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white">
+                <span className="relative isolate flex size-[36.393px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white">
                   <Image
                     src={icon}
                     alt=""
@@ -361,6 +363,8 @@ const SectorsPanel = ({
                     style={{ height: 18 }}
                     className={`w-auto max-w-[24px] object-contain ${iconInvert ? "invert" : ""}`}
                   />
+
+                  <ActiveIconTint isActive={isActive} />
                 </span>
 
                 {title}
@@ -376,7 +380,7 @@ const SectorsPanel = ({
           onClick={close}
           className="group hover:bg-blue flex h-[56.393px] w-full items-center gap-[13px] rounded-[15px] bg-[#F3F3F3] px-[10px] text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] text-black transition-colors duration-300 hover:text-white"
         >
-          <span className="flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white text-black">
+          <span className="group-hover:text-blue flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white text-black transition-colors duration-300">
             <ColorIcon
               src="/images/common/stat-icons/layout.svg"
               className="size-[20px]"
@@ -502,6 +506,18 @@ const SectorsPanel = ({
       </div>
     </div>
   </>
+);
+
+// Turns a tab's black icon blue while the tab is active (hovered or
+// selected): a blue layer blended with "lighten" recolours the black and
+// greys and leaves the white circle and white details as they are.
+const ActiveIconTint = ({ isActive }) => (
+  <span
+    aria-hidden
+    className={`bg-blue pointer-events-none absolute inset-0 mix-blend-lighten transition-opacity duration-300 ${
+      isActive ? "opacity-100" : "opacity-0"
+    }`}
+  />
 );
 
 // Renders a react-icons group icon at the size of the design's group icons.

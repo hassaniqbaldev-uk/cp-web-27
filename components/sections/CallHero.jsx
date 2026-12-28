@@ -68,16 +68,14 @@ const CallHero = () => {
             subtitleClassName="mx-auto max-w-[620px] text-[18px] leading-[28px] text-white mt-[20px] tracking-[-0.02em] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
-          <ul className="mt-[40px] grid w-full grid-cols-3 gap-[30px] max-xl:grid-cols-1 max-xl:gap-0 max-sm:mt-[30px]">
+          {/* Desktop only; hidden on tablets and phones. */}
+          <ul className="mt-[20px] grid w-full grid-cols-3 gap-[30px] max-xl:hidden">
             {callPoints.map(({ id, icon: Icon, text }) => (
               <li
                 key={id}
-                className="flex items-center gap-[15px] border-t border-white/20 pt-[20px] text-left max-xl:border-t-0 max-xl:border-b max-xl:py-[16px]"
+                className="flex items-center gap-[15px] border-t border-white/20 pt-[20px] text-left"
               >
-                <Icon
-                  size={28}
-                  className="shrink-0 text-white max-sm:size-[24px]"
-                />
+                <Icon size={28} className="shrink-0 text-white" />
 
                 <span className="text-[16px] leading-[22px] font-medium tracking-[-0.02em] text-white">
                   {text}

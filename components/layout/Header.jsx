@@ -1,6 +1,7 @@
 "use client";
 
 import Button from "@/components/ui/Button";
+import { BOOK_CALL_HREF } from "@/lib/cal";
 import { Container } from "@/components/ui/Container";
 import {
   DropdownMenu,
@@ -285,6 +286,15 @@ const Header = () => {
               className="size-[22px] shrink-0"
             />
           </a>
+
+          <Button
+            href={BOOK_CALL_HREF}
+            iconSize={14}
+            // The tablet and phone header bar is always white.
+            className="h-[50px] rounded-[60px] bg-black px-[18px] text-[14px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-white uppercase max-sm:h-[42px] max-sm:gap-[6px] max-sm:px-[14px] max-sm:text-[12px]"
+          >
+            Book a call
+          </Button>
 
           <button
             type="button"

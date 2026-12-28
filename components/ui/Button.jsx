@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { BOOK_CALL_HREF } from "@/lib/cal";
 import { ArrowUpRight } from "lucide-react";
 
 export default function Button({
@@ -27,10 +26,9 @@ export default function Button({
 
   return (
     <LinkComponent
-      // The booking page opens in the same tab; other links open a new one.
-      {...(href !== BOOK_CALL_HREF && { target: "_blank" })}
       href={href}
       className={classes}
+      // Pages on this site open in the same tab; links off the site open a new one.
       {...(isExternal && { target: "_blank", rel: "noopener noreferrer" })}
       {...props}
     >

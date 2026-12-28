@@ -1,6 +1,5 @@
 "use client";
 
-import { servicesListingIcons } from "@/config/common";
 import { servicesMenu } from "@/config/navigation";
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -20,11 +19,11 @@ const groups = servicesMenu.categories.map(
     id,
     title,
     description,
-    services: items.map(({ label, description: text, href }) => ({
+    services: items.map(({ label, description: text, href, icon }) => ({
       title: label,
       description: text,
       href,
-      icon: servicesListingIcons[href],
+      icon,
     })),
   }),
 );

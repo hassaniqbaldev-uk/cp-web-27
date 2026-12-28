@@ -1,6 +1,7 @@
 "use client";
 
 import BookCallButton from "@/components/ui/BookCallButton";
+import ColorIcon from "@/components/ui/ColorIcon";
 import {
   Popover,
   PopoverContent,
@@ -10,7 +11,6 @@ import { ArrowUpRight, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import { VISIBLE_MENU_LINKS } from "@/config/navigation";
 import Link from "next/link";
-import { HiOutlineSquares2X2 } from "react-icons/hi2";
 import { useEffect, useRef, useState } from "react";
 
 // Width of the white pointer above the panel, from the design.
@@ -241,8 +241,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                               label: itemLabel,
                               description,
                               href,
-                              icon: Icon,
-                              iconSrc,
+                              icon: itemIcon,
                             },
                             index,
                           ) => {
@@ -265,18 +264,11 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                                   onClick={close}
                                   className="group/item flex items-start gap-[15px]"
                                 >
-                                  <span className="flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:bg-black group-hover/item:text-white">
-                                    {iconSrc ? (
-                                      <Image
-                                        src={iconSrc}
-                                        alt=""
-                                        width={19}
-                                        height={18}
-                                        className="h-[18px] w-auto group-hover/item:invert"
-                                      />
-                                    ) : (
-                                      <Icon size={18} />
-                                    )}
+                                  <span className="group-hover/item:bg-blue flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:text-white">
+                                    <ColorIcon
+                                      src={itemIcon}
+                                      className="size-[22px]"
+                                    />
                                   </span>
 
                                   <span className="pt-[3.3px]">
@@ -385,7 +377,10 @@ const SectorsPanel = ({
           className="group hover:bg-blue flex h-[56.393px] w-full items-center gap-[13px] rounded-[15px] bg-[#F3F3F3] px-[10px] text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] text-black transition-colors duration-300 hover:text-white"
         >
           <span className="flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white text-black">
-            <HiOutlineSquares2X2 size={18} />
+            <ColorIcon
+              src="/images/common/stat-icons/layout.svg"
+              className="size-[20px]"
+            />
           </span>
           View all industries
           <ArrowUpRight

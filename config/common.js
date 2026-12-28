@@ -8345,29 +8345,6 @@ export const industriesFaqs = [
   },
 ];
 
-// Services listing: the cards use the Services mega menu's groups, titles and
-// one-liners (config/navigation.js); these are their duotone icons, by page.
-export const servicesListingIcons = {
-  "/services/website-design-development":
-    "/images/common/stat-icons/layout.svg",
-  "/services/ecommerce": "/images/common/stat-icons/cart.svg",
-  "/services/shopify": "/images/common/stat-icons/basket.svg",
-  "/services/woocommerce": "/images/common/stat-icons/pound-coin.svg",
-  "/services/wordpress": "/images/common/stat-icons/document.svg",
-  "/services/webflow": "/images/common/stat-icons/monitor.svg",
-  "/services/custom-app-development": "/images/common/stat-icons/chip.svg",
-  "/services/seo": "/images/common/stat-icons/search.svg",
-  "/services/cro": "/images/common/stat-icons/target.svg",
-  "/services/google-ads": "/images/common/stat-icons/globe.svg",
-  "/services/meta-ads": "/images/common/stat-icons/megaphone.svg",
-  "/services/paid-media": "/images/common/stat-icons/chart-up.svg",
-  "/services/growth-support": "/images/common/stat-icons/refresh.svg",
-  "/services/branding": "/images/common/stat-icons/pencil.svg",
-  "/services/ui-ux-design": "/images/common/stat-icons/person.svg",
-  "/services/print-events": "/images/common/stat-icons/printer.svg",
-  "/services/ai-automation": "/images/common/stat-icons/chat.svg",
-};
-
 // Services listing FAQs. The project, existing-site, support and location
 // answers are reused from the home and web design FAQs.
 export const servicesFaqs = [

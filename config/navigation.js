@@ -1,22 +1,3 @@
-import {
-  HiArrowTrendingUp,
-  HiBanknotes,
-  HiBuildingStorefront,
-  HiCodeBracketSquare,
-  HiCpuChip,
-  HiCursorArrowRays,
-  HiMagnifyingGlass,
-  HiMegaphone,
-  HiPaintBrush,
-  HiPencilSquare,
-  HiPrinter,
-  HiRectangleGroup,
-  HiShoppingBag,
-  HiShoppingCart,
-  HiSparkles,
-  HiUserGroup,
-} from "react-icons/hi2";
-
 // Links listed per menu before a "View all" link: Industries in the desktop
 // panel, mobile menu and footer, and Services in the mobile menu.
 export const VISIBLE_MENU_LINKS = 6;
@@ -96,6 +77,8 @@ export const mainNavigation = [
 // Figma design; the other three groups list the existing service pages.
 // Placeholder: the one-liners under Growth, Brand and AI items are stand-ins
 // until the final copy arrives.
+// Each page's icon is a duotone icon from public/images/common/stat-icons,
+// also used on the services listing cards.
 export const servicesMenu = {
   categories: [
     {
@@ -110,43 +93,43 @@ export const servicesMenu = {
           label: "Web Design & Development",
           description: "Custom sites built to convert",
           href: "/services/website-design-development",
-          iconSrc: "/icons/menu-monitor.svg",
+          icon: "/images/common/stat-icons/layout.svg",
         },
         {
           label: "Ecommerce",
           description: "Online shops that sell more",
           href: "/services/ecommerce",
-          icon: HiShoppingCart,
+          icon: "/images/common/stat-icons/cart.svg",
         },
         {
           label: "Shopify",
           description: "Stores built to sell",
           href: "/services/shopify",
-          icon: HiShoppingBag,
+          icon: "/images/common/stat-icons/basket.svg",
         },
         {
           label: "WooCommerce",
           description: "Shops that run on WordPress",
           href: "/services/woocommerce",
-          icon: HiBuildingStorefront,
+          icon: "/images/common/stat-icons/pound-coin.svg",
         },
         {
           label: "WordPress",
           description: "Sites your team can edit",
           href: "/services/wordpress",
-          icon: HiPencilSquare,
+          icon: "/images/common/stat-icons/document.svg",
         },
         {
           label: "Webflow",
           description: "Design-led sites, easy to run",
           href: "/services/webflow",
-          icon: HiPaintBrush,
+          icon: "/images/common/stat-icons/monitor.svg",
         },
         {
           label: "Custom App Development",
           description: "Portals, tools and platforms",
           href: "/services/custom-app-development",
-          icon: HiCodeBracketSquare,
+          icon: "/images/common/stat-icons/chip.svg",
         },
       ],
     },
@@ -162,37 +145,37 @@ export const servicesMenu = {
           label: "SEO",
           description: "Get found by the right searches",
           href: "/services/seo",
-          icon: HiMagnifyingGlass,
+          icon: "/images/common/stat-icons/search.svg",
         },
         {
           label: "CRO",
           description: "Turn more visits into sales",
           href: "/services/cro",
-          icon: HiCursorArrowRays,
+          icon: "/images/common/stat-icons/target.svg",
         },
         {
           label: "Google Ads",
           description: "Search ads that pay their way",
           href: "/services/google-ads",
-          icon: HiMegaphone,
+          icon: "/images/common/stat-icons/globe.svg",
         },
         {
           label: "Meta Ads",
           description: "Facebook and Instagram campaigns",
           href: "/services/meta-ads",
-          icon: HiUserGroup,
+          icon: "/images/common/stat-icons/megaphone.svg",
         },
         {
           label: "Paid Media",
           description: "Ad spend across every channel",
           href: "/services/paid-media",
-          icon: HiBanknotes,
+          icon: "/images/common/stat-icons/chart-up.svg",
         },
         {
           label: "Growth & Support",
           description: "Monthly improvements after launch",
           href: "/services/growth-support",
-          icon: HiArrowTrendingUp,
+          icon: "/images/common/stat-icons/refresh.svg",
         },
       ],
     },
@@ -208,19 +191,19 @@ export const servicesMenu = {
           label: "Branding",
           description: "Logos and brand systems",
           href: "/services/branding",
-          icon: HiSparkles,
+          icon: "/images/common/stat-icons/pencil.svg",
         },
         {
           label: "UI/UX Design",
           description: "Interfaces people enjoy using",
           href: "/services/ui-ux-design",
-          icon: HiRectangleGroup,
+          icon: "/images/common/stat-icons/person.svg",
         },
         {
           label: "Print & Events",
           description: "Print, signage and event pieces",
           href: "/services/print-events",
-          icon: HiPrinter,
+          icon: "/images/common/stat-icons/printer.svg",
         },
       ],
     },
@@ -236,7 +219,7 @@ export const servicesMenu = {
           label: "AI & Automation",
           description: "Workflows, agents and integrations",
           href: "/services/ai-automation",
-          icon: HiCpuChip,
+          icon: "/images/common/stat-icons/chat.svg",
         },
       ],
     },

@@ -1,5 +1,5 @@
 import {
-  customAppCaseStudies,
+  webflowCaseStudies,
   webflowFaqs,
   webflowFormServices,
   webflowPricingDetails,
@@ -37,7 +37,7 @@ const Webflow = () => {
           </>
         }
         subtitle="Designed by us. Built in the platform that fits."
-        items={customAppCaseStudies}
+        items={webflowCaseStudies}
         background="/images/services/gradient-bg-web-design-case-studies.png"
         outlinedDots
       />

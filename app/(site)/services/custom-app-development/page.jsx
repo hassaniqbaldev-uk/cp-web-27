@@ -1,5 +1,5 @@
 import {
-  customAppCaseStudies,
+  customAppProjectCaseStudies,
   customAppFaqs,
   customAppPricingPlans,
 } from "@/config/common";
@@ -31,7 +31,7 @@ const CustomAppDevelopment = () => {
       <ServiceCaseStudies
         id="custom-app-case-study"
         title="Case Studies"
-        items={customAppCaseStudies}
+        items={customAppProjectCaseStudies}
         showProjectsLink
       />
 

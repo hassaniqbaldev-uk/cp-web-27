@@ -26,6 +26,9 @@ const ServiceCaseStudies = ({
   outlinedDots = false,
   className = "",
 }) => {
+  // Nothing to show until the page has projects tagged for it.
+  if (!items.length) return null;
+
   return (
     <>
       <Section
@@ -79,12 +82,11 @@ const ServiceCaseStudies = ({
           modules={[Autoplay, Pagination]}
           slidesPerView={1}
           rewind
-          autoplay={{ delay: 4000, disableOnInteraction: false }}
-          // Autoplay is for tablets and phones; desktop keeps the manual slider.
-          onSwiper={(swiper) => {
-            if (!window.matchMedia("(max-width: 1279.98px)").matches) {
-              swiper.autoplay.stop();
-            }
+          // Autoplays on every screen size; pauses while hovered on desktop.
+          autoplay={{
+            delay: 4000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
           }}
           pagination={{ clickable: true }}
           style={{
@@ -141,7 +143,7 @@ const ServiceCaseStudies = ({
                       {tags.map((tag) => (
                         <li
                           key={tag}
-                          className="bg-blue/10 text-blue rounded-full px-[25px] py-[12px] text-[18px] font-semibold tracking-[-0.02em] uppercase max-sm:px-[14px] max-sm:py-[7px] max-sm:text-[13px]"
+                          className="bg-blue/10 text-blue rounded-full px-[20px] py-[10px] text-[13px] font-semibold tracking-[-0.02em] capitalize max-sm:px-[14px] max-sm:py-[7px]"
                         >
                           {tag}
                         </li>

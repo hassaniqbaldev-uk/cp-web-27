@@ -1,5 +1,5 @@
 import {
-  customAppCaseStudies,
+  webDesignCaseStudies,
   webDesignFaqs,
   webDesignPricingPlans,
 } from "@/config/common";
@@ -33,7 +33,7 @@ const WebsiteDesignDevelopment = () => {
             <span className="text-black/50">designed and built</span>
           </>
         }
-        items={customAppCaseStudies}
+        items={webDesignCaseStudies}
         background="/images/services/gradient-bg-web-design-case-studies.png"
         outlinedDots
       />

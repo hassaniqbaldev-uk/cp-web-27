@@ -5283,6 +5283,33 @@ export const wordpressCaseStudies = [
   "drive-uk",
 ].map((projectId) => customAppCaseStudies.find(({ id }) => id === projectId));
 
+// Each service page's case study slider shows only the projects tagged for
+// that service, in the order above.
+const caseStudiesTagged = (...tags) =>
+  customAppCaseStudies.filter((project) =>
+    project.tags.some((tag) => tags.includes(tag)),
+  );
+
+export const webDesignCaseStudies = caseStudiesTagged(
+  "WordPress",
+  "WooCommerce",
+  "Shopify",
+);
+
+export const woocommerceCaseStudies = caseStudiesTagged("WooCommerce");
+
+export const customAppProjectCaseStudies = caseStudiesTagged(
+  "Laravel",
+  "Custom software",
+  "Custom booking",
+);
+
+export const seoCaseStudies = caseStudiesTagged("SEO");
+
+// No Webflow projects yet, so the Webflow page hides its slider until one is
+// tagged "Webflow".
+export const webflowCaseStudies = caseStudiesTagged("Webflow");
+
 // One image beside the accordion; stays the same whichever item is open.
 // Grey placeholder shows until src is set.
 export const customAppSolutionsImage = {

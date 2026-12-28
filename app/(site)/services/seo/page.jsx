@@ -1,5 +1,5 @@
 import {
-  customAppCaseStudies,
+  seoCaseStudies,
   seoFaqs,
   seoFormServices,
   seoPricingPlans,
@@ -35,7 +35,7 @@ const Seo = () => {
             <span className="text-black/50">where rankings were kept</span>
           </>
         }
-        items={customAppCaseStudies}
+        items={seoCaseStudies}
         outlinedDots
       />
 

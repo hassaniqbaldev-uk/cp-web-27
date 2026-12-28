@@ -1,5 +1,5 @@
 import {
-  customAppCaseStudies,
+  woocommerceCaseStudies,
   woocommerceFaqs,
   woocommerceFormServices,
   woocommercePricingDetails,
@@ -40,7 +40,7 @@ const Woocommerce = () => {
             stores we’ve built
           </>
         }
-        items={customAppCaseStudies}
+        items={woocommerceCaseStudies}
         outlinedDots
       />
 

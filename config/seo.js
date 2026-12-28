@@ -216,4 +216,45 @@ export const pageSeo = {
     description:
       "How we designed and built Ivy & Duke’s WooCommerce shop for luxury dog beds, from product pages and reviews through to a smoother checkout.",
   },
+  // Legal hub and documents: titles and descriptions from the live site.
+  "/legal": {
+    title: "Website Legal Policies | Terms, Privacy & Compliance Hub",
+    description:
+      "Website legal policies, privacy terms, cookies & compliance resources in one place for full transparency. View key documents with confidence at CreativePixels.",
+  },
+  "/legal/nda-template": {
+    title: "NDA Template | Clear Confidentiality Terms for Client Work",
+    description:
+      "NDA template covering confidentiality, IP, disclosure & portfolio use for secure collaboration. Request changes & align with your legal team via CreativePixels.",
+  },
+  "/legal/support-and-maintenance-schedule": {
+    title: "Support & Maintenance Schedule | Clear SLAs, Scope & Limits",
+    description:
+      "Support & maintenance schedule covering scope, SLAs, peak periods & hosting limits for reliable performance. Book a free call for a tailored plan today.",
+  },
+  "/legal/terms-of-service": {
+    title: "Terms of Service | Clear Commercial Terms for UK Clients",
+    description:
+      "Terms of service covering scope, fees, IP, hosting & liability for clear agreements. Get clarity before signing—book a free 15-minute consultation today.",
+  },
+  "/legal/cookies-policy": {
+    title: "Website Cookies Policy | Tracking, Consent & Usage Guide",
+    description:
+      "Discover cookies policy explaining tracking tools, consent & data usage for full transparency. Learn how your data is handled at CreativePixels online today.",
+  },
+  "/legal/data-processing-agreement": {
+    title: "Data Processing Agreement | UK GDPR Terms for Client Work",
+    description:
+      "Data processing agreement covering UK GDPR roles, security, sub-processors & breach handling for compliance clarity. Book a free call with CreativePixels.",
+  },
+  "/legal/paid-ads-schedule": {
+    title: "Paid Ads Schedule",
+    description:
+      "This Schedule applies only where paid advertising services are included in an agreed Proposal",
+  },
+  "/legal/privacy-policy": {
+    title: "Website Privacy Policy | Data Use & Rights Explained Clearly",
+    description:
+      "Website privacy policy explaining data collection, usage, user rights & cookie tracking for transparency. Read with confidence at CreativePixels online.",
+  },
 };

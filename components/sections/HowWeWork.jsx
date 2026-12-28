@@ -1,7 +1,4 @@
-import { howWeWorkCaseStudy, howWeWorkItems } from "@/config/common";
-import { MoveRight } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
+import { howWeWorkItems } from "@/config/common";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
@@ -61,62 +58,12 @@ const HowWeWork = () => {
             ))}
           </DragMarquee>
 
-          <div className="mt-[60px] grid grid-cols-5 gap-[10px] max-xl:mt-[10px] max-xl:grid-cols-1 max-sm:hidden">
+          {/* The Unicef case study card (howWeWorkCaseStudy in config/common.js)
+              is hidden for now; it was the fifth column here. */}
+          <div className="mt-[60px] grid grid-cols-4 gap-[10px] max-xl:hidden">
             {howWeWorkItems.map(({ id, title, description }) => (
-              <ItemCard
-                key={id}
-                title={title}
-                description={description}
-                className="max-xl:hidden"
-              />
+              <ItemCard key={id} title={title} description={description} />
             ))}
-
-            <div className="relative overflow-hidden rounded-[20px] max-xl:h-[360px] max-sm:h-[300px]">
-              <Image
-                src={howWeWorkCaseStudy.image}
-                alt={howWeWorkCaseStudy.imageAlt}
-                fill
-                sizes="(max-width: 1279px) 100vw, 300px"
-                className="object-cover"
-              />
-
-              <div className="relative flex h-full flex-col justify-between p-[25px]">
-                <Image
-                  src={howWeWorkCaseStudy.logo}
-                  alt={howWeWorkCaseStudy.logoAlt}
-                  width={howWeWorkCaseStudy.logoWidth}
-                  height={howWeWorkCaseStudy.logoHeight}
-                  className="w-auto self-start"
-                />
-
-                <div className="flex flex-col items-start">
-                  <h3 className="text-[25px] font-bold tracking-[-0.04em] text-white">
-                    {howWeWorkCaseStudy.title}
-                  </h3>
-
-                  <p className="text-[16px] tracking-[-0.02em] text-white">
-                    {howWeWorkCaseStudy.subtitle}
-                  </p>
-                </div>
-
-                <Link
-                  href={howWeWorkCaseStudy.href}
-                  className="flex items-center justify-between gap-[20px]"
-                >
-                  <span className="text-blue text-[16px] font-bold tracking-[-0.02em]">
-                    {howWeWorkCaseStudy.ctaLabel}
-                  </span>
-
-                  <span className="flex size-[40px] shrink-0 items-center justify-center rounded-full bg-white">
-                    <MoveRight
-                      size={20}
-                      strokeWidth={2.5}
-                      className="text-black"
-                    />
-                  </span>
-                </Link>
-              </div>
-            </div>
           </div>
         </Container>
       </Section>

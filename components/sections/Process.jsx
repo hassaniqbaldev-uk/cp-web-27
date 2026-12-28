@@ -7,20 +7,39 @@ import { useGSAP } from "@gsap/react";
 import { useLenis } from "lenis/react";
 import { useEffect, useRef } from "react";
 import Button from "../ui/Button";
+import DragMarquee from "../ui/DragMarquee";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
-const Step = ({
-  step: {
-    step,
-    title,
-    description,
-    accentClassName,
-    borderClassName,
-    textClassName,
-  },
-}) => {
+// The white step card: badge, title and text.
+const StepCard = ({
+  step: { step, title, description, borderClassName, textClassName },
+  className = "",
+}) => (
+  <div
+    className={`rounded-[20px] bg-white p-[30px] max-sm:p-[20px] ${className}`}
+  >
+    <p
+      className={`inline-flex w-fit rounded-full border px-[20px] py-[10px] text-[18px] font-medium tracking-[-0.02em] max-sm:px-[16px] max-sm:py-[6px] max-sm:text-[14px] ${borderClassName} ${textClassName}`}
+    >
+      STEP {step}
+    </p>
+
+    <h3 className="mt-[30px] text-[35px] font-bold tracking-[-0.07em] text-black max-sm:mt-[16px] max-sm:text-[26px] max-sm:leading-[30px]">
+      {title}
+    </h3>
+
+    <p className="text-text-body mt-[10px] text-[16px] leading-[24px] tracking-[-0.02em]">
+      {description}
+    </p>
+  </div>
+);
+
+// Desktop: a card on the timeline, with the dot and line that fill in.
+const Step = ({ step }) => {
+  const { accentClassName } = step;
+
   return (
     <li className="flex items-stretch gap-[20px] max-sm:gap-[14px]">
       <div className="flex w-[12px] shrink-0 flex-col items-center">
@@ -39,21 +58,7 @@ const Step = ({
         </span>
       </div>
 
-      <div className="flex-1 rounded-[20px] bg-white p-[30px] max-sm:p-[20px]">
-        <p
-          className={`inline-flex w-fit rounded-full border px-[20px] py-[10px] text-[18px] font-medium tracking-[-0.02em] max-sm:px-[16px] max-sm:py-[6px] max-sm:text-[14px] ${borderClassName} ${textClassName}`}
-        >
-          STEP {step}
-        </p>
-
-        <h3 className="mt-[30px] text-[35px] font-bold tracking-[-0.07em] text-black max-sm:mt-[16px] max-sm:text-[26px] max-sm:leading-[30px]">
-          {title}
-        </h3>
-
-        <p className="text-text-body mt-[10px] text-[16px] leading-[24px] tracking-[-0.02em]">
-          {description}
-        </p>
-      </div>
+      <StepCard step={step} className="flex-1" />
     </li>
   );
 };
@@ -80,7 +85,7 @@ const Process = () => {
   // the page carries on. No pinning, so the layout is untouched. Where the
   // whole panel doesn't fit the screen (tablet, phone) the page holds on the
   // steps box instead. The box has no scroll of its own: this is the only way
-  // through the steps.
+  // through the steps. Desktop only: below that the steps are a marquee.
   useEffect(() => {
     const node = scrollRef.current;
     // The grey panel: steps box -> its relative wrapper -> Container.
@@ -135,9 +140,12 @@ const Process = () => {
       const previous = lastScroll;
       lastScroll = scroll;
 
-      const element = frame();
-
       if (locked) return;
+
+      // Below desktop the steps are a marquee and this box is hidden.
+      if (!node.offsetParent) return;
+
+      const element = frame();
 
       const direction = Math.sign(scroll - previous);
       const y = lockY(element);
@@ -317,7 +325,7 @@ const Process = () => {
             </div>
           </div>
 
-          <div className="relative w-[480px] max-xl:w-full">
+          <div className="relative w-[480px] max-xl:hidden">
             <div
               ref={scrollRef}
               className="no-scrollbar h-[500px] overflow-hidden pb-[30px] max-sm:h-[460px]"
@@ -333,6 +341,23 @@ const Process = () => {
 
             <span className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-[120px] bg-linear-to-t from-[#f4f4f4] to-transparent opacity-85 max-sm:h-[80px]" />
           </div>
+
+          {/* Tablets and phones: the steps run in a drag marquee, edge to edge
+              of the panel. */}
+          <DragMarquee
+            pauseOnHover
+            className="hidden overflow-hidden rounded-b-[20px] pb-[50px] max-xl:-mx-[40px] max-xl:block max-sm:-mx-[20px] max-sm:pb-[40px]"
+            trackClassName="flex w-max items-stretch"
+            slideClassName="flex shrink-0 pr-[10px]"
+          >
+            {processSteps.map((processStep) => (
+              <StepCard
+                key={processStep.id}
+                step={processStep}
+                className="w-[340px] select-none max-sm:w-[260px]"
+              />
+            ))}
+          </DragMarquee>
         </Container>
       </Section>
     </>

@@ -1,22 +1,14 @@
 "use client";
 
 import { testimonials } from "@/config/common";
-import { Play, Star } from "lucide-react";
+import { Star } from "lucide-react";
 import { ImQuotesLeft } from "react-icons/im";
 import Image from "next/image";
-import { useRef, useState } from "react";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
-
-const clientFilm = {
-  src: "/videos/client-testimonial.mp4",
-  poster: "/images/home/little-astro-client-video-thumbnail.png",
-  name: "Ben",
-  role: "Little Astro, Founder",
-};
 
 const defaultBannerText = (
   <>
@@ -34,9 +26,6 @@ const Testimonials = ({
   bannerCtaLabel = "See the plans",
   bannerHref = "/services",
 }) => {
-  const videoRef = useRef(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-
   return (
     <>
       <Section
@@ -83,45 +72,11 @@ const Testimonials = ({
           </div>
         </Container>
 
-        <div className="relative z-10 mt-[60px] ml-[max(0px,calc((100%-1200px)/2))] flex items-stretch gap-[30px] max-xl:ml-[40px] max-sm:mt-[40px] max-sm:ml-0 max-sm:flex-col-reverse max-sm:gap-[20px]">
-          <div className="relative w-[370px] shrink-0 overflow-hidden rounded-[20px] max-sm:hidden">
-            <video
-              ref={videoRef}
-              playsInline
-              preload="metadata"
-              poster={clientFilm.poster}
-              controls={isPlaying}
-              onPlay={() => setIsPlaying(true)}
-              onPause={() => setIsPlaying(false)}
-              className="h-full w-full object-cover"
-            >
-              <source src={clientFilm.src} type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-
-            {!isPlaying && (
-              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-[20px] p-[20px]">
-                <div className="border-l border-white/60 pl-[12px]">
-                  <p className="text-[16px] font-bold tracking-[-0.02em] text-white">
-                    {clientFilm.name}
-                  </p>
-
-                  <p className="text-[14px] tracking-[-0.02em] text-white/80">
-                    {clientFilm.role}
-                  </p>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => videoRef.current?.play()}
-                  className="flex size-[45px] shrink-0 items-center justify-center rounded-full bg-white"
-                >
-                  <Play size={18} className="ml-[2px] fill-black text-black" />
-                </button>
-              </div>
-            )}
-          </div>
-
+        <div className="relative z-10 mt-[60px] flex items-stretch max-sm:mt-[40px]">
+          {/* The Little Astro client video card is hidden for now; it sat here,
+              before the review cards (video /videos/client-testimonial.mp4,
+              poster /images/home/little-astro-client-video-thumbnail.png,
+              "Ben, Little Astro, Founder"). */}
           <div className="relative min-w-0 flex-1">
             <DragMarquee
               pauseOnHover

@@ -75,7 +75,7 @@ const Faqs = ({
                   <span className="my-[20px] block h-px w-full bg-black/15 max-sm:my-[12px]" />
 
                   <Link
-                    href="mailto:hassan@cp.agency"
+                    href="mailto:hello@cp.agency"
                     className="flex items-center gap-[10px] text-[16px] tracking-[-0.02em] text-white max-sm:gap-[6px] max-sm:text-[14px]"
                   >
                     <svg
@@ -87,7 +87,7 @@ const Faqs = ({
                       <path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z" />
                       <path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z" />
                     </svg>
-                    hassan@cp.agency
+                    hello@cp.agency
                   </Link>
                 </div>
               </div>

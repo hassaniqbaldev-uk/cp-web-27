@@ -541,11 +541,11 @@ export const serviceDisciplines = [
     },
     featured: {
       image: "/images/home/drive-uk-service-img.png",
-      imageAlt: "Drive Uk project",
+      imageAlt: "Drive UK project",
       width: 440,
       height: 536,
       label: "Featured project",
-      title: "Drive Uk",
+      title: "Drive UK",
       categories: ["Wordpress"],
       href: "/work",
     },
@@ -689,6 +689,7 @@ export const howWeWorkItems = [
   },
 ];
 
+// Not shown for now (removed from the How we work section); kept to bring back.
 export const howWeWorkCaseStudy = {
   image: "/images/home/unicef-how-we-work-img.jpg",
   imageAlt: "Unicef fundraising campaign",
@@ -4888,7 +4889,7 @@ export const brandingSocialPosts = [
     id: "before",
     label: "Before",
     avatar: "/images/services/driveuk-avatar-branding-social.png",
-    name: "DriveUk",
+    name: "Drive UK",
     handle: "Drive UK social",
     image: "/images/services/driveuk-before-branding-social.png",
     imageWidth: 610,
@@ -4899,7 +4900,7 @@ export const brandingSocialPosts = [
     id: "after",
     label: "After",
     avatar: "/images/services/driveuk-avatar-branding-social.png",
-    name: "DriveUk",
+    name: "Drive UK",
     handle: "Drive UK social",
     image: "/images/services/driveuk-after-branding-social.png",
     imageWidth: 610,

@@ -63,7 +63,7 @@ const WordpressHero = () => {
                 title={
                   <>
                     <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-                      Wordpress
+                      WordPress
                     </span>
                     <br />
                     sites your <br />
@@ -71,7 +71,7 @@ const WordpressHero = () => {
                   </>
                 }
                 titleClassName="text-[75px] leading-[75px] font-bold tracking-[-0.06em] text-white max-sm:text-[40px] max-sm:leading-[42px]"
-                subtitle="Custom Wordpress design and development: fast, secure, and easy to edit after launch."
+                subtitle="Custom WordPress design and development: fast, secure, and easy to edit after launch."
                 subtitleClassName="mt-[25px] mb-[25px] max-w-[480px] max-xl:mx-auto text-[18px] leading-[28px] tracking-[-0.02em] text-white max-sm:mt-[20px] max-sm:mb-[30px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
@@ -88,7 +88,7 @@ const WordpressHero = () => {
                 href="/work"
                 className="group mt-[30px] inline-flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[20px] max-sm:text-[16px]"
               >
-                View Wordpress work
+                View WordPress work
                 <ArrowUpRight
                   size={18}
                   strokeWidth={2.5}
@@ -119,7 +119,7 @@ const WordpressHero = () => {
               <div className="gradient-border absolute top-[343px] left-[-46px] z-10 flex w-[185px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[18px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-lg:left-[-16px] max-sm:top-[64%] max-sm:left-[-8px] max-sm:w-[136px] max-sm:px-[8px] max-sm:py-[12px]">
                 <span className="text-[20px] leading-[26px] font-bold tracking-[-0.05em] whitespace-nowrap text-white max-sm:text-[14px] max-sm:leading-[18px]">
                   Focused <br />
-                  <span className="text-blue">Wordpress</span> builds <br />
+                  <span className="text-blue">WordPress</span> builds <br />
                   from <span className="text-blue">£1,500</span>
                 </span>
 

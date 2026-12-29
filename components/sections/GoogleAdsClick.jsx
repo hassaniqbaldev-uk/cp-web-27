@@ -12,7 +12,7 @@ const GoogleAdsClick = () => {
           <div className="flex min-h-[447px] items-center justify-between rounded-[20px] bg-[linear-gradient(90deg,var(--color-blue)_36%,#BFD5FF_70%)] pr-[107px] pl-[60px] max-xl:min-h-0 max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-xl:bg-[linear-gradient(180deg,var(--color-blue)_45%,#BFD5FF_85%)] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:gap-[30px] max-sm:px-[16px] max-sm:pt-[45px] max-sm:pb-[30px]">
             <div className="flex flex-col items-start max-xl:items-center max-xl:text-center">
               <SectionHeading
-                title="The click is only half the job."
+                title="The landing page decides if the click pays."
                 titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[30px] max-sm:leading-[32px]"
                 subtitle="A well-managed account still loses money if the ad sends people to a homepage built for something else. We write the ad and the landing page as one thing, so the page says what the search asked for. Then we track what happens next: forms, calls, bookings and sales."
                 subtitleClassName="mt-[20px] max-w-[575px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-xl:mx-auto max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"

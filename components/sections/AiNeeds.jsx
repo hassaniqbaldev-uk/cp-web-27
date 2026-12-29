@@ -49,9 +49,8 @@ const AiNeeds = () => {
             className="text-center"
             title={
               <>
-                Workflow, AI agent or connected <br className="max-xl:hidden" />
-                systems:{" "}
-                <span className="text-black/50">what do you need?</span>
+                One workflow, an AI agent <br className="max-xl:hidden" />
+                <span className="text-black/50">or your systems joined up</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[34px] max-sm:leading-[36px]"

@@ -61,8 +61,8 @@ const WebDesignNeeds = () => {
             className="text-center"
             title={
               <>
-                Redesign, new site or online store: <br />
-                <span className="text-black/50">what do you need?</span>
+                A redesign, a new site <br />
+                <span className="text-black/50">or an online store</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"

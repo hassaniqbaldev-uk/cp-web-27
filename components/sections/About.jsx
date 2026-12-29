@@ -36,7 +36,7 @@ const About = () => {
 
                 <div className="flex flex-col items-start max-sm:items-center">
                   <h3 className="text-[35px] leading-[35px] font-bold tracking-[-0.07em] text-black max-sm:text-[26px] max-sm:leading-[30px]">
-                    12 Years
+                    12+
                   </h3>
 
                   <p className="text-text-body text-[18px] leading-[20px] tracking-[-0.02em] max-sm:mt-[4px] max-sm:text-[14px]">

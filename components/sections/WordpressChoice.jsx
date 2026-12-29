@@ -41,7 +41,7 @@ const WordpressChoice = () => {
                 <div>
                   <blockquote className="max-w-[590px] text-[16px] leading-[21px] font-bold tracking-[-0.02em] text-black max-sm:text-[15px] max-sm:leading-[21px]">
                     “The right platform depends on what you need it to do. Where
-                    Wordpress fits, we build it fast, keep it flexible, and make
+                    WordPress fits, we build it fast, keep it flexible, and make
                     it easy for your team to use.”
                   </blockquote>
 

@@ -16,8 +16,8 @@ const PaidMediaJob = () => {
               className="max-xl:text-center"
               title={
                 <>
-                  The ad is only <br className="max-xl:hidden" />
-                  half the job.
+                  Ads and landing pages, <br className="max-xl:hidden" />
+                  planned together
                 </>
               }
               titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[30px] max-sm:leading-[32px]"

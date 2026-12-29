@@ -9,7 +9,7 @@ import { useSpamProtection } from "@/hooks/useSpamProtection";
 import { spamConfig } from "@/lib/spam/spamConfig";
 
 const jobTypes = [
-  { id: "wordpress", label: "Wordpress" },
+  { id: "wordpress", label: "WordPress" },
   { id: "woocommerce", label: "WooCommerce" },
   { id: "shopify", label: "Shopify" },
   { id: "seo", label: "SEO" },

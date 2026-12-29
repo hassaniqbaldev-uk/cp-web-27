@@ -493,7 +493,7 @@ export const serviceDisciplines = [
       height: 536,
       label: "Featured project",
       title: "Sunbox Campers",
-      categories: ["Wordpress"],
+      categories: ["WordPress"],
       href: "/work",
     },
   },
@@ -549,7 +549,7 @@ export const serviceDisciplines = [
       height: 536,
       label: "Featured project",
       title: "Drive UK",
-      categories: ["Wordpress"],
+      categories: ["WordPress"],
       href: "/work",
     },
   },
@@ -2775,7 +2775,7 @@ export const ecommerceIncluded = [
 export const ecommerceFeaturedWork = {
   image: "/images/home/casa-work-img.jpg",
   imageAlt: "The Casa Botanica Panama homepage on a laptop",
-  tags: ["Featured", "Web", "Wordpress", "Migration"],
+  tags: ["Featured", "Web", "WordPress", "Migration"],
   title: "Casa Botanica Panama",
   description:
     "A luxury villa brand moved off Squarespace and rebuilt around the stay, the photography and one clear route to book.",
@@ -2896,7 +2896,7 @@ export const wordpressFit = [
       "Teams that need familiar editing.",
       "Businesses that value a large ecosystem.",
     ],
-    cta: { label: "Discuss your Wordpress site", href: "/contact" },
+    cta: { label: "Discuss your WordPress site", href: "/contact" },
     featured: true,
   },
   {
@@ -2994,15 +2994,15 @@ export const wordpressProcess = [
 ];
 
 export const wordpressFormServices = [
-  "Focused Wordpress site",
-  "Custom Wordpress build",
+  "Focused WordPress site",
+  "Custom WordPress build",
   "Membership / learning site",
 ];
 
 export const wordpressPricingPlans = [
   {
     id: "focused",
-    name: "Focused Wordpress site",
+    name: "Focused WordPress site",
     prefix: "From",
     price: "£1,500",
     timeline: "3 to 4 weeks.",
@@ -3014,7 +3014,7 @@ export const wordpressPricingPlans = [
   },
   {
     id: "custom",
-    name: "Custom Wordpress build",
+    name: "Custom WordPress build",
     prefix: "From",
     price: "£3,500",
     timeline: "6 to 8 weeks.",
@@ -3556,8 +3556,8 @@ export const googleAdsResults = [
       {
         id: "result",
         icon: "/images/common/stat-icons/calendar.svg",
-        value: "30 Days",
-        label: "Result after",
+        value: "30 days",
+        label: "Results after",
       },
     ],
   },
@@ -3584,8 +3584,8 @@ export const googleAdsResults = [
       {
         id: "result",
         icon: "/images/common/stat-icons/calendar.svg",
-        value: "30 Days",
-        label: "Result after",
+        value: "30 days",
+        label: "Results after",
       },
     ],
   },
@@ -3792,8 +3792,8 @@ export const metaAdsResults = [
       {
         id: "result",
         icon: "/images/common/stat-icons/calendar.svg",
-        value: "30 Days",
-        label: "Result after",
+        value: "30 days",
+        label: "Results after",
       },
     ],
   },
@@ -3820,8 +3820,8 @@ export const metaAdsResults = [
       {
         id: "result",
         icon: "/images/common/stat-icons/calendar.svg",
-        value: "30 Days",
-        label: "Result after",
+        value: "30 days",
+        label: "Results after",
       },
     ],
   },
@@ -7305,7 +7305,7 @@ export const workCaseStudies = [
     id: "casa-botanica",
     image: "/images/home/casa-work-img.jpg",
     imageAlt: "The Casa Botanica Panama homepage on a laptop",
-    tags: ["Featured", "Web", "Wordpress", "Migration"],
+    tags: ["Featured", "Web", "WordPress", "Migration"],
     title: "Casa Botanica Panama",
     description:
       "A luxury villa brand moved off Squarespace and rebuilt around the stay, the photography and one clear route to book.",
@@ -7352,7 +7352,7 @@ export const workReview = {
 
 // Work listing (new design). Category, industry and service values are placeholders to adjust.
 export const workListingFilters = [
-  { id: "all", label: "All project" },
+  { id: "all", label: "All projects" },
   { id: "website-design", label: "Website design" },
   { id: "mobile-app", label: "Mobile App" },
   { id: "packaging", label: "Packaging" },

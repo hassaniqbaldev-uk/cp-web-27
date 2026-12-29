@@ -48,7 +48,7 @@ const projects = [
     id: "lola-blake",
     image: "/images/black-friday/lola-thumbnail.jpg",
     title: "lola & blake",
-    category: "Wordpress",
+    category: "WordPress",
     href: "/work",
   },
 ];

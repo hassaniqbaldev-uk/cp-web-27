@@ -35,9 +35,8 @@ const CroNeeds = () => {
             className="text-center"
             title={
               <>
-                CRO review, ongoing CRO or a <br className="max-xl:hidden" />
-                checkout fix:{" "}
-                <span className="text-black/50">what do you need?</span>
+                Start with a review, <br className="max-xl:hidden" />a checkout
+                fix <span className="text-black/50">or monthly CRO</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[32px] max-sm:leading-[34px]"

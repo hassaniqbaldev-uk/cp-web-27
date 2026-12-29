@@ -60,7 +60,11 @@ const IndustryDetail = async ({ params }) => {
 
       <IndustryHero hero={hero} features={features} />
 
-      <IndustryProblems intro={problems.intro} items={problems.items} />
+      <IndustryProblems
+        title={problems.title}
+        intro={problems.intro}
+        items={problems.items}
+      />
 
       <IndustryBuild
         title={builds.title}

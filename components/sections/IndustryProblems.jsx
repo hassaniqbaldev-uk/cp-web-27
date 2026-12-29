@@ -28,7 +28,7 @@ const ProblemCard = ({ title, fix, index }) => (
   </div>
 );
 
-const IndustryProblems = ({ intro, items }) => {
+const IndustryProblems = ({ title, intro, items }) => {
   return (
     <>
       <Section
@@ -38,7 +38,7 @@ const IndustryProblems = ({ intro, items }) => {
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <div className="flex items-center justify-between gap-[40px] max-xl:flex-col max-xl:gap-[20px] max-xl:text-center">
             <SectionHeading
-              title="Sound familiar?"
+              title={title}
               titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[40px]"
             />
 

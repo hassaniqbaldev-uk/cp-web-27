@@ -16,7 +16,7 @@ import SectionHeading from "../ui/SectionHeading";
 
 const defaultTitle = (
   <>
-    Questions? <span className="text-black/50">We are here to help</span>
+    Questions <span className="text-black/50">we get asked</span>
   </>
 );
 

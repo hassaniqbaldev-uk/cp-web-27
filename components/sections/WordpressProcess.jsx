@@ -18,7 +18,7 @@ const WordpressProcess = () => {
               title={
                 <>
                   How we build your <br />
-                  <span className="text-blue">Wordpress site</span>
+                  <span className="text-blue">WordPress site</span>
                 </>
               }
               titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"

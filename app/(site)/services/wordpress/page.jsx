@@ -36,7 +36,7 @@ const Wordpress = () => {
         id="wordpress-case-studies"
         title={
           <>
-            Wordpress sites we’ve <br />
+            WordPress sites we’ve <br />
             <span className="text-black/50">designed and built</span>
           </>
         }
@@ -66,7 +66,7 @@ const Wordpress = () => {
         id="wordpress-faqs"
         title={
           <>
-            Wordpress <br className="max-xl:hidden" />
+            WordPress <br className="max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }
@@ -91,7 +91,7 @@ const Wordpress = () => {
               </>
             }
             subtitle="Tell us what the site needs to do and what it’s built on now. We’ll say plainly whether WordPress is still the right home for it."
-            quote="Our Wordpress site is slow and hard for the team to edit."
+            quote="Our WordPress site is slow and hard for the team to edit."
             submitLabel="Send my site details"
             services={wordpressFormServices}
           />

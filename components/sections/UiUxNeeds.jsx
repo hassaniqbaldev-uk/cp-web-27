@@ -13,9 +13,8 @@ const UiUxNeeds = () => {
             className="text-center"
             title={
               <>
-                UX audit, redesign or product UX:{" "}
-                <br className="sm:max-lg:hidden" />
-                <span className="text-black/50">what do you need?</span>
+                An audit, a redesign <br className="sm:max-lg:hidden" />
+                <span className="text-black/50">or UX for your product</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"

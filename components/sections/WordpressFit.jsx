@@ -75,7 +75,7 @@ const WordpressFit = () => {
             className="text-center"
             title={
               <>
-                Wordpress is a good fit, <br />
+                WordPress is a good fit, <br />
                 <span className="text-black/50">and when it’s not</span>
               </>
             }

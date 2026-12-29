@@ -13,9 +13,8 @@ const BrandingNeeds = () => {
             className="text-center"
             title={
               <>
-                Refresh, rebrand or new brand:{" "}
-                <br className="sm:max-xl:hidden" />
-                <span className="text-black/50">which do you need?</span>
+                A refresh, a rebrand <br className="sm:max-xl:hidden" />
+                <span className="text-black/50">or a brand from scratch</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"

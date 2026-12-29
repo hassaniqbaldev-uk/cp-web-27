@@ -17,7 +17,7 @@ const WordpressServices = () => {
             className="text-center"
             title={
               <>
-                Our Wordpress <span className="text-black/50">services</span>
+                Our WordPress <span className="text-black/50">services</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[30px] max-sm:leading-[32px]"

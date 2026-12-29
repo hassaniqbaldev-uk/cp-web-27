@@ -105,6 +105,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where recruitment sites lose people",
       intro:
         "The same four problems come up with almost every recruiter we talk to. Here is what we do about each one.",
       items: [
@@ -323,6 +324,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where online shops lose sales",
       intro:
         "The same four problems come up with almost every shop owner we talk to. Here is what we do about each one.",
       items: [
@@ -527,6 +529,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where trade sites lose jobs",
       intro:
         "The same four problems come up with almost every trade business we talk to. Here is what we do about each one.",
       items: [
@@ -731,6 +734,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where clinic sites lose bookings",
       intro:
         "The same four problems come up with almost every clinic and practitioner we talk to. Here is what we do about each one.",
       items: [
@@ -935,6 +939,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where consultancy sites lose enquiries",
       intro:
         "The same four problems come up with almost every consultant and firm we talk to. Here is what we do about each one.",
       items: [
@@ -1138,6 +1143,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where B2B sites lose buyers",
       intro:
         "The same four problems come up with almost every tech and B2B team we talk to. Here is what we do about each one.",
       items: [
@@ -1336,6 +1342,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where charity sites lose supporters",
       intro:
         "The same four problems come up with almost every charity we talk to. Here is what we do about each one.",
       items: [
@@ -1539,6 +1546,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where travel sites lose bookings",
       intro:
         "The same four problems come up with almost every travel and hospitality business we talk to. Here is what we do about each one.",
       items: [
@@ -1741,6 +1749,7 @@ export const industryDetails = [
       },
     ],
     problems: {
+      title: "Where driving school sites lose learners",
       intro:
         "The same four problems come up with almost every driving school we talk to. Here is what we do about each one.",
       items: [

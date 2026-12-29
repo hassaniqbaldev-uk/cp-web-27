@@ -92,7 +92,7 @@ const Hero = () => {
                     <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_74.04%)] bg-clip-text text-transparent">
                       Growth
                     </span>{" "}
-                    Focused<span className="text-dark-pink">.</span>
+                    focused<span className="text-dark-pink">.</span>
                   </>
                 }
                 titleClassName="my-[30px] text-[130px] leading-[110px] font-bold tracking-[-0.07em] text-white max-sm:my-[24px] max-sm:text-[78px] max-sm:leading-[70px]"

@@ -41,7 +41,7 @@ const GoogleAdsFit = () => {
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
-            title="Is Google Ads right for you?"
+            title="Google Ads works when people already search for you."
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
           />
 

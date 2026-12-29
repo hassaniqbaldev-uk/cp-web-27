@@ -13,9 +13,8 @@ const SeoNeeds = () => {
             className="text-center"
             title={
               <>
-                SEO Audits, SEO & Migrations:{" "}
-                <br className="sm:max-xl:hidden" />
-                <span className="text-black/50">what do you need?</span>
+                An audit, monthly SEO <br className="sm:max-xl:hidden" />
+                <span className="text-black/50">or a safe migration</span>
               </>
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"

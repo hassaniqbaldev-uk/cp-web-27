@@ -17,8 +17,9 @@ const WebflowReview = () => {
               <SectionHeading
                 title={
                   <>
-                    Is Webflow right for <br className="max-xl:hidden" />
-                    your site?
+                    When Webflow is the right choice,{" "}
+                    <br className="max-xl:hidden" />
+                    and when it isn’t
                   </>
                 }
                 titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[30px] max-sm:leading-[32px]"

@@ -4,16 +4,33 @@ import Button from "./Button";
 
 // Thank-you screen shown in place of a form after it sends. onBack brings the
 // blank form back. "light" is for white cards, "dark" for coloured panels
-// (white text and buttons).
+// (white text and buttons), "orange" for the orange panel, where the
+// pink-to-orange gradient would blend into the background.
 const tones = {
   light: {
+    circle:
+      "bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] text-white",
     title: "text-black",
+    highlight:
+      "bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text text-transparent",
     text: "text-text-body",
     back: "bg-black text-white hover:text-white",
     link: "border-text-body/30 text-black",
   },
   dark: {
+    circle:
+      "bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] text-white",
     title: "text-white",
+    highlight:
+      "bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text text-transparent",
+    text: "text-white",
+    back: "bg-white text-black hover:text-white",
+    link: "border-white/50 text-white",
+  },
+  orange: {
+    circle: "bg-white text-orange",
+    title: "text-white",
+    highlight: "text-black",
     text: "text-white",
     back: "bg-white text-black hover:text-white",
     link: "border-white/50 text-white",
@@ -28,9 +45,11 @@ const FormThankYou = ({ onBack, tone = "light" }) => {
       role="status"
       className="flex flex-col items-center py-[30px] text-center max-sm:py-[10px]"
     >
-      <span className="flex size-[90px] items-center justify-center rounded-full bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] max-sm:size-[70px]">
+      <span
+        className={`flex size-[90px] items-center justify-center rounded-full max-sm:size-[70px] ${colours.circle}`}
+      >
         <HiOutlineCheckCircle
-          className="size-[42px] text-white max-sm:size-[32px]"
+          className="size-[42px] max-sm:size-[32px]"
           aria-hidden
         />
       </span>
@@ -39,9 +58,7 @@ const FormThankYou = ({ onBack, tone = "light" }) => {
         className={`mt-[40px] text-[45px] leading-[48px] font-extrabold tracking-[-0.06em] ${colours.title} max-sm:mt-[30px] max-sm:text-[32px] max-sm:leading-[36px]`}
       >
         Thanks for your{" "}
-        <span className="bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] text-transparent">
-          enquiry
-        </span>
+        <span className={`pr-[0.07em] ${colours.highlight}`}>enquiry</span>
       </p>
 
       <p

@@ -221,6 +221,11 @@ export const pageSeo = {
     description:
       "How we redesigned and rebuilt tycoon.com for the Peter Jones Foundation’s free enterprise competition, with clear routes for students, teachers and trusts.",
   },
+  "/work/planet-gloop": {
+    title: "Planet Gloop: Slime Lab Booking Page | CreativePixels",
+    description:
+      "How we designed and built the Planet Gloop page for Little Astronauts in Hull, with clear prices, session types and a party booking route for parents.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

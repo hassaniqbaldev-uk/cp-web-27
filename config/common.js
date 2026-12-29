@@ -7373,6 +7373,17 @@ export const workListingProjects = [
     service: "Website Redesign",
   },
   {
+    id: "planet-gloop",
+    client: "Planet Gloop",
+    title: "Slime lab booking page for Planet Gloop in Hull",
+    image: "/images/work/planet-gloop-work-card.jpg",
+    imageAlt: "The Planet Gloop website on a laptop",
+    href: "/work/planet-gloop",
+    category: "website-design",
+    industry: "Hospitality",
+    service: "Custom Development",
+  },
+  {
     id: "casa-botanica",
     client: "Casa Botanica Panama",
     title: "Boutique villa website with a custom booking system",
@@ -8362,6 +8373,152 @@ export const tycoonMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["asula", "casa-botanica"],
+};
+
+export const planetGloopHero = {
+  titleHighlight: "Slime",
+  titleAccent: "sessions,",
+  title: "now easy to book.",
+  description:
+    "We designed and built the Planet Gloop page for Little Astronauts in Hull: a slime-making lab for ages 3 to 12, with clear prices, session types and party bookings for parents.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Planet Gloop, Hull",
+  services: [
+    "Page design & build",
+    "Session & price layout",
+    "Party booking route",
+    "Local SEO setup",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Planet Gloop case study video",
+};
+
+export const planetGloopProblem = {
+  title: "A new idea parents had to get fast",
+  description:
+    "Planet Gloop is a slime lab inside a soft play centre. Parents needed to understand it in seconds: what the kids make, how long it takes, what it costs and how to book.",
+  problems: [
+    "A new kind of session nobody had heard of yet",
+    "Three options with different prices",
+    "Rules parents need to know before they arrive",
+  ],
+  image: "/images/work/planet-gloop/problem-devices.png",
+  imageAlt: "Planet Gloop homepage on desktop and tablet",
+};
+
+export const planetGloopBrand = {
+  title: "Designed from",
+  titleHighlight: "the brand",
+  description:
+    "We designed Planet Gloop as its own world inside the Little Astronauts space theme: slime green, deep purple and big, playful type.",
+  image: "/images/work/planet-gloop/brand-system.png",
+  imageAlt:
+    "Planet Gloop design system: Luckiest Guy typeface, and the Green, Lime and Plum colour palette",
+  logo: "/images/work/planet-gloop/logo.png",
+  logoAlt: "Planet Gloop",
+  mockup: "/images/work/planet-gloop/brand-mockup.png",
+  mockupAlt: "Planet Gloop homepage",
+};
+
+export const planetGloopPages = {
+  title: "Every session,",
+  titleHighlight: "clear at a glance",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/planet-gloop/page-1.png",
+      imageAlt: "Planet Gloop homepage",
+      height: 526,
+    },
+    {
+      id: "parties",
+      image: "/images/work/planet-gloop/page-2.png",
+      imageAlt: "Planet Gloop parties page",
+      height: 526,
+    },
+    {
+      id: "schools",
+      image: "/images/work/planet-gloop/page-3.png",
+      imageAlt: "Planet Gloop schools page",
+      height: 527,
+    },
+    {
+      id: "experience",
+      image: "/images/work/planet-gloop/page-4.png",
+      imageAlt: "Planet Gloop experience page",
+      height: 525,
+    },
+    {
+      id: "contact",
+      image: "/images/work/planet-gloop/page-5.png",
+      imageAlt: "Planet Gloop contact page",
+      height: 527,
+    },
+  ],
+};
+
+export const planetGloopFeature = {
+  title: "Four steps to slime",
+  quote:
+    "The page walks parents through a visit in four simple steps, then shows the three sessions side by side: Play & Gloop, Glow & Explode and the Gloop Party.",
+  name: "Name",
+  role: "Owner, Planet Gloop",
+  image: "/images/work/planet-gloop/feature-laptop.png",
+  imageAlt: "Planet Gloop homepage on a laptop",
+};
+
+export const planetGloopResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "price",
+      value: "£19.95",
+      label: "Prices clear from the first screen",
+    },
+    {
+      id: "steps",
+      value: "4 steps",
+      label: "How a visit works, in plain English",
+    },
+    {
+      id: "parties",
+      value: "Parties",
+      label: "A clear route to book a Gloop Party",
+    },
+  ],
+  image: "/images/work/planet-gloop/results.png",
+  imageAlt: "Planet Gloop website on a laptop",
+  caption:
+    "We still look after the site, from SEO fixes to new pages such as careers.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const planetGloopCta = {
+  title: "Running a",
+  titleHighlight: "family attraction?",
+  description:
+    "We'll build pages that parents understand in seconds and book in a few taps.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  image: "/images/work/planet-gloop/cta-image.png",
+  imageAlt: "The Planet Gloop website on a laptop",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const planetGloopMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["tycoon", "asula"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

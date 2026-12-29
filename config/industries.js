@@ -187,8 +187,7 @@ export const industryDetails = [
         className:
           "bg-[linear-gradient(216deg,#fff1cf_0%,#ffda7d_100%)] object-cover",
       },
-      // Placeholder: no Amnis case study page yet, so this goes to the work listing.
-      href: "/work",
+      href: "/work/amnis",
       stats: [
         {
           id: "divisions",

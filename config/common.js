@@ -7394,6 +7394,17 @@ export const workListingProjects = [
     service: "Ecommerce",
   },
   {
+    id: "amnis",
+    client: "Amnis Recruitment",
+    title: "Three divisions, one site for clients and candidates",
+    image: "/images/work/amnis-work-card.jpg",
+    imageAlt: "The Amnis Recruitment website on a laptop",
+    href: "/work/amnis",
+    category: "website-design",
+    industry: "Recruitment & Staffing",
+    service: "Custom Development",
+  },
+  {
     id: "casa-botanica",
     client: "Casa Botanica Panama",
     title: "Boutique villa website with a custom booking system",
@@ -8679,6 +8690,154 @@ export const smokeyCarterMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["planet-gloop", "tycoon"],
+};
+
+export const amnisHero = {
+  titleHighlight: "Three divisions,",
+  title: "one clear site.",
+  description:
+    "We designed and built the Amnis site so schools, care providers and businesses can request staff fast, and candidates can find the right division and send a CV in minutes.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Amnis, recruitment for care, commercial and education",
+  services: [
+    "Website design & UX",
+    "WordPress build",
+    "Client & candidate journeys",
+    "SEO setup",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Amnis Recruitment case study video",
+};
+
+export const amnisVideo = {
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Amnis Recruitment site walkthrough video",
+};
+
+export const amnisProblem = {
+  title: "Care, commercial and education",
+  description:
+    "Amnis grew from an education agency in Manchester into three divisions and three offices. Clients and candidates needed to land in the right place first time, without wading through roles that aren't for them.",
+  problems: [
+    "Two audiences: people hiring and people looking for work",
+    "Three divisions with very different roles",
+    "Urgent vacancies where speed matters",
+  ],
+  image: "/images/work/amnis/problem-devices.png",
+  imageAlt: "Amnis Recruitment homepage and about page",
+};
+
+export const amnisBrand = {
+  title: "Designed from",
+  titleHighlight: "the brand",
+  description:
+    "We built a design system in Figma around Amnis's people-first brand: confident colour, warm photography and plain-spoken copy.",
+  image: "/images/work/amnis/brand-board.png",
+  imageAlt:
+    "Amnis design system: the Amnis logo, Outfit typeface, and the Purple, Yellow and White colour palette",
+};
+
+export const amnisPages = {
+  title: "Every division,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/amnis/page-1.png",
+      imageAlt: "Amnis Recruitment homepage",
+      height: 527,
+    },
+    {
+      id: "schools",
+      image: "/images/work/amnis/page-2.png",
+      imageAlt: "Amnis Recruitment schools page",
+      height: 527,
+    },
+    {
+      id: "schools-support",
+      image: "/images/work/amnis/page-3.png",
+      imageAlt: "Amnis Recruitment working with schools page",
+      height: 528,
+    },
+    {
+      id: "about",
+      image: "/images/work/amnis/page-4.png",
+      imageAlt: "Amnis Recruitment about page",
+      height: 526,
+    },
+    {
+      id: "divisions",
+      image: "/images/work/amnis/page-5.png",
+      imageAlt: "Amnis Recruitment care, commercial and education page",
+      height: 528,
+    },
+  ],
+};
+
+export const amnisFeature = {
+  title: "Request staff or send a CV",
+  quote:
+    "Both routes sit in the header on every page, so a school with a cover gap and a teacher looking for work each get there in one click.",
+  name: "Sunny",
+  role: "Owner, Amnis Recruitment",
+  image: "/images/work/amnis/feature-scene.png",
+  imageAlt: "Amnis Recruitment homepage on a laptop",
+};
+
+export const amnisResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "divisions",
+      value: "3 divisions",
+      label: "Care, Commercial and Education, each with its own page",
+    },
+    {
+      id: "offices",
+      value: "3 offices",
+      label: "Manchester, Birmingham and London, one call away",
+    },
+    {
+      id: "click",
+      value: "1 click",
+      label: "To request staff or send a CV",
+    },
+  ],
+  image: "/images/work/amnis/results-laptop.png",
+  imageAlt: "Amnis Recruitment homepage on a laptop",
+  caption:
+    "Built for a relationship-led recruiter working with clients since 2014.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const amnisCta = {
+  title: "Running a",
+  titleHighlight: "recruitment agency?",
+  description:
+    "We'll build a site that wins clients and candidates, without the job-board feel.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  image: "/images/work/amnis/cta-image.png",
+  imageAlt: "Amnis Recruitment homepage on a tilted laptop",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const amnisMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["smokey-carter", "planet-gloop"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

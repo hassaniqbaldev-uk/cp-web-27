@@ -231,6 +231,11 @@ export const pageSeo = {
     description:
       "How we designed and built The Smokey Carter’s WooCommerce shop for award-winning BBQ rubs, sauces and gift sets, with the awards shown up front.",
   },
+  "/work/amnis": {
+    title: "Amnis Recruitment: Recruitment Agency Website | CreativePixels",
+    description:
+      "How we designed and built the Amnis Recruitment site so clients can request staff fast and candidates find the right division and send a CV in minutes.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

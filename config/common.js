@@ -7405,6 +7405,17 @@ export const workListingProjects = [
     service: "Custom Development",
   },
   {
+    id: "3d-cad-visuals",
+    client: "3D CAD Visuals",
+    title: "A CGI studio, now winning work online",
+    image: "/images/work/3d-cad-visuals-work-card.jpg",
+    imageAlt: "The 3D CAD Visuals website on desktop pages",
+    href: "/work/3d-cad-visuals",
+    category: "website-design",
+    industry: "Architectural CGI",
+    service: "Custom Development",
+  },
+  {
     id: "casa-botanica",
     client: "Casa Botanica Panama",
     title: "Boutique villa website with a custom booking system",
@@ -8824,6 +8835,152 @@ export const amnisMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["smokey-carter", "planet-gloop"],
+};
+
+export const cadVisualsHero = {
+  titleHighlight: "A CGI studio,",
+  title: "now winning work online.",
+  description:
+    "We designed and built 3D CAD Visuals' WordPress site, so developers, architects and estate agents can see the work, pick the right package and get in touch. We still keep it fast and well ranked.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "3D CAD Visuals, architectural CGI studio, UK",
+  services: [
+    "Website design & UX",
+    "WordPress & Elementor build",
+    "Portfolio & video pages",
+    "Speed & SEO",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "3D CAD Visuals case study video",
+};
+
+export const cadVisualsProblem = {
+  title: "Stunning work, three buyers",
+  description:
+    "The studio makes renders, flythroughs and 360° tours for developers, architects and estate agents. Each buyer wants something different, and the work had to sell the service without slowing the site down.",
+  problems: [
+    "Three audiences, each with different goals",
+    "Heavy images and video that had to load fast",
+    "Proof, like the Channel 4 feature, that had to be seen",
+  ],
+  image: "/images/work/3d-cad-visuals/problem-devices.png",
+  imageAlt: "3D CAD Visuals homepage and about page",
+};
+
+export const cadVisualsBrand = {
+  title: "Designed from the",
+  titleHighlight: "brand",
+  description:
+    "We built a design system in Figma around the work: dark, gallery-style pages that let the CGIs and flythrough videos do the talking.",
+  image: "/images/work/3d-cad-visuals/brand-board.png",
+  imageAlt:
+    "3D CAD Visuals design system: the 3D CAD Visuals logo, Cal Sans typeface, and the Dark Blue, Light Blue and White colour palette",
+};
+
+// Add each page screenshot's image path when it's ready; a grey placeholder shows until then.
+export const cadVisualsPages = {
+  title: "Every service,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "",
+      imageAlt: "3D CAD Visuals homepage",
+      height: 527,
+    },
+    {
+      id: "interior-cgis",
+      image: "",
+      imageAlt: "3D CAD Visuals interior CGIs page",
+      height: 527,
+    },
+    {
+      id: "exterior-cgis",
+      image: "",
+      imageAlt: "3D CAD Visuals exterior CGIs page",
+      height: 527,
+    },
+    {
+      id: "flythrough-videos",
+      image: "",
+      imageAlt: "3D CAD Visuals flythrough videos page",
+      height: 527,
+    },
+    {
+      id: "360-vr",
+      image: "",
+      imageAlt: "3D CAD Visuals 360° VR page",
+      height: 527,
+    },
+  ],
+};
+
+export const cadVisualsFeature = {
+  title: "A package for every buyer",
+  quote:
+    "Tailored CGI packages for architects, developers and estate agents, so each visitor finds what they need in one click.",
+  name: "5 services",
+  role: "Interiors, exteriors, product, flythroughs, 360° VR",
+  // Add the packages section image here; a grey placeholder shows until then.
+  image: "",
+  imageAlt:
+    "3D CAD Visuals packages for architects, developers and estate agents",
+};
+
+export const cadVisualsResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "projects",
+      value: "1,000+",
+      label: "Projects, now shown in the portfolio",
+    },
+    {
+      id: "channel-4",
+      value: "Channel 4",
+      label: "TV feature put front and centre",
+    },
+    {
+      id: "faster",
+      value: "Faster",
+      label: "Speed and SEO fixes after launch",
+    },
+  ],
+  // Add the best CGI render from the portfolio here; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "A CGI render from the 3D CAD Visuals portfolio",
+  caption:
+    "We still look after the site, including speed and SEO improvements.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const cadVisualsCta = {
+  title: "Selling something",
+  titleHighlight: "visual?",
+  description:
+    "We'll build a site that shows the work at its best and still loads fast.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  // Add the hero CGI render or the homepage on mobile here; a grey placeholder shows until then.
+  image: "",
+  imageAlt: "3D CAD Visuals homepage",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const cadVisualsMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["amnis", "smokey-carter"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

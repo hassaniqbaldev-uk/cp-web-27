@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" width="141.594" height="171.937" viewBox="0 0 141.594 171.937" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group" opacity="0.22">
+<mask id="mask0_0_4" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="142" height="172">
+<rect id="Rectangle 537" width="141.594" height="171.937" fill="url(#paint0_linear_0_4)"/>
+</mask>
+<g mask="url(#mask0_0_4)">
+<path id="Union" opacity="0.8" d="M65.0647 -0.223446C107.181 -0.223236 141.446 38.4423 141.446 85.968C141.445 133.493 107.181 172.159 65.0647 172.159H0.00319463V155.966H65.0647C99.272 155.966 127.095 124.569 127.095 85.968C127.095 47.3668 99.272 15.9691 65.0647 15.9689H0.00319463V-0.223446H65.0647ZM50.3137 31.6887C65.5404 31.6887 77.9466 45.6674 77.9466 62.8713C77.9464 71.8186 74.5398 79.8831 69.1145 85.5041C74.5403 91.1252 77.9466 99.191 77.9466 108.139C77.9465 125.343 65.5594 139.32 50.3137 139.32H0.00319463V123.128H50.3137C57.6317 123.128 63.5969 116.397 63.5969 108.139C63.5969 100.118 57.8224 93.6017 50.7141 93.6017H0.0227259V77.4084H50.7141L51.0462 77.4035C58.0013 77.2045 63.5967 70.7672 63.5969 62.8713C63.5969 54.6134 57.6317 47.882 50.3137 47.882H0.00319463V31.6887H50.3137Z" fill="url(#paint1_linear_0_4)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="2.52322e-06" y1="86.2764" x2="146.221" y2="86.2764" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0.75"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_4" x1="0.00319715" y1="86.2769" x2="146.068" y2="86.2769" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0.75"/>
+</linearGradient>
+</defs>
+</svg>

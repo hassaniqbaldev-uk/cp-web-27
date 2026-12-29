@@ -236,6 +236,11 @@ export const pageSeo = {
     description:
       "How we designed and built the Amnis Recruitment site so clients can request staff fast and candidates find the right division and send a CV in minutes.",
   },
+  "/work/3d-cad-visuals": {
+    title: "3D CAD Visuals: CGI Studio Website | CreativePixels",
+    description:
+      "How we designed and built the 3D CAD Visuals WordPress site so developers, architects and estate agents can see the work, pick a package and get in touch.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

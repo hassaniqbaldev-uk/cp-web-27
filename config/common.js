@@ -8564,13 +8564,6 @@ export const smokeyCarterHero = {
   videoTitle: "The Smokey Carter case study video",
 };
 
-export const smokeyCarterVideo = {
-  // Add the video and poster here when they're ready; a grey placeholder shows until then.
-  video: "",
-  poster: "",
-  videoTitle: "The Smokey Carter shop walkthrough video",
-};
-
 export const smokeyCarterProblem = {
   title: "A big range that had to feel easy",
   description:
@@ -8712,13 +8705,6 @@ export const amnisHero = {
   video: "",
   poster: "",
   videoTitle: "Amnis Recruitment case study video",
-};
-
-export const amnisVideo = {
-  // Add the video and poster here when they're ready; a grey placeholder shows until then.
-  video: "",
-  poster: "",
-  videoTitle: "Amnis Recruitment site walkthrough video",
 };
 
 export const amnisProblem = {

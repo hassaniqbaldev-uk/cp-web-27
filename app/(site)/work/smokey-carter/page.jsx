@@ -9,7 +9,6 @@ import SmokeyCarterMoreWork from "@/components/sections/SmokeyCarterMoreWork";
 import SmokeyCarterPages from "@/components/sections/SmokeyCarterPages";
 import SmokeyCarterProblem from "@/components/sections/SmokeyCarterProblem";
 import SmokeyCarterResults from "@/components/sections/SmokeyCarterResults";
-import SmokeyCarterVideo from "@/components/sections/SmokeyCarterVideo";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -30,7 +29,6 @@ const SmokeyCarter = () => {
         trackClassName="gap-[120px] pr-[calc((100vw/var(--panels-zoom,1)-1203px)/2)] max-xl:gap-[100px] max-xl:pt-[150px] max-xl:pr-0 max-xl:pb-[120px] max-sm:gap-[80px] max-sm:pt-[130px] max-sm:pb-[80px]"
       >
         <SmokeyCarterHero />
-        <SmokeyCarterVideo />
         <SmokeyCarterProblem />
         <SmokeyCarterBrand />
         <SmokeyCarterPages />

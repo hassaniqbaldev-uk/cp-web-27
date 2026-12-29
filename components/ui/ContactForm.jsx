@@ -1,6 +1,24 @@
+"use client";
+
 import { contactTopics } from "@/config/common";
-import { ArrowUpRight, Calendar, ChevronDown, Clock, Plus } from "lucide-react";
+import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { spamConfig } from "@/lib/spam/spamConfig";
+import {
+  ArrowUpRight,
+  Calendar,
+  CircleCheck,
+  ChevronDown,
+  Clock,
+  Plus,
+} from "lucide-react";
 import Link from "next/link";
+import { useEffect, useId, useState } from "react";
+import HoneypotField from "./HoneypotField";
+
+// How long the thank-you message shows before the blank form comes back.
+const RESET_DELAY_MS = 8000;
+
+const ERROR_MESSAGE = "Something went wrong. Please try again, or book a call.";
 
 const assurances = [
   {
@@ -15,19 +33,107 @@ const assurances = [
   },
 ];
 
+// Sends to /api/contact, which emails the enquiry (recipients in
+// lib/mail/recipients.js). Same pipeline as the Black Friday quote form.
 const ContactForm = ({ showAssurances = false }) => {
+  // Unique field ids per copy, since some pages show the form twice.
+  const uid = useId();
+  const fieldId = (name) => `contact-${uid}-${name}`;
+  const [submitting, setSubmitting] = useState(false);
+  const [sentName, setSentName] = useState(null);
+  const [error, setError] = useState("");
+  const { honeypotRef, honeypotName, getToken, getHoneypot } =
+    useSpamProtection(spamConfig.actions.contact);
+
+  // After the thank-you message has shown for a while, bring the form back.
+  useEffect(() => {
+    if (sentName === null) return;
+
+    const timer = setTimeout(() => setSentName(null), RESET_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [sentName]);
+
+  const submit = async (event) => {
+    event.preventDefault();
+    setError("");
+    setSubmitting(true);
+
+    const form = event.currentTarget;
+    const fields = Object.fromEntries(new FormData(form));
+    const topic =
+      contactTopics.find(({ value }) => value === fields.topic)?.label ??
+      fields.topic;
+
+    try {
+      const token = await getToken();
+
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...fields,
+          topic,
+          page: window.location.pathname,
+          token,
+          [honeypotName]: getHoneypot(),
+        }),
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok || !result.ok) {
+        setError(ERROR_MESSAGE);
+        return;
+      }
+
+      form.reset();
+      setSentName(fields.name?.trim() || "");
+    } catch {
+      setError(ERROR_MESSAGE);
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  if (sentName !== null) {
+    return (
+      <div role="status" className="flex flex-col items-start gap-[16px]">
+        <CircleCheck size={40} strokeWidth={2} className="text-orange" />
+
+        <p className="text-[28px] leading-[32px] font-bold tracking-[-0.04em] text-black max-sm:text-[24px] max-sm:leading-[28px]">
+          Thanks{sentName ? `, ${sentName}` : ""}. We’ve got your enquiry.
+        </p>
+
+        <p className="text-text-body text-[16px] leading-[24px] tracking-[-0.02em]">
+          A senior member of our team will read it and reply within one working
+          day.
+        </p>
+
+        <button
+          type="button"
+          onClick={() => setSentName(null)}
+          className="text-text-body cursor-pointer text-[14px] tracking-[-0.02em] underline underline-offset-[3px]"
+        >
+          Send another enquiry
+        </button>
+      </div>
+    );
+  }
+
   return (
-    <form className="flex flex-col gap-[30px]">
+    <form onSubmit={submit} className="relative flex flex-col gap-[30px]">
+      <HoneypotField inputRef={honeypotRef} name={honeypotName} />
+
       <div className="relative">
         <label
-          htmlFor="contact-topic"
+          htmlFor={fieldId("topic")}
           className="absolute -top-[8px] left-[14px] z-10 bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
         >
           What do you need help with?
         </label>
 
         <select
-          id="contact-topic"
+          id={fieldId("topic")}
           name="topic"
           required
           defaultValue=""
@@ -54,14 +160,14 @@ const ContactForm = ({ showAssurances = false }) => {
       <div className="grid grid-cols-2 gap-[20px] max-sm:grid-cols-1 max-sm:gap-[30px]">
         <div className="relative">
           <label
-            htmlFor="contact-name"
+            htmlFor={fieldId("name")}
             className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
           >
             Your name
           </label>
 
           <input
-            id="contact-name"
+            id={fieldId("name")}
             name="name"
             type="text"
             autoComplete="name"
@@ -72,16 +178,17 @@ const ContactForm = ({ showAssurances = false }) => {
 
         <div className="relative">
           <label
-            htmlFor="contact-email"
+            htmlFor={fieldId("email")}
             className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
           >
             Your email
           </label>
 
           <input
-            id="contact-email"
+            id={fieldId("email")}
             name="email"
             type="email"
+            required
             autoComplete="email"
             placeholder="you@company.com"
             className="placeholder:text-text-body/60 w-full rounded-[10px] border border-black/15 px-[20px] py-[18px] text-[18px] tracking-[-0.02em] text-black focus:border-black focus:outline-none"
@@ -91,7 +198,7 @@ const ContactForm = ({ showAssurances = false }) => {
 
       <div className="relative">
         <label
-          htmlFor="contact-project"
+          htmlFor={fieldId("project")}
           className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:text-[12px]"
         >
           Tell us about your project{" "}
@@ -99,7 +206,7 @@ const ContactForm = ({ showAssurances = false }) => {
         </label>
 
         <textarea
-          id="contact-project"
+          id={fieldId("project")}
           name="project"
           rows={1}
           required
@@ -141,14 +248,14 @@ const ContactForm = ({ showAssurances = false }) => {
           ].map(({ id, label, placeholder }) => (
             <div key={id} className="relative">
               <label
-                htmlFor={`contact-${id}`}
+                htmlFor={fieldId(id)}
                 className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
               >
                 {label}
               </label>
 
               <input
-                id={`contact-${id}`}
+                id={fieldId(id)}
                 name={id}
                 type="text"
                 placeholder={placeholder}
@@ -161,11 +268,21 @@ const ContactForm = ({ showAssurances = false }) => {
 
       <button
         type="submit"
-        className="flex w-full items-center justify-center gap-[10px] rounded-full bg-black py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase"
+        disabled={submitting}
+        className="flex w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-black py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase disabled:cursor-wait disabled:opacity-60"
       >
-        Send enquiry
+        {submitting ? "Sending…" : "Send enquiry"}
         <ArrowUpRight size={18} strokeWidth={2.5} />
       </button>
+
+      {error && (
+        <p
+          role="alert"
+          className="-mt-[15px] text-[14px] tracking-[-0.02em] text-[#D92D20]"
+        >
+          {error}
+        </p>
+      )}
 
       {!showAssurances && (
         <div className="-mt-[15px] flex items-center gap-[15px] text-[14px] tracking-[-0.02em] max-sm:gap-[6px] max-sm:text-[12px] max-sm:tracking-[-0.03em] max-sm:whitespace-nowrap">

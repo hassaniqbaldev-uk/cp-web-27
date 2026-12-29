@@ -1,12 +1,9 @@
-import { legalHero } from "@/config/legal";
 import Image from "next/image";
-import Link from "next/link";
-import { HiArrowLeft } from "react-icons/hi2";
 import ColorIcon from "../ui/ColorIcon";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 
-// Top of a legal document, centred: back to the hub, the document's icon,
+// Top of a legal document, centred: the document's icon,
 // title and last-updated date, on the same backdrop as the hub hero.
 const LegalDocumentHero = ({ document }) => {
   const { title, icon, updated } = document;
@@ -26,15 +23,7 @@ const LegalDocumentHero = ({ document }) => {
         />
 
         <Container className="relative z-10 flex flex-col items-center text-center max-xl:px-[40px] max-sm:px-[20px]">
-          <Link
-            href="/legal"
-            className="inline-flex items-center gap-[8px] text-[16px] leading-[1.3] font-bold tracking-[-0.02em] text-white uppercase transition-opacity duration-300 hover:opacity-60 max-sm:text-[14px]"
-          >
-            <HiArrowLeft className="size-[16px]" aria-hidden />
-            {legalHero.titleHighlight} {legalHero.title}
-          </Link>
-
-          <span className="mt-[50px] flex size-[90px] items-center justify-center rounded-[20px] border border-white/20 bg-white/15 backdrop-blur-[20px] max-sm:mt-[36px] max-sm:size-[70px] max-sm:rounded-[16px]">
+          <span className="flex size-[90px] items-center justify-center rounded-[20px] border border-white/20 bg-white/15 backdrop-blur-[20px] max-sm:size-[70px] max-sm:rounded-[16px]">
             <ColorIcon
               src={icon}
               className="size-[42px] text-white max-sm:size-[32px]"

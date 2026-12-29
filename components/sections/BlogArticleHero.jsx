@@ -1,15 +1,13 @@
 import { blogArticle } from "@/config/blog";
 import { formatPostDate } from "@/lib/blog/formatPostDate";
 import Image from "next/image";
-import Link from "next/link";
-import { HiArrowLeft } from "react-icons/hi2";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import Starfield from "../ui/Starfield";
 
-const { backLabel, byLabel, minReadLabel } = blogArticle;
+const { byLabel, minReadLabel } = blogArticle;
 
-// Top of a blog article: back link, meta, title, excerpt and the cover image.
+// Top of a blog article: meta, title, excerpt and the cover image.
 // Same glows and starfields as the blog listing hero.
 const BlogArticleHero = ({ post }) => {
   const {
@@ -52,15 +50,7 @@ const BlogArticleHero = ({ post }) => {
         <Starfield className="absolute top-0 right-0 z-0 h-[450px] w-[121px] mask-[linear-gradient(to_bottom,#000_60%,transparent_100%)] max-sm:hidden" />
 
         <Container className="relative z-10 flex flex-col items-center text-center max-xl:px-[40px] max-sm:px-[20px]">
-          <Link
-            href="/blog"
-            className="inline-flex items-center gap-[8px] text-[16px] leading-[1.3] font-bold tracking-[-0.02em] text-white uppercase transition-opacity duration-300 hover:opacity-60 max-sm:text-[14px]"
-          >
-            <HiArrowLeft className="size-[16px]" aria-hidden />
-            {backLabel}
-          </Link>
-
-          <p className="mt-[40px] text-[16px] leading-[1.3] font-bold text-[#e4e4e480] uppercase max-sm:mt-[30px] max-sm:text-[14px]">
+          <p className="text-[16px] leading-[1.3] font-bold text-[#e4e4e480] uppercase max-sm:text-[14px]">
             {category && (
               <>
                 {category}

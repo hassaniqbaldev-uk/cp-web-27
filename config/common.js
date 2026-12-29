@@ -63,13 +63,13 @@ import { contactPhone } from "./navigation";
 import { RiFileEditFill } from "react-icons/ri";
 import { TbChartBarPopular, TbMessageStar } from "react-icons/tb";
 
-// Work cards on the home hero. Tycoon and Smokey Carter link to /work
-// until each has its own case study page.
+// Work cards on the home hero. Smokey Carter links to /work until it has
+// its own case study page.
 export const heroPopovers = [
   {
     id: "tycoon",
     title: "Tycoon",
-    href: "/work",
+    href: "/work/tycoon",
     image: "/images/home/tycoon-hero-popover.jpg",
     className: "right-[150px] top-[40px] max-xl:right-[27%] max-xl:top-[7%]",
     squareClassName: "size-[8px] bg-white",
@@ -438,7 +438,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Tycoon",
       categories: ["Web Design", "WordPress"],
-      href: "/work",
+      href: "/work/tycoon",
     },
   },
   {
@@ -828,7 +828,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Website redesign for the Tycoon enterprise programme",
     ctaLabel: "Case study",
-    href: "/work",
+    href: "/work/tycoon",
   },
   {
     id: "casabotanica",
@@ -5174,7 +5174,7 @@ export const customAppCaseStudies = [
     tags: ["WordPress"],
     title: "Website redesign for the Tycoon enterprise programme",
     ctaLabel: "See the full project",
-    href: "/work",
+    href: "/work/tycoon",
   },
   {
     id: "casabotanica",
@@ -7367,8 +7367,7 @@ export const workListingProjects = [
     title: "Website redesign for the Tycoon enterprise programme",
     image: "/images/work/tycoon-work-card.jpg",
     imageAlt: "The Tycoon Enterprise website on a laptop",
-    // No case study page yet, so the card isn't a link.
-    href: null,
+    href: "/work/tycoon",
     category: "website-design",
     industry: "Education",
     service: "Website Redesign",
@@ -8218,6 +8217,151 @@ export const asulaMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["teleqo-tech", "sunbox"],
+};
+
+export const tycoonHero = {
+  titleHighlight: "A national competition,",
+  title: "ready for every school.",
+  description:
+    "We redesigned and rebuilt tycoon.com for the Peter Jones Foundation's free enterprise competition for students aged 6 to 18. We started with the sitemap and structure, then designed and built it in WordPress Elementor.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Tycoon, Peter Jones Foundation",
+  services: [
+    "Sitemap & structure",
+    "Website redesign",
+    "Elementor build",
+    "Custom UI components",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Tycoon case study video",
+};
+
+export const tycoonProblem = {
+  title: "Three audiences, one site",
+  description:
+    "Tycoon is for students, teachers and whole academy trusts, from key stage 1 to 5. Each group needed its own clear route in, and schools needed to sign up without hunting for the button.",
+  problems: [
+    "Students, teachers and trusts all after different things",
+    "Primary, secondary, FE, SEND and alternative provision",
+    "Registration that had to be easy to find",
+  ],
+  image: "/images/work/tycoon/problem-devices.png",
+  imageAlt: "Tycoon Enterprise Competition homepage and how it works page",
+};
+
+export const tycoonBrand = {
+  title: "Designed from",
+  titleHighlight: "the brand",
+  description:
+    "Lime, plum and green from the Tycoon logo, with bold headings, highlighted words and hand-drawn scribbles that keep it feeling young.",
+  image: "/images/work/tycoon/brand-system.png",
+  imageAlt:
+    "Tycoon design system: Gotham typeface, and the Green, Lime and Plum colour palette",
+  logo: "/images/work/tycoon/brand-logo.png",
+  logoAlt: "Tycoon Enterprise Competition",
+  mockup: "/images/work/tycoon/brand-mockup.png",
+  mockupAlt: "Tycoon Enterprise Competition homepage",
+};
+
+export const tycoonPages = {
+  title: "Every audience,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/tycoon/page-1.png",
+      imageAlt: "Tycoon homepage",
+      height: 527,
+    },
+    {
+      id: "in-action",
+      image: "/images/work/tycoon/page-2.png",
+      imageAlt: "Tycoon in action page",
+      height: 527,
+    },
+    {
+      id: "about",
+      image: "/images/work/tycoon/page-3.png",
+      imageAlt: "About Tycoon page",
+      height: 528,
+    },
+    {
+      id: "why-take-part",
+      image: "/images/work/tycoon/page-4.png",
+      imageAlt: "Why take part page",
+      height: 526,
+    },
+    {
+      id: "epq",
+      image: "/images/work/tycoon/page-5.png",
+      imageAlt: "Supporting EPQ page",
+      height: 528,
+    },
+  ],
+};
+
+export const tycoonFeature = {
+  title: "Built to feel alive",
+  quote:
+    "Custom touches built into Elementor: a glass header, a progress bar carousel, stacked cards and headings that reveal as you scroll.",
+  name: "Name",
+  role: "Owner, Tycoon",
+  image: "/images/work/tycoon/feature-laptop.png",
+  imageAlt: "Tycoon homepage on a laptop",
+};
+
+export const tycoonResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "profit",
+      value: "90%",
+      label: "Of Tycoon businesses make a profit",
+    },
+    {
+      id: "routes",
+      value: "03",
+      label: "Clear routes: students, teachers and trusts",
+    },
+    {
+      id: "ages",
+      value: "6–18",
+      label: "Ages covered, primary to college",
+    },
+  ],
+  image: "/images/work/tycoon/results.png",
+  imageAlt: "Tycoon website on a laptop",
+  caption:
+    "We still look after the site, from SEO fixes to new pages such as careers.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const tycoonCta = {
+  title: "Running a programme",
+  titleHighlight: "for schools?",
+  description:
+    "We'll build a site that helps schools, teachers and students sign up without hunting for the button.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  image: "/images/work/tycoon/cta-image.png",
+  imageAlt: "The Tycoon website on a laptop",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const tycoonMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["asula", "casa-botanica"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

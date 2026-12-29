@@ -216,6 +216,11 @@ export const pageSeo = {
     description:
       "How we launched New Compass’s new name, Asula Geospatial, with a WordPress site for its cloud LiDAR products and a clear route to book a demo.",
   },
+  "/work/tycoon": {
+    title: "Tycoon: Schools Competition Website | CreativePixels",
+    description:
+      "How we redesigned and rebuilt tycoon.com for the Peter Jones Foundation’s free enterprise competition, with clear routes for students, teachers and trusts.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

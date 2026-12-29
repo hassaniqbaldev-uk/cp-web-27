@@ -1,4 +1,9 @@
-import { contactLinks, ourBrands, socialLinks } from "@/config/common";
+import {
+  contactLinks,
+  officeAddress,
+  ourBrands,
+  socialLinks,
+} from "@/config/common";
 import Image from "next/image";
 import Link from "next/link";
 import CurrentYear from "../ui/CurrentYear";
@@ -99,13 +104,17 @@ const Footer = ({ cta = <HomeFooterCta /> }) => {
           </ul>
 
           <div className="mt-[40px] flex items-center justify-between gap-[45px] max-lg:flex-col max-lg:items-start max-lg:gap-[24px] max-sm:mt-[30px]">
-            <p className="flex items-center gap-[20px] text-[16px] tracking-[-0.02em] text-white max-sm:gap-[10px] max-sm:text-[14px]">
+            <div className="flex flex-wrap items-center gap-x-[20px] gap-y-[6px] text-[16px] tracking-[-0.02em] text-white max-sm:gap-x-[10px] max-sm:text-[14px]">
               <span>
                 <CurrentYear /> &copy; CP Agency Ltd.
               </span>
               <span>|</span>
-              Trading as CreativePixels.
-            </p>
+              <span>Trading as CreativePixels.</span>
+              <span className="max-xl:hidden">|</span>
+              <address className="not-italic max-xl:basis-full">
+                {officeAddress.label}
+              </address>
+            </div>
 
             <ul className="flex items-center">
               {ourBrands.map(({ id, src, alt, width, height, href }, index) => (

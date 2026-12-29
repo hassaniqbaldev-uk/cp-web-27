@@ -1022,6 +1022,14 @@ export const contactLinks = [
   },
 ];
 
+// Office address shown on the contact page and in the footer. Keep it exactly
+// as in the Organization schema (lib/seo/jsonLd.jsx) and Google Business
+// Profile.
+export const officeAddress = {
+  label: "Bartle House, Oxford Court, Manchester, M2 3WQ",
+  href: "https://www.google.com/maps/search/?api=1&query=Bartle+House%2C+Oxford+Court%2C+Manchester%2C+M2+3WQ",
+};
+
 export const contactTopics = [
   {
     id: "web",

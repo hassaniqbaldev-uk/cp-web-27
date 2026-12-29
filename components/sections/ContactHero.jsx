@@ -1,7 +1,7 @@
 "use client";
 
-import { contactLinks } from "@/config/common";
-import { ArrowUpRight } from "lucide-react";
+import { contactLinks, officeAddress } from "@/config/common";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import ContactForm from "../ui/ContactForm";
@@ -18,7 +18,7 @@ const ContactHero = () => {
         className="relative overflow-hidden bg-[radial-gradient(105.42%_89.35%_at_98.89%_0%,rgba(0,0,0,0.6)_0%,#000000_100%)] pt-[160px] pb-[120px]"
       >
         <div className="absolute top-0 left-1/2 h-full w-full max-w-[1440px] -translate-x-1/2">
-          <Starfield className="absolute bottom-[-50px] left-0 z-0 h-[190px] w-[700px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
+          <Starfield className="absolute right-0 bottom-[-50px] z-0 h-[190px] w-[700px] mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)]" />
         </div>
 
         <Container className="relative z-10 flex items-start justify-between gap-[45px]">
@@ -92,6 +92,33 @@ const ContactHero = () => {
                   </Link>
                 </li>
               ))}
+
+              <li>
+                <Link
+                  href={officeAddress.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-[20px] border-b border-white/20 py-[20px]"
+                >
+                  <address className="flex items-center gap-[20px] not-italic">
+                    <MapPin
+                      size={30}
+                      strokeWidth={2}
+                      className="shrink-0 text-white"
+                    />
+
+                    <span className="text-[24px] leading-[30px] font-medium tracking-[-0.04em] text-white">
+                      {officeAddress.label}
+                    </span>
+                  </address>
+
+                  <ArrowUpRight
+                    size={25}
+                    strokeWidth={2.5}
+                    className="shrink-0 text-white"
+                  />
+                </Link>
+              </li>
             </ul>
           </div>
 

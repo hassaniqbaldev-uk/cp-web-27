@@ -5,6 +5,8 @@ import { Container } from "@/components/ui/Container";
 import PortableText from "@/components/ui/PortableText";
 import Section from "@/components/ui/Section";
 import { getPost, getPosts, getRelatedPosts } from "@/lib/sanity/queries/posts";
+import { JsonLd, blogPostingSchema } from "@/lib/seo/jsonLd";
+import { OG_IMAGE } from "@/lib/seo/site";
 import { notFound } from "next/navigation";
 
 // Posts published in Sanity after a build still open (dynamicParams is on by
@@ -23,17 +25,26 @@ export const generateMetadata = async ({ params }) => {
   const title = `${post.title} | CreativePixels`;
   const description = post.excerpt;
 
+  const path = `/blog/${post.slug}`;
+  const images = post.image
+    ? [{ url: post.image, alt: post.imageAlt }]
+    : [OG_IMAGE];
+
   return {
     title: { absolute: title },
     description,
+    alternates: { canonical: path },
     openGraph: {
       type: "article",
+      url: path,
       title,
       description,
       siteName: "CreativePixels",
+      locale: "en_GB",
       publishedTime: post.publishedAt,
-      images: post.image ? [{ url: post.image, alt: post.imageAlt }] : [],
+      images,
     },
+    twitter: { card: "summary_large_image", title, description, images },
   };
 };
 
@@ -47,6 +58,8 @@ const BlogDetail = async ({ params }) => {
 
   return (
     <>
+      <JsonLd data={blogPostingSchema(post)} />
+
       {/* One black backdrop so the hero glows can run on behind the article. */}
       <div className="bg-black">
         <BlogArticleHero post={post} />

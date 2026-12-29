@@ -15,12 +15,15 @@ import PaidMediaPages from "@/components/sections/PaidMediaPages";
 import PaidMediaWaste from "@/components/sections/PaidMediaWaste";
 import ServicePricing from "@/components/sections/ServicePricing";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/paid-media");
 
 const PaidMedia = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/paid-media")} />
+
       <PaidMediaHero />
 
       <PaidMediaChannels />

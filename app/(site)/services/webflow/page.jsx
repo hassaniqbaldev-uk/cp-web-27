@@ -15,12 +15,15 @@ import WebflowFit from "@/components/sections/WebflowFit";
 import WebflowHero from "@/components/sections/WebflowHero";
 import WebflowReview from "@/components/sections/WebflowReview";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/webflow");
 
 const Webflow = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/webflow")} />
+
       <WebflowHero />
 
       <WebflowChoice />

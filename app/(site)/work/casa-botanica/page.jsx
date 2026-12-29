@@ -1,4 +1,5 @@
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, caseStudySchema } from "@/lib/seo/jsonLd";
 import { paidMediaFormServices } from "@/config/common";
 import Footer from "@/components/layout/Footer";
 import ServiceFooterCta from "@/components/layout/ServiceFooterCta";
@@ -18,6 +19,8 @@ export const metadata = pageMetadata("/work/casa-botanica");
 const CasaBotanica = () => {
   return (
     <>
+      <JsonLd data={caseStudySchema("/work/casa-botanica")} />
+
       <ScrollToTopOnLoad />
 
       {/* 120px between panels; the end padding stops the last card centred. */}

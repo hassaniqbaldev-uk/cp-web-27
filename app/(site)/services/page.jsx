@@ -6,12 +6,15 @@ import ServicesHero from "@/components/sections/ServicesHero";
 import Testimonials from "@/components/sections/Testimonials";
 import Work from "@/components/sections/Work";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services");
 
 const Services = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services")} />
+
       <ServicesHero />
       <ServicesGroups />
       <Work />

@@ -12,12 +12,15 @@ import AsulaResults from "@/components/sections/AsulaResults";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, caseStudySchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/work/asula");
 
 const Asula = () => {
   return (
     <>
+      <JsonLd data={caseStudySchema("/work/asula")} />
+
       <ScrollToTopOnLoad />
 
       {/* 120px between panels; the end padding stops the last card centred. */}

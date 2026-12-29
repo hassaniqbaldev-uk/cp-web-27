@@ -12,12 +12,15 @@ import TeleqoTechProblem from "@/components/sections/TeleqoTechProblem";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, caseStudySchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/work/teleqo-tech");
 
 const TeleqoTech = () => {
   return (
     <>
+      <JsonLd data={caseStudySchema("/work/teleqo-tech")} />
+
       <ScrollToTopOnLoad />
 
       {/* 120px between panels; the end padding stops the last card centred. */}

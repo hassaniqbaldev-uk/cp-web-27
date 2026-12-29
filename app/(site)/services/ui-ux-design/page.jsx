@@ -14,12 +14,15 @@ import UiUxIncluded from "@/components/sections/UiUxIncluded";
 import UiUxNeeds from "@/components/sections/UiUxNeeds";
 import UiUxProcess from "@/components/sections/UiUxProcess";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/ui-ux-design");
 
 const UiUxDesign = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/ui-ux-design")} />
+
       <UiUxHero />
 
       <UiUxNeeds />

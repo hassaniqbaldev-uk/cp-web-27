@@ -16,12 +16,15 @@ import ShopifyHero from "@/components/sections/ShopifyHero";
 import ShopifyMigration from "@/components/sections/ShopifyMigration";
 import ShopifyNative from "@/components/sections/ShopifyNative";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/shopify");
 
 const Shopify = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/shopify")} />
+
       <ShopifyHero />
 
       <ShopifyNative />

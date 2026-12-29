@@ -16,12 +16,15 @@ import GoogleAdsProcess from "@/components/sections/GoogleAdsProcess";
 import ServicePricing from "@/components/sections/ServicePricing";
 import ServiceResults from "@/components/sections/ServiceResults";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/google-ads");
 
 const GoogleAds = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/google-ads")} />
+
       <GoogleAdsHero />
 
       <GoogleAdsFit />

@@ -15,12 +15,15 @@ import SeoProcess from "@/components/sections/SeoProcess";
 import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
 import ServicePricing from "@/components/sections/ServicePricing";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/seo");
 
 const Seo = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/seo")} />
+
       <SeoHero />
 
       <SeoNeeds />

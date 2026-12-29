@@ -13,6 +13,7 @@ import IndustryProblems from "@/components/sections/IndustryProblems";
 import IndustryProof from "@/components/sections/IndustryProof";
 import SeoProcess from "@/components/sections/SeoProcess";
 import Testimonials from "@/components/sections/Testimonials";
+import { JsonLd, industryPageSchema } from "@/lib/seo/jsonLd";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { notFound } from "next/navigation";
 
@@ -55,6 +56,8 @@ const IndustryDetail = async ({ params }) => {
 
   return (
     <>
+      <JsonLd data={industryPageSchema(`/industries/${slug}`)} />
+
       <IndustryHero hero={hero} features={features} />
 
       <IndustryProblems intro={problems.intro} items={problems.items} />

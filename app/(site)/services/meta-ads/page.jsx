@@ -16,12 +16,15 @@ import MetaAdsReview from "@/components/sections/MetaAdsReview";
 import ServicePricing from "@/components/sections/ServicePricing";
 import ServiceResults from "@/components/sections/ServiceResults";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/meta-ads");
 
 const MetaAds = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/meta-ads")} />
+
       <MetaAdsHero />
 
       <MetaAdsOffer />

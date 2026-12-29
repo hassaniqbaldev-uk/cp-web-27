@@ -11,12 +11,15 @@ import PrintEventsQuote from "@/components/sections/PrintEventsQuote";
 import PrintEventsStand from "@/components/sections/PrintEventsStand";
 import PrintEventsWork from "@/components/sections/PrintEventsWork";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/print-events");
 
 const PrintEvents = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/print-events")} />
+
       <PrintEventsHero />
 
       <PrintEventsBrand />

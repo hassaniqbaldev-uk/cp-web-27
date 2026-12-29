@@ -12,12 +12,15 @@ import SunboxResults from "@/components/sections/SunboxResults";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, caseStudySchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/work/sunbox");
 
 const Sunbox = () => {
   return (
     <>
+      <JsonLd data={caseStudySchema("/work/sunbox")} />
+
       <ScrollToTopOnLoad />
 
       {/* 120px between panels; the end padding stops the last card centred. */}

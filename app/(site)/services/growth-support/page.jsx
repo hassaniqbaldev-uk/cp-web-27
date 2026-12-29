@@ -14,12 +14,15 @@ import GrowthNeeds from "@/components/sections/GrowthNeeds";
 import GrowthTimeline from "@/components/sections/GrowthTimeline";
 import ServicePricing from "@/components/sections/ServicePricing";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/growth-support");
 
 const GrowthSupport = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/growth-support")} />
+
       <GrowthHero />
 
       <GrowthNeeds />

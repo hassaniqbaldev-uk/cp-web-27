@@ -15,12 +15,17 @@ import WebDesignPlatforms from "@/components/sections/WebDesignPlatforms";
 import WebDesignProcess from "@/components/sections/WebDesignProcess";
 import WebDesignSiteCheck from "@/components/sections/WebDesignSiteCheck";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/website-design-development");
 
 const WebsiteDesignDevelopment = () => {
   return (
     <>
+      <JsonLd
+        data={servicePageSchema("/services/website-design-development")}
+      />
+
       <WebDesignHero />
 
       <WebDesignNeeds />

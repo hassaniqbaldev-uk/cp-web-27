@@ -16,12 +16,15 @@ import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
 import ServiceCostCalculator from "@/components/sections/ServiceCostCalculator";
 import ServicePricing from "@/components/sections/ServicePricing";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/custom-app-development");
 
 const CustomAppDevelopment = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/custom-app-development")} />
+
       <CustomAppHero />
 
       <CustomAppFit />

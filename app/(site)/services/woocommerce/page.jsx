@@ -16,12 +16,15 @@ import WoocommerceFit from "@/components/sections/WoocommerceFit";
 import WoocommerceHero from "@/components/sections/WoocommerceHero";
 import WoocommerceIncluded from "@/components/sections/WoocommerceIncluded";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, servicePageSchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/services/woocommerce");
 
 const Woocommerce = () => {
   return (
     <>
+      <JsonLd data={servicePageSchema("/services/woocommerce")} />
+
       <WoocommerceHero />
 
       <WoocommerceBuilt />

@@ -1,5 +1,6 @@
 import { faqs } from "@/config/common";
 import { contactPhone } from "@/config/navigation";
+import { JsonLd, faqPageSchema } from "@/lib/seo/jsonLd";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -28,6 +29,8 @@ const Faqs = ({
   return (
     <>
       <Section id={id} className={className}>
+        <JsonLd data={faqPageSchema(items)} />
+
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:gap-[30px]">
             <div className="w-[525px] shrink-0 max-xl:w-full">

@@ -12,12 +12,15 @@ import IvyDukeProblem from "@/components/sections/IvyDukeProblem";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import ScrollToTopOnLoad from "@/components/ui/ScrollToTopOnLoad";
 import { pageMetadata } from "@/lib/seo/metadata";
+import { JsonLd, caseStudySchema } from "@/lib/seo/jsonLd";
 
 export const metadata = pageMetadata("/work/ivy-duke");
 
 const IvyDuke = () => {
   return (
     <>
+      <JsonLd data={caseStudySchema("/work/ivy-duke")} />
+
       <ScrollToTopOnLoad />
 
       {/* 120px between panels; the end padding stops the last card centred. */}

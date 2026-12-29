@@ -1,8 +1,8 @@
 import { SITE_HOST, SITE_URL } from "@/lib/seo/site";
 import { headers } from "next/headers";
 
-// Crawling is only allowed on the live domain. Staging, Vercel previews and
-// localhost all answer "Disallow: /", so they never get indexed.
+// Crawling is only allowed on the live domain. The dummy domain, Vercel
+// previews and localhost all answer "Disallow: /", so they never get indexed.
 export default async function robots() {
   const host = (await headers()).get("host");
 

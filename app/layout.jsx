@@ -27,6 +27,9 @@ export const metadata = {
 
 const feedbucketKey = process.env.NEXT_PUBLIC_FEEDBUCKET_KEY;
 
+// Google Tag Manager container. GA4 and any other tags are set up inside GTM.
+const GTM_ID = "GTM-B8FV6K69";
+
 const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-dm-sans",
@@ -37,6 +40,15 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en-GB" className={dmSans.variable}>
       <body>
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+
         <JsonLd data={siteSchema()} />
 
         <Providers>{children}</Providers>
@@ -49,6 +61,10 @@ export default function RootLayout({ children }) {
             sparkleTo="#C4C4C4"
           />
         )} */}
+
+        <Script id="gtm" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
+        </Script>
 
         {feedbucketKey && (
           <Script

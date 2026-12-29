@@ -66,6 +66,13 @@ export const siteSchema = () =>
       logo: absoluteUrl("/images/common/cp-logo.png"),
       email: "hello@cp.agency",
       telephone: "+44 161 820 2667",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Bartle House, Oxford Court",
+        addressLocality: "Manchester",
+        postalCode: "M2 3WQ",
+        addressCountry: "GB",
+      },
       sameAs: socialLinks.map(({ href }) => href),
     },
     {

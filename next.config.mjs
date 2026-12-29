@@ -5,8 +5,8 @@ const siteHost = new URL(
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Staging, Vercel previews and localhost send X-Robots-Tag: noindex, so only
-  // the live domain can be indexed.
+  // Every host except the live domain sends X-Robots-Tag: noindex, so
+  // localhost, the dummy domain and previews are never indexed.
   async headers() {
     return [
       {
@@ -16,24 +16,6 @@ const nextConfig = {
       },
     ];
   },
-  // Old site URLs that moved. The full map still needs a crawl of the live
-  // site; add each old URL here pointing straight at its final page.
-  async redirects() {
-    return [
-      { source: "/solutions", destination: "/industries", permanent: true },
-      {
-        source: "/solutions/by-sector",
-        destination: "/industries",
-        permanent: true,
-      },
-      {
-        source: "/solutions/by-goal",
-        destination: "/services",
-        permanent: true,
-      },
-    ];
-  },
-
   images: {
     formats: ["image/avif", "image/webp"],
     // Blog cover images come from the Sanity CDN.

@@ -63,8 +63,7 @@ import { contactPhone } from "./navigation";
 import { RiFileEditFill } from "react-icons/ri";
 import { TbChartBarPopular, TbMessageStar } from "react-icons/tb";
 
-// Work cards on the home hero. Smokey Carter links to /work until it has
-// its own case study page.
+// Work cards on the home hero.
 export const heroPopovers = [
   {
     id: "tycoon",
@@ -87,7 +86,7 @@ export const heroPopovers = [
   {
     id: "smokey-carter",
     title: "The Smokey Carter",
-    href: "/work",
+    href: "/work/smokey-carter",
     image: "/images/home/smokey-hero-popover.jpg",
     className:
       "left-[70px] bottom-[290px] max-xl:left-[12.5%] max-xl:bottom-[49%]",
@@ -608,7 +607,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Smokey Carter",
       categories: ["Woocommerce"],
-      href: "/work",
+      href: "/work/smokey-carter",
     },
   },
 ];
@@ -855,7 +854,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
     ctaLabel: "Case study",
-    href: "/work",
+    href: "/work/smokey-carter",
   },
 ];
 
@@ -5240,7 +5239,7 @@ export const customAppCaseStudies = [
     tags: ["WooCommerce"],
     title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
     ctaLabel: "See the full project",
-    href: "/work",
+    href: "/work/smokey-carter",
   },
   {
     id: "sunbox",
@@ -7384,6 +7383,17 @@ export const workListingProjects = [
     service: "Custom Development",
   },
   {
+    id: "smokey-carter",
+    client: "The Smokey Carter",
+    title: "Online shop for award-winning BBQ rubs and sauces",
+    image: "/images/work/smokey-carter-work-card.jpg",
+    imageAlt: "The Smokey Carter website on a desktop monitor",
+    href: "/work/smokey-carter",
+    category: "website-design",
+    industry: "Food & Drink",
+    service: "Ecommerce",
+  },
+  {
     id: "casa-botanica",
     client: "Casa Botanica Panama",
     title: "Boutique villa website with a custom booking system",
@@ -8519,6 +8529,156 @@ export const planetGloopMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["tycoon", "asula"],
+};
+
+export const smokeyCarterHero = {
+  titleHighlight: "Award-winning rubs,",
+  title: "easy to shop.",
+  description:
+    "We designed and built the online shop for The Smokey Carter, a family-run maker of world-inspired BBQ rubs and sauces in Cheshire. Over 100 rubs, sauces and gift sets, all easy to browse and buy.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "The Smokey Carter, Cheshire",
+  services: [
+    "Brand-led shop design",
+    "WooCommerce build",
+    "Gift sets & bundles",
+    "SEO & speed care",
+  ],
+  platform: "WordPress, WooCommerce, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "The Smokey Carter case study video",
+};
+
+export const smokeyCarterVideo = {
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "The Smokey Carter shop walkthrough video",
+};
+
+export const smokeyCarterProblem = {
+  title: "A big range that had to feel easy",
+  description:
+    "Howard and Samantha still make everything by hand in small batches. The range had grown to rubs, sauces, gift sets and even a spiced rum, so the shop had to show it all without overwhelming anyone.",
+  problems: [
+    "Over 100 products across rubs, sauces & gifts",
+    "Awards that deserved to be seen up front",
+    "Gift buyers who need a quick, clear route",
+  ],
+  image: "/images/work/smokey-carter/problem-devices.png",
+  imageAlt: "The Smokey Carter homepage and about page",
+};
+
+export const smokeyCarterBrand = {
+  title: "Designed from the",
+  titleHighlight: "brand",
+  description:
+    "We built the shop around the brand: flame orange, warm cream and the bold, hand-drawn type from the Smokey Carter badge.",
+  image: "/images/work/smokey-carter/brand-board.png",
+  imageAlt:
+    "The Smokey Carter design system: Cheap Potatoes typeface, and the Orange, Baja White and White colour palette",
+  products: "/images/work/smokey-carter/brand-products.png",
+  productsAlt: "The Smokey Carter sauces and rubs on a wooden board",
+};
+
+export const smokeyCarterPages = {
+  title: "Every rub, sauce and gift,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/smokey-carter/page-1.png",
+      imageAlt: "The Smokey Carter homepage",
+      height: 526,
+    },
+    {
+      id: "about",
+      image: "/images/work/smokey-carter/page-2.png",
+      imageAlt: "The Smokey Carter about page",
+      height: 526,
+    },
+    {
+      id: "shop",
+      image: "/images/work/smokey-carter/page-3.png",
+      imageAlt: "The Smokey Carter shop page",
+      height: 527,
+    },
+    {
+      id: "recipe",
+      image: "/images/work/smokey-carter/page-4.png",
+      imageAlt: "The Smokey Carter recipe page",
+      height: 525,
+    },
+    {
+      id: "blog",
+      image: "/images/work/smokey-carter/page-5.png",
+      imageAlt: "The Smokey Carter blog page",
+      height: 527,
+    },
+  ],
+};
+
+export const smokeyCarterFeature = {
+  title: "Awards Up front",
+  quote:
+    "Great Taste winners sit right under the hero, so new customers see straight away why these rubs are worth a try. Each badge links to its own product page.",
+  name: "Name",
+  role: "Owner, The Smokey Carter",
+  image: "/images/work/smokey-carter/feature-scene.png",
+  imageAlt: "The Smokey Carter homepage on a laptop",
+};
+
+export const smokeyCarterResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "awards",
+      value: "16",
+      label: "Great Taste Awards, shown from the first scroll",
+    },
+    {
+      id: "delivery",
+      value: "£35",
+      label: "Free UK delivery line, on every page",
+    },
+    {
+      id: "rating",
+      value: "5★",
+      label: "Google rating, with real reviews shown",
+    },
+  ],
+  image: "/images/work/smokey-carter/results.png",
+  imageAlt: "The Smokey Carter website on a desktop monitor",
+  caption: "Handmade in small batches in Congleton, Cheshire, since 2013.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const smokeyCarterCta = {
+  title: "Selling",
+  titleHighlight: "food or drink online?",
+  description:
+    "We'll build a shop that shows off what makes your products good, and makes them easy to buy.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  image: "/images/work/smokey-carter/cta-image.png",
+  imageAlt:
+    "The Smokey Carter website on a laptop, next to a hot sauce and a steak",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const smokeyCarterMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["planet-gloop", "tycoon"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

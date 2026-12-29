@@ -226,6 +226,11 @@ export const pageSeo = {
     description:
       "How we designed and built the Planet Gloop page for Little Astronauts in Hull, with clear prices, session types and a party booking route for parents.",
   },
+  "/work/smokey-carter": {
+    title: "The Smokey Carter: BBQ Rubs Online Shop | CreativePixels",
+    description:
+      "How we designed and built The Smokey Carter’s WooCommerce shop for award-winning BBQ rubs, sauces and gift sets, with the awards shown up front.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

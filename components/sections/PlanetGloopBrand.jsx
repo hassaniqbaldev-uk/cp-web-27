@@ -81,14 +81,6 @@ const PlanetGloopBrand = () => {
           </div>
 
           <Image
-            src="/images/work/planet-gloop/star.png"
-            alt=""
-            width={160}
-            height={107}
-            className="pointer-events-none absolute top-[216.62px] left-[-15.44px] h-[107px] w-[160px] max-w-none max-xl:hidden"
-          />
-
-          <Image
             src="/images/work/planet-gloop/sparkle-pink.svg"
             alt=""
             width={38.2834}

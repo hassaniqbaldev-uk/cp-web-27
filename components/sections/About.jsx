@@ -13,7 +13,7 @@ const About = () => {
   return (
     <>
       <Section className="pt-[120px] max-sm:pt-[80px]">
-        <Container className="bg-grey/40 rounded-[20px] px-[80px] py-[80px] max-xl:w-[calc(100%-80px)] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:w-[calc(100%-40px)] max-sm:px-[20px] max-sm:pt-[40px] max-sm:pb-[20px]">
+        <Container className="bg-grey/40 overflow-hidden rounded-[20px] px-[80px] py-[80px] max-xl:w-[calc(100%-80px)] max-xl:px-[40px] max-xl:pt-[60px] max-xl:pb-[40px] max-sm:w-[calc(100%-40px)] max-sm:px-[20px] max-sm:pt-[40px] max-sm:pb-[20px]">
           <SectionHeading
             title="Strategy first always."
             subtitle={
@@ -71,16 +71,17 @@ const About = () => {
             </blockquote>
           </div>
 
-          {/* Without the marquee, the photo runs down to the box's bottom edge. */}
+          {/* Without the marquee, the photo runs past the box's bottom edge and is
+              cropped (with a soft fade) to keep the box shorter on desktop. */}
           <div
             className={`relative max-xl:mt-[40px] max-sm:mt-[30px] ${
               SHOW_TEAM_MARQUEE
                 ? "mt-[70px]"
-                : "h-[146px] max-xl:-mb-[40px] max-xl:h-auto max-sm:-mb-[20px]"
+                : "h-[96px] max-xl:-mb-[40px] max-xl:h-auto max-sm:-mb-[20px]"
             }`}
           >
             <div
-              className={`pointer-events-none absolute left-1/2 z-[10] w-max -translate-x-1/2 max-xl:static max-xl:mx-auto max-xl:w-[360px] max-xl:translate-x-0 max-sm:w-[240px] ${SHOW_TEAM_MARQUEE ? "bottom-0" : "bottom-[-80px]"}`}
+              className={`pointer-events-none absolute left-1/2 z-[10] w-max -translate-x-1/2 max-xl:static max-xl:mx-auto max-xl:w-[360px] max-xl:translate-x-0 max-sm:w-[240px] ${SHOW_TEAM_MARQUEE ? "bottom-0" : "bottom-[-130px] mask-[linear-gradient(to_bottom,#000_80%,transparent)] max-xl:mask-none"}`}
             >
               <Image
                 src="/images/home/hassan-about-img.png"

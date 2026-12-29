@@ -1,8 +1,8 @@
 import { growthMonth } from "@/config/common";
-import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
+import GrowthReportForm from "../ui/GrowthReportForm";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
@@ -109,30 +109,7 @@ const GrowthMonth = () => {
               </p>
             </div>
 
-            {/* Markup only, not wired to an API yet. */}
-            <form className="relative z-10 flex w-[519px] flex-col gap-[16px] max-xl:max-w-full max-sm:w-full max-sm:gap-[12px]">
-              <label htmlFor="growth-report-email" className="sr-only">
-                Your email address
-              </label>
-
-              <input
-                id="growth-report-email"
-                name="email"
-                type="email"
-                autoComplete="email"
-                required
-                placeholder="Enter your email address"
-                className="placeholder:text-text-body h-[61px] w-full rounded-full bg-white px-[28px] text-[18px] tracking-[-0.02em] text-black focus:ring-2 focus:ring-black focus:outline-none max-sm:h-[54px] max-sm:px-[22px] max-sm:text-[16px]"
-              />
-
-              <button
-                type="submit"
-                className="flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-black text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:h-[50px] max-sm:text-[15px]"
-              >
-                Get the sample report
-                <ArrowUpRight size={18} strokeWidth={2.5} />
-              </button>
-            </form>
+            <GrowthReportForm />
           </div>
         </Container>
       </Section>

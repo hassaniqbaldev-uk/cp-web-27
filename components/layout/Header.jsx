@@ -238,7 +238,7 @@ const Header = () => {
           <DropdownMenu modal={false}>
             <DropdownMenuTrigger className="bg-dark-pink inline-flex size-[53px] cursor-pointer items-center justify-center rounded-full text-white">
               <Image
-                src="/icons/phone-icon.svg"
+                src="/icons/phone-call-icon.svg"
                 alt=""
                 width={30}
                 height={30}
@@ -279,7 +279,7 @@ const Header = () => {
             className="bg-dark-pink flex size-[50px] shrink-0 items-center justify-center rounded-full text-white max-sm:hidden"
           >
             <Image
-              src="/icons/phone-icon.svg"
+              src="/icons/phone-call-icon.svg"
               alt=""
               width={30}
               height={30}
@@ -421,7 +421,7 @@ const Header = () => {
               className="flex w-full items-center justify-center gap-[10px] rounded-full border border-white/40 px-[24px] py-[16px] text-[14px] font-extrabold tracking-[-0.02em] text-white uppercase"
             >
               <Image
-                src="/icons/phone-icon.svg"
+                src="/icons/phone-call-icon.svg"
                 alt=""
                 width={30}
                 height={30}

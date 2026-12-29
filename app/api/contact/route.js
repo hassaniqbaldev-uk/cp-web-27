@@ -6,6 +6,19 @@ import { sendMail } from "@/lib/mail/smtp";
 import { formRecipients } from "@/lib/mail/recipients";
 import { contactLeadEmail } from "@/lib/mail/templates/contactLead";
 import { contactConfirmationEmail } from "@/lib/mail/templates/contactConfirmation";
+import { SITE_URL } from "@/lib/seo/site";
+
+// The site the request came from (demo or live domain), for email images and
+// links. Localhost isn't reachable from an inbox, so it falls back to the live
+// domain.
+function siteOrigin(request) {
+  const host =
+    request.headers.get("x-forwarded-host") || request.headers.get("host");
+  if (!host || /^(localhost|127\.0\.0\.1)(:|$)/.test(host)) return SITE_URL;
+
+  const protocol = request.headers.get("x-forwarded-proto") || "https";
+  return `${protocol}://${host}`;
+}
 
 export const runtime = "nodejs";
 
@@ -78,7 +91,10 @@ export async function POST(request) {
   // Thank-you email to the visitor. The enquiry has already reached us, so a
   // failure here is logged but doesn't fail the form.
   try {
-    const { subject, html } = contactConfirmationEmail(data);
+    const { subject, html } = contactConfirmationEmail(
+      data,
+      siteOrigin(request),
+    );
     await sendMail({ subject, html, to: data.email });
   } catch (err) {
     console.error("[contact] confirmation email failed:", err);

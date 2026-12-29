@@ -22,14 +22,20 @@ function AccordionItem({ className, ...props }) {
   );
 }
 
+// `heading={false}` renders the wrapper as a div instead of an h3, for icon-only
+// triggers (like the mobile menu's expand buttons) that aren't real headings.
 function AccordionTrigger({
   className,
   indicatorClassName,
+  heading = true,
   children,
   ...props
 }) {
   return (
-    <AccordionPrimitive.Header className="flex">
+    <AccordionPrimitive.Header
+      className="flex"
+      {...(!heading && { render: <div /> })}
+    >
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(

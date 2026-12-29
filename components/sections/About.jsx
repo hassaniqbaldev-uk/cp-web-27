@@ -30,7 +30,7 @@ const About = () => {
                   src="/images/home/lock-icon.svg"
                   width={45}
                   height={50}
-                  alt="Icon"
+                  alt=""
                   className="shrink-0 max-sm:h-[34px] max-sm:w-auto"
                 />
 

@@ -53,8 +53,15 @@ const chunkRows = (items) =>
     return rows;
   }, []);
 
+// Tabs with no projects yet are left out; they appear once a project uses them.
+const FILTER_TABS = workListingFilters.filter(
+  ({ id }) =>
+    id === "all" ||
+    workListingProjects.some((project) => project.category === id),
+);
+
 const ProjectsGrid = ({ query = "" }) => {
-  const [activeId, setActiveId] = useState(workListingFilters[0].id);
+  const [activeId, setActiveId] = useState(FILTER_TABS[0].id);
   const [selected, setSelected] = useState({ industry: null, service: null });
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [prevQuery, setPrevQuery] = useState(query);
@@ -95,7 +102,7 @@ const ProjectsGrid = ({ query = "" }) => {
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <div className="flex h-[68px] items-center justify-between border-y border-white/30 max-xl:h-auto max-xl:flex-col max-xl:items-start max-xl:gap-[20px] max-xl:border-0">
             <ul className="no-scrollbar flex h-full items-center gap-[37px] max-xl:h-[68px] max-xl:w-full max-xl:overflow-x-auto max-xl:border-y max-xl:border-white/30 max-sm:h-[56px] max-sm:gap-[24px]">
-              {workListingFilters.map(({ id, label }) => {
+              {FILTER_TABS.map(({ id, label }) => {
                 const isActive = id === activeId;
 
                 return (

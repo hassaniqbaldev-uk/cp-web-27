@@ -351,22 +351,15 @@ const Header = () => {
                     value={item.href}
                     className="border-b border-white/10"
                   >
-                    {/* The label goes to the page; the icon opens its links. */}
-                    <div className="flex items-center">
-                      <Link
-                        href={item.href}
-                        onClick={close}
-                        className="flex-1 py-[20px] text-[24px] font-bold tracking-[-0.02em]"
-                      >
-                        {item.label}
-                      </Link>
-
-                      <AccordionTrigger
-                        aria-label={`Show ${item.label} links`}
-                        className="py-[20px] pl-[24px]"
-                        indicatorClassName="text-white/70 [&_svg]:size-[20px]"
-                      />
-                    </div>
+                    {/* The whole row opens its links; "View all" inside goes
+                        to the listing page. */}
+                    <AccordionTrigger
+                      heading={false}
+                      className="py-[20px] text-[24px] font-bold tracking-[-0.02em]"
+                      indicatorClassName="text-white/70 [&_svg]:size-[20px]"
+                    >
+                      {item.label}
+                    </AccordionTrigger>
 
                     <AccordionContent className="flex flex-col pb-[16px]">
                       {item.children

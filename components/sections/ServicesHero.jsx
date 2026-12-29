@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SHOW_CLUTCH } from "@/config/common";
 import Button from "../ui/Button";
 import ParticleLogo from "../ui/ParticleLogo";
 import { Container } from "../ui/Container";
@@ -49,10 +50,12 @@ const ServicesHero = () => {
               </Button>
             </div>
 
-            <p className="mt-[30px] text-[16px] font-medium whitespace-pre text-white max-sm:mt-[24px] max-sm:text-[14px]">
-              <span className="text-[#f0ad19]">★★★★★</span>
-              {"  "}4.9/5 from 120+ clients on Clutch
-            </p>
+            {SHOW_CLUTCH && (
+              <p className="mt-[30px] text-[16px] font-medium whitespace-pre text-white max-sm:mt-[24px] max-sm:text-[14px]">
+                <span className="text-[#f0ad19]">★★★★★</span>
+                {"  "}4.9/5 from 120+ clients on Clutch
+              </p>
+            )}
           </div>
 
           {/* Stacked layers in the same interactive particles as the

@@ -106,6 +106,10 @@ export const heroPopovers = [
   },
 ];
 
+// Clutch badge, rating lines and logo are hidden until there's a public Clutch
+// profile to link to. Set to true to bring them all back.
+export const SHOW_CLUTCH = false;
+
 export const heroBadges = [
   {
     id: "clutch",
@@ -7355,7 +7359,8 @@ export const workListingProjects = [
     title: "Website redesign for the Tycoon enterprise programme",
     image: "/images/work/tycoon-work-card.jpg",
     imageAlt: "The Tycoon Enterprise website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Education",
     service: "Website Redesign",
@@ -7400,7 +7405,8 @@ export const workListingProjects = [
     title: "Website Redesign for a Jewellery Shop in Keswick",
     image: "/images/work/fultons-work-card.jpg",
     imageAlt: "The Fultons Jewellery website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Retail",
     service: "Website Redesign",
@@ -7422,7 +7428,8 @@ export const workListingProjects = [
     title: "Complete Website Redesign for Ndifo Safari Experiences",
     image: "/images/work/ndifo-safari-work-card.jpg",
     imageAlt: "The Ndifo Safari website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Travel",
     service: "Website Redesign",
@@ -7433,7 +7440,8 @@ export const workListingProjects = [
     title: "Nightwear Store Speed Optimisation & Conversion Rate",
     image: "/images/work/lola-blake-work-card.jpg",
     imageAlt: "The Lola & Blake website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Fashion",
     service: "CRO",
@@ -7444,7 +7452,8 @@ export const workListingProjects = [
     title: "Curtain shop with made-to-measure pricing",
     image: "/images/work/trend-furnishing-work-card.jpg",
     imageAlt: "The Trend Furnishing website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Home & Interiors",
     service: "Ecommerce",
@@ -7455,20 +7464,10 @@ export const workListingProjects = [
     title: "Complete Website Redesign for Drive UK Services",
     image: "/images/work/drive-uk-work-card.jpg",
     imageAlt: "The Drive UK website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Education",
-    service: "Website Redesign",
-  },
-  {
-    id: "ndifo-safari-2",
-    client: "Ndifo Safari",
-    title: "Complete Website Redesign for Ndifo Safari Experiences",
-    image: "/images/work/ndifo-safari-work-card.jpg",
-    imageAlt: "The Ndifo Safari website on a laptop",
-    href: "/work",
-    category: "website-design",
-    industry: "Travel",
     service: "Website Redesign",
   },
   {
@@ -7488,7 +7487,8 @@ export const workListingProjects = [
     title: "Custom Pet Microbiome Testing and Reporting Portal",
     image: "/images/work/biome4pets-work-card.jpg",
     imageAlt: "The Biome4Pets website on a laptop",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Pets",
     service: "Custom Development",
@@ -7499,7 +7499,8 @@ export const workListingProjects = [
     title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
     image: "/images/work/ivy-duke-bbq-work-card.jpg",
     imageAlt: "The BBQ rubs and sauces website on a desktop screen",
-    href: "/work",
+    // No case study page yet, so the card isn't a link.
+    href: null,
     category: "website-design",
     industry: "Food & Drink",
     service: "Ecommerce",

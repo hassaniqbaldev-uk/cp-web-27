@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SHOW_CLUTCH } from "@/config/common";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
@@ -76,10 +77,12 @@ const IndustryHero = ({ hero, features: featureItems }) => {
                 Book a 15-min call
               </Button>
 
-              <p className="mt-[20px] text-[16px] leading-[21px] font-medium whitespace-pre text-white max-sm:text-[14px]">
-                <span className="text-[#f0ad19]">★★★★★</span>
-                {"  "}4.9/5 from 120+ clients on Clutch
-              </p>
+              {SHOW_CLUTCH && (
+                <p className="mt-[20px] text-[16px] leading-[21px] font-medium whitespace-pre text-white max-sm:text-[14px]">
+                  <span className="text-[#f0ad19]">★★★★★</span>
+                  {"  "}4.9/5 from 120+ clients on Clutch
+                </p>
+              )}
             </div>
 
             {/* Same floating glass cards as the Meta ads hero. Phones scale the

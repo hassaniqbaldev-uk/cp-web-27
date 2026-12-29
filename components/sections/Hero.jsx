@@ -6,7 +6,16 @@ import Section from "@/components/ui/Section";
 import SectionHeading from "@/components/ui/SectionHeading";
 import ParticleLogo from "@/components/ui/ParticleLogo";
 import HeroPopover from "@/components/ui/HeroPopover";
-import { heroBadges, heroPopovers, heroStats } from "@/config/common";
+import {
+  SHOW_CLUTCH,
+  heroBadges as allHeroBadges,
+  heroPopovers,
+  heroStats,
+} from "@/config/common";
+
+const heroBadges = allHeroBadges.filter(
+  ({ id }) => SHOW_CLUTCH || id !== "clutch",
+);
 import DragMarquee from "@/components/ui/DragMarquee";
 import Image from "next/image";
 import { BOOK_CALL_HREF } from "@/lib/cal";

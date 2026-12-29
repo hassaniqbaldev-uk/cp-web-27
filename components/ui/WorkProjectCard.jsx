@@ -38,8 +38,14 @@ const WorkProjectCard = ({
     if (imageRef.current) imageRef.current.style.transform = "";
   };
 
+  // Projects without a case study page have no href, so the card isn't a link.
+  const Wrapper = href ? Link : "div";
+
   return (
-    <Link href={href} className={`group block shrink-0 ${className}`}>
+    <Wrapper
+      {...(href && { href })}
+      className={`group block shrink-0 ${className}`}
+    >
       <div
         onPointerMove={onPointerMove}
         onPointerLeave={onPointerLeave}
@@ -75,7 +81,7 @@ const WorkProjectCard = ({
         } ${titleClassName}`}
       >
         {title}
-        {light && (
+        {light && href && (
           <Image
             src="/icons/chevron-right-work-card.svg"
             alt=""
@@ -85,7 +91,7 @@ const WorkProjectCard = ({
           />
         )}
       </h3>
-    </Link>
+    </Wrapper>
   );
 };
 

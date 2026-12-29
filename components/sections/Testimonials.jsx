@@ -1,6 +1,6 @@
 "use client";
 
-import { testimonials } from "@/config/common";
+import { SHOW_CLUTCH, testimonials } from "@/config/common";
 import { Star } from "lucide-react";
 import Image from "next/image";
 import Button from "../ui/Button";
@@ -45,31 +45,33 @@ const Testimonials = ({
             titleClassName="text-[65px] text-center leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <div className="mt-[20px] flex items-center gap-[15px] max-sm:mt-[16px] max-sm:gap-[8px]">
-            <Image
-              src="/images/home/clutch-testimonials-logo.png"
-              alt="Clutch"
-              width={369}
-              height={111}
-              className="h-[25px] w-auto max-sm:h-[20px]"
-            />
+          {SHOW_CLUTCH && (
+            <div className="mt-[20px] flex items-center gap-[15px] max-sm:mt-[16px] max-sm:gap-[8px]">
+              <Image
+                src="/images/home/clutch-testimonials-logo.png"
+                alt="Clutch"
+                width={369}
+                height={111}
+                className="h-[25px] w-auto max-sm:h-[20px]"
+              />
 
-            <span className="bg-text-body/30 h-[20px] w-px max-sm:h-[16px]" />
+              <span className="bg-text-body/30 h-[20px] w-px max-sm:h-[16px]" />
 
-            <span className="flex">
-              {Array.from({ length: 5 }, (_, index) => (
-                <Star
-                  key={index}
-                  size={14}
-                  className="fill-[#EF4335] text-[#EF4335] max-sm:size-[11px]"
-                />
-              ))}
-            </span>
+              <span className="flex">
+                {Array.from({ length: 5 }, (_, index) => (
+                  <Star
+                    key={index}
+                    size={14}
+                    className="fill-[#EF4335] text-[#EF4335] max-sm:size-[11px]"
+                  />
+                ))}
+              </span>
 
-            <span className="text-[14px] font-medium tracking-[-0.02em] whitespace-nowrap text-black underline underline-offset-[3px] max-sm:text-[12px]">
-              4.9/5 from 120+ Clients
-            </span>
-          </div>
+              <span className="text-[14px] font-medium tracking-[-0.02em] whitespace-nowrap text-black underline underline-offset-[3px] max-sm:text-[12px]">
+                4.9/5 from 120+ Clients
+              </span>
+            </div>
+          )}
         </Container>
 
         <div className="relative z-10 mt-[60px] flex items-stretch max-sm:mt-[40px]">

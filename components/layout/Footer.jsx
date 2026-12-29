@@ -1,6 +1,7 @@
 import { contactLinks, ourBrands, socialLinks } from "@/config/common";
 import Image from "next/image";
 import Link from "next/link";
+import CurrentYear from "../ui/CurrentYear";
 import FooterNav from "./FooterNav";
 import HomeFooterCta from "./HomeFooterCta";
 import { Container } from "../ui/Container";
@@ -99,7 +100,9 @@ const Footer = ({ cta = <HomeFooterCta /> }) => {
 
           <div className="mt-[40px] flex items-center justify-between gap-[45px] max-lg:flex-col max-lg:items-start max-lg:gap-[24px] max-sm:mt-[30px]">
             <p className="flex items-center gap-[20px] text-[16px] tracking-[-0.02em] text-white max-sm:gap-[10px] max-sm:text-[14px]">
-              2027 &copy; CP Agency Ltd.
+              <span>
+                <CurrentYear /> &copy; CP Agency Ltd.
+              </span>
               <span>|</span>
               Trading as CreativePixels.
             </p>

@@ -7,9 +7,13 @@ import { brandLogos } from "@/config/common";
 import Image from "next/image";
 import Link from "next/link";
 
-const Brands = () => {
+// className adds to the section, e.g. bottom padding where the next section
+// doesn't bring its own space.
+const Brands = ({ className = "" }) => {
   return (
-    <Section className="relative overflow-hidden bg-white pt-[80px] max-sm:pt-[60px]">
+    <Section
+      className={`relative overflow-hidden bg-white pt-[80px] max-sm:pt-[60px] ${className}`}
+    >
       <Container>
         <p className="text-center text-[22px] font-medium tracking-[-0.02em] text-black uppercase max-sm:px-[20px] max-sm:text-[16px]">
           Brands that choose Creative Pixels

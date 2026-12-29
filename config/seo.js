@@ -8,6 +8,11 @@ export const pageSeo = {
     description:
       "Websites, shops and campaigns built to bring in enquiries. Web design, ecommerce, SEO, ads and branding from one team. Book a free website audit.",
   },
+  "/testimonials": {
+    title: "Client Testimonials & Reviews | CreativePixels",
+    description:
+      "What founders and marketing teams say about working with CreativePixels on websites, shops, SEO and ads. Read every client review.",
+  },
   "/about": {
     title: "About Us: Manchester Web Design Agency | CreativePixels",
     description:

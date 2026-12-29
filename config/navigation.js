@@ -406,7 +406,7 @@ export const footerNavigation = [
       { label: "Work", href: "/work" },
       { label: "Contact", href: "/contact" },
       { label: "Blog", href: "/blog" },
-      { label: "Sitemap", href: "/sitemap" },
+      { label: "Sitemap", href: "/sitemap.xml" },
     ],
   },
   {

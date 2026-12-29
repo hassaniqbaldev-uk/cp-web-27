@@ -181,7 +181,7 @@ const ContactForm = ({ showAssurances = false }) => {
           <span className="bg-text-body/30 h-[16px] w-px shrink-0 max-sm:h-[12px]" />
 
           <Link
-            href="/privacy-policy"
+            href="/legal/privacy-policy"
             className="text-text-body underline underline-offset-[3px]"
           >
             Privacy policy

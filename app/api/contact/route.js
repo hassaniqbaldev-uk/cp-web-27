@@ -5,6 +5,7 @@ import { spamConfig } from "@/lib/spam/spamConfig";
 import { sendMail } from "@/lib/mail/smtp";
 import { formRecipients } from "@/lib/mail/recipients";
 import { contactLeadEmail } from "@/lib/mail/templates/contactLead";
+import { contactConfirmationEmail } from "@/lib/mail/templates/contactConfirmation";
 
 export const runtime = "nodejs";
 
@@ -72,6 +73,15 @@ export async function POST(request) {
       { ok: false, error: "send-failed" },
       { status: 502 },
     );
+  }
+
+  // Thank-you email to the visitor. The enquiry has already reached us, so a
+  // failure here is logged but doesn't fail the form.
+  try {
+    const { subject, html } = contactConfirmationEmail(data);
+    await sendMail({ subject, html, to: data.email });
+  } catch (err) {
+    console.error("[contact] confirmation email failed:", err);
   }
 
   return NextResponse.json({ ok: true });

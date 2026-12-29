@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import ColorIcon from "./ColorIcon";
-import { fieldClassName, labelClassName } from "./ServiceContactForm";
+import { fieldClassName, labelClassName } from "./formFieldClasses";
 
 // Same field styling as ServiceContactForm (markup only, not wired to a site
 // check yet).

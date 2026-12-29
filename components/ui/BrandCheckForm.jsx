@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
-import { fieldClassName, labelClassName } from "./ServiceContactForm";
+import { fieldClassName, labelClassName } from "./formFieldClasses";
 
 const urlFields = [
   { id: "website", label: "Website link", placeholder: "www.yourdomain.com" },

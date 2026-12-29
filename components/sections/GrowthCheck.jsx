@@ -1,7 +1,7 @@
 import { growthChecks } from "@/config/common";
-import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import { Container } from "../ui/Container";
+import GrowthCheckForm from "../ui/GrowthCheckForm";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import Starfield from "../ui/Starfield";
@@ -50,31 +50,7 @@ const GrowthCheck = () => {
                   subtitleClassName="mt-[15px] max-w-[345px] text-[16px] leading-[21px] tracking-[-0.02em] text-white max-xl:mx-auto max-sm:mt-[14px] max-sm:leading-[23px]"
                 />
 
-                {/* Markup only, not wired to an API yet. */}
-                <form className="mt-[30px] flex flex-col gap-[13px] max-sm:mt-[24px] max-sm:gap-[12px]">
-                  <label htmlFor="growth-check-url" className="sr-only">
-                    Website URL
-                  </label>
-
-                  <input
-                    id="growth-check-url"
-                    name="url"
-                    type="text"
-                    inputMode="url"
-                    autoComplete="url"
-                    required
-                    placeholder="Website URL"
-                    className="h-[55px] w-full rounded-full border border-white bg-transparent px-[25px] text-[18px] tracking-[-0.02em] text-white placeholder:text-white focus:ring-1 focus:ring-white focus:outline-none max-sm:h-[52px] max-sm:px-[22px] max-sm:text-[16px]"
-                  />
-
-                  <button
-                    type="submit"
-                    className="flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-white text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:h-[50px] max-sm:text-[14px]"
-                  >
-                    Show us the campaign and page
-                    <ArrowUpRight size={18} strokeWidth={2.5} />
-                  </button>
-                </form>
+                <GrowthCheckForm />
               </div>
 
               {/* Lines, browser and labels share one grid cell. Below 1024 the lines

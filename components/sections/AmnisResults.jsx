@@ -60,13 +60,15 @@ const AmnisResults = () => {
                 />
               </div>
 
+              {/* Slightly wider than the box and pinned to the bottom, so the
+                  ring runs into both bottom corners with no gaps. */}
               <Image
                 src={image}
                 alt={imageAlt}
                 width={634.621}
                 height={425.326}
-                sizes="(max-width: 1279px) 100vw, 635px"
-                className="absolute top-[4.52%] left-0 h-auto w-full rounded-[30px]"
+                sizes="(max-width: 1279px) 108vw, 686px"
+                className="absolute bottom-0 left-[-2.5%] h-auto w-[108%] max-w-none"
               />
             </div>
 

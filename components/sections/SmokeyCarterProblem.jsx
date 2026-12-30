@@ -10,17 +10,7 @@ const SmokeyCarterProblem = () => {
         id="smokey-carter-problem"
         className="flex h-full shrink-0 items-center pt-[93px] pb-[22px] max-xl:h-auto max-xl:w-full max-xl:px-[40px] max-xl:py-0 max-sm:px-[20px]"
       >
-        {/* The faint flame sits behind the card's bottom-right corner, so it
-            sits outside the clipped card and before it. */}
         <div className="relative h-[720px] w-[1203px] shrink-0 max-xl:h-auto max-xl:w-full">
-          <Image
-            src="/images/work/smokey-carter/flame.png"
-            alt=""
-            width={205.223}
-            height={227.672}
-            className="pointer-events-none absolute top-[592.02px] left-[1145.95px] h-[227.672px] w-[205.223px] max-w-none opacity-10 max-xl:hidden"
-          />
-
           <div className="relative h-full overflow-hidden rounded-[20px] bg-[linear-gradient(116.1deg,#fff8d6_23.684%,#f15723_80.281%)] max-xl:flex max-xl:flex-col-reverse">
             {/* A faint flame behind the pages. */}
             <Image

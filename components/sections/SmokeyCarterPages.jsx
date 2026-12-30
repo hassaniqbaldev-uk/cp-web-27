@@ -11,14 +11,6 @@ const SmokeyCarterPages = () => {
         className="flex h-full shrink-0 items-center pt-[93px] pb-[22px] max-xl:h-auto max-xl:w-full max-xl:px-[40px] max-xl:py-0 max-sm:px-[20px]"
       >
         <div className="relative flex h-[720px] w-[1203px] shrink-0 flex-col items-center max-xl:h-auto max-xl:w-full">
-          <Image
-            src="/images/work/smokey-carter/flame.png"
-            alt=""
-            width={146.768}
-            height={162.822}
-            className="pointer-events-none absolute top-[-55.84px] left-[1198.69px] h-[162.822px] w-[146.768px] max-w-none opacity-10 max-xl:hidden"
-          />
-
           <h2 className="relative mt-[15px] text-[65px] leading-[70px] font-extrabold tracking-[-0.04em] whitespace-nowrap text-white max-xl:mt-0 max-xl:text-center max-xl:text-balance max-xl:whitespace-normal max-sm:text-[36px] max-sm:leading-[38px]">
             {title}{" "}
             <span className="text-[#F15723] max-xl:whitespace-nowrap">

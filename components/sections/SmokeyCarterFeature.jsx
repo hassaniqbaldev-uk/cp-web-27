@@ -71,14 +71,6 @@ const SmokeyCarterFeature = () => {
               </figure>
             </div>
           </div>
-
-          <Image
-            src="/images/work/smokey-carter/flame.png"
-            alt=""
-            width={160.87}
-            height={178.468}
-            className="pointer-events-none absolute top-[586.41px] left-[-95.77px] h-[178.468px] w-[160.87px] max-w-none opacity-10 max-xl:hidden"
-          />
         </div>
       </div>
     </>

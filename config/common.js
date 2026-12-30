@@ -802,8 +802,8 @@ export const workReviewProject = {
   image: "/images/common/casabotanica-work-reviews-img.png",
   imageAlt: "Casa Botanica website homepage",
   title: "Casa Botanica",
-  subtitle: "Luxury safari website redesigned.",
-  ctaLabel: "Visit live site",
+  subtitle: "Boutique villa website with a custom booking system",
+  ctaLabel: "View case study",
   href: "/work/casa-botanica",
 };
 
@@ -7339,7 +7339,7 @@ export const workListingProjects = [
     id: "planet-gloop",
     client: "Planet Gloop",
     title: "Slime lab booking page for Planet Gloop in Hull",
-    image: "/images/work/planet-gloop-work-card.jpg",
+    image: "/images/work/planet-gloop/listing-card.jpg",
     imageAlt: "The Planet Gloop website on a laptop",
     href: "/work/planet-gloop",
     category: "website-design",
@@ -7350,8 +7350,8 @@ export const workListingProjects = [
     id: "smokey-carter",
     client: "The Smokey Carter",
     title: "Online shop for award-winning BBQ rubs and sauces",
-    image: "/images/work/smokey-carter-work-card.jpg",
-    imageAlt: "The Smokey Carter website on a desktop monitor",
+    image: "/images/work/smokey-carter/thumb.jpg",
+    imageAlt: "The Smokey Carter website on a laptop",
     href: "/work/smokey-carter",
     category: "ecommerce",
     industry: "Ecommerce & Retail",
@@ -7361,7 +7361,7 @@ export const workListingProjects = [
     id: "amnis",
     client: "Amnis Recruitment",
     title: "Three divisions, one site for clients and candidates",
-    image: "/images/work/amnis-work-card.jpg",
+    image: "/images/work/amnis/thumb.jpg",
     imageAlt: "The Amnis Recruitment website on a laptop",
     href: "/work/amnis",
     category: "website-design",
@@ -7372,8 +7372,8 @@ export const workListingProjects = [
     id: "3d-cad-visuals",
     client: "3D CAD Visuals",
     title: "A CGI studio, now winning work online",
-    image: "/images/work/3d-cad-visuals-work-card.jpg",
-    imageAlt: "The 3D CAD Visuals website on desktop pages",
+    image: "/images/work/3d-cad-visuals/card.jpg",
+    imageAlt: "The 3D CAD Visuals website on a laptop",
     href: "/work/3d-cad-visuals",
     category: "website-design",
     industry: "Tech & B2B",
@@ -7383,8 +7383,8 @@ export const workListingProjects = [
     id: "class-to-5k",
     client: "Class to 5K",
     title: "From the classroom to a 5K finish line",
-    image: "/images/work/class-to-5k-work-card.jpg",
-    imageAlt: "The Class to 5K homepage and about page",
+    image: "/images/work/class-to-5k/card.jpg",
+    imageAlt: "The Class to 5K website on a laptop",
     href: "/work/class-to-5k",
     category: "website-design",
     industry: "Education",
@@ -7405,7 +7405,7 @@ export const workListingProjects = [
     id: "teleqo-tech",
     client: "Teleqo Tech",
     title: "Complex LiDAR work, now clear to enterprise buyers",
-    image: "/images/work/teleqo-tech-work-card.jpg",
+    image: "/images/work/teleqo-tech/card.jpg",
     imageAlt: "The Teleqo Tech website on a laptop",
     href: "/work/teleqo-tech",
     category: "redesign",
@@ -7417,7 +7417,7 @@ export const workListingProjects = [
     client: "Asula Geospatial",
     // Placeholder title: send the real card copy when ready.
     title: "A new name for cloud LiDAR software, built to book demos",
-    image: "/images/work/asula-work-card.jpg",
+    image: "/images/work/asula/card.jpg",
     imageAlt: "The Asula Geospatial website on a laptop",
     href: "/work/asula",
     category: "redesign",
@@ -7489,8 +7489,7 @@ export const workListingProjects = [
     title: "Complete Website Redesign for Drive UK Services",
     image: "/images/work/drive-uk-work-card.jpg",
     imageAlt: "The Drive UK website on a laptop",
-    // No case study page yet, so the card isn't a link.
-    href: null,
+    href: "/work/drive-uk",
     category: "redesign",
     industry: "Driving Schools",
     service: "WordPress",
@@ -7808,8 +7807,7 @@ export const ivyDukeHero = {
   description:
     "We designed and built Ivy & Duke's WooCommerce store, then came back to grow it. After a full audit we rebuilt the product page for phones, fixed the checkout and sped up the site. In 24 days, 16% more product viewers bought, with no extra traffic.",
   ctaLabel: "Visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://ivyandduke.co.uk/",
   client: "Ivy & Duke, luxury fabric dog bed shop",
   services: [
     "WooCommerce design & build",
@@ -7938,8 +7936,7 @@ export const ivyDukeMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://ivyandduke.co.uk/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["casa-botanica", "teleqo-tech"],
 };
@@ -7950,8 +7947,7 @@ export const sunboxHero = {
   description:
     "We designed and built Sunbox Campers' new WordPress site, with a page for every van they convert and every enquiry tracked into HubSpot, then kept growing it with content and Google Ads.",
   ctaLabel: "Visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://sunboxcampers.co.uk/",
   client: "Sunbox Campers, family-run campervan converter, East Sussex",
   services: [
     "Website design & build",
@@ -8080,8 +8076,7 @@ export const sunboxMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://sunboxcampers.co.uk/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["ivy-duke-dog-beds", "teleqo-tech"],
 };
@@ -8092,8 +8087,7 @@ export const asulaHero = {
   description:
     "New Compass became Asula Geospatial. We designed and built the new WordPress site for its cloud LiDAR platform, with clear pages for Asula Extract and Asula Visualize, and a route to book a demo throughout.",
   ctaLabel: "Visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://asula.io/",
   client: "Asula Geospatial, cloud LiDAR and mobile mapping software",
   services: [
     "Website design in Figma",
@@ -8223,8 +8217,7 @@ export const asulaMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://asula.io/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["teleqo-tech", "sunbox"],
 };
@@ -8235,8 +8228,7 @@ export const tycoonHero = {
   description:
     "We redesigned and rebuilt tycoon.com for the Peter Jones Foundation's free enterprise competition for students aged 6 to 18. We started with the sitemap and structure, then designed and built it in WordPress Elementor.",
   ctaLabel: "visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://tycoon.com/",
   client: "Tycoon, Peter Jones Foundation",
   services: [
     "Sitemap & structure",
@@ -8369,8 +8361,7 @@ export const tycoonMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://tycoon.com/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["asula", "casa-botanica"],
 };
@@ -8528,8 +8519,7 @@ export const smokeyCarterHero = {
   description:
     "We designed and built the online shop for The Smokey Carter, a family-run maker of world-inspired BBQ rubs and sauces in Cheshire. Over 100 rubs, sauces and gift sets, all easy to browse and buy.",
   ctaLabel: "visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://thesmokeycarter.com/",
   client: "The Smokey Carter, Cheshire",
   services: [
     "Brand-led shop design",
@@ -8660,8 +8650,7 @@ export const smokeyCarterMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://thesmokeycarter.com/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["planet-gloop", "tycoon"],
 };
@@ -8672,8 +8661,7 @@ export const amnisHero = {
   description:
     "We designed and built the Amnis site so schools, care providers and businesses can request staff fast, and candidates can find the right division and send a CV in minutes.",
   ctaLabel: "visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://amnis.co.uk/",
   client: "Amnis, recruitment for care, commercial and education",
   services: [
     "Website design & UX",
@@ -8801,8 +8789,7 @@ export const amnisMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://amnis.co.uk/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["smokey-carter", "planet-gloop"],
 };
@@ -8813,8 +8800,7 @@ export const cadVisualsHero = {
   description:
     "We designed and built 3D CAD Visuals' WordPress site, so developers, architects and estate agents can see the work, pick the right package and get in touch. We still keep it fast and well ranked.",
   ctaLabel: "visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://3dcadvisuals.co.uk/",
   client: "3D CAD Visuals, architectural CGI studio, UK",
   services: [
     "Website design & UX",
@@ -8944,8 +8930,7 @@ export const cadVisualsMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
-  // Add the live site URL here.
-  badgeHref: "#",
+  badgeHref: "https://3dcadvisuals.co.uk/",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["amnis", "smokey-carter"],
 };
@@ -8959,8 +8944,7 @@ export const classTo5kHero = {
   description:
     "We designed and built the Class to 5K site for Coach Jules: a 10-week running challenge for primary schools, with a clear route for schools, a plan for parents and a simple way to sign up and pay.",
   ctaLabel: "visit live site",
-  // Add the live site URL here.
-  ctaHref: "#",
+  ctaHref: "https://classto5k.co.uk/",
   client: "Class to 5K, running challenge for primary schools",
   services: [
     "Website design in Figma",
@@ -9090,10 +9074,153 @@ export const classTo5kMoreWork = {
   title: "Explore More of",
   titleHighlight: "our work",
   badgeLabel: "Visit live site we make",
+  badgeHref: "https://classto5k.co.uk/",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["3d-cad-visuals", "smokey-carter"],
+};
+
+export const driveUkHero = {
+  titleHighlight: "Rochdale's driving school,",
+  title: "built to be found.",
+  description:
+    "We built Drive UK's brand, website and marketing from the ground up: a new look, a site with a page for every area and lesson type, local SEO, social posts and Meta Ads for lessons across Rochdale and Oldham.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Drive UK Driving School, Rochdale",
+  services: [
+    "Branding & social posts",
+    "Website design & build",
+    "Local SEO landing pages",
+    "Meta Ads & tracking",
+  ],
+  platform: "WordPress, Elementor, Meta Ads",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Drive UK case study video",
+};
+
+export const driveUkProblem = {
+  title: "Lots of towns, lots of lessons",
+  description:
+    "Drive UK teaches across Rochdale, Oldham, Bury and beyond, from manual and automatic lessons to Fast Pass and instructor training. Learners needed to find their area, their lesson and a price, fast.",
+  problems: [
+    "Learners searching by town, test centre and lesson type",
+    "Prices that change by start location",
+    "Enquiries by phone, WhatsApp and forms",
+  ],
+  image: "/images/work/drive-uk/problem-devices.png",
+  imageAlt: "Drive UK homepage and about page",
+};
+
+export const driveUkBrand = {
+  title: "Designed from the",
+  titleHighlight: "brand",
+  description:
+    "One look across everything Drive UK puts out: deep navy, a confident red and the car livery, from the website to social posts and ads.",
+  image: "/images/work/drive-uk/brand-board.png",
+  imageAlt:
+    "Drive UK design system: Cal Sans typeface, and the Dark Blue, Red and White colour palette",
+  car: "/images/work/drive-uk/brand-car.png",
+  carAlt: "A Drive UK car in the new livery",
+};
+
+export const driveUkPages = {
+  title: "Every area and lesson,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/drive-uk/page-1.png",
+      imageAlt: "Drive UK homepage",
+      height: 527,
+    },
+    {
+      id: "about",
+      image: "/images/work/drive-uk/page-2.png",
+      imageAlt: "About Drive UK page",
+      height: 527,
+    },
+    {
+      id: "learn-to-drive",
+      image: "/images/work/drive-uk/page-3.png",
+      imageAlt: "Learn to drive page",
+      height: 528,
+    },
+    {
+      id: "become-an-instructor",
+      image: "/images/work/drive-uk/page-4.png",
+      imageAlt: "Become an instructor page",
+      height: 526,
+    },
+    {
+      id: "prices",
+      image: "/images/work/drive-uk/page-5.png",
+      imageAlt: "Lesson prices page",
+      height: 528,
+    },
+  ],
+};
+
+export const driveUkFeature = {
+  title: "A price in seconds",
+  quote:
+    "Learners pick their start location and lesson type and see a price straight away, with call, WhatsApp and call back options right beside it.",
+  // Add the person's name here; only the role shows until then.
+  name: "",
+  role: "Owner, Drive UK",
+  image: "/images/work/drive-uk/feature-laptop.png",
+  imageAlt: "Drive UK homepage on a laptop",
+};
+
+export const driveUkResults = {
+  title: "What changed after launch",
+  stats: [
+    {
+      id: "reviews",
+      value: "1,514",
+      label: "Reviews, shown across the site",
+    },
+    {
+      id: "enquiries",
+      value: "3",
+      label: "Ways to enquire: call, WhatsApp or call back",
+    },
+    {
+      id: "prices",
+      value: "£32",
+      label: "Lesson prices clear from the first screen",
+    },
+  ],
+  image: "/images/work/drive-uk/results-laptop.png",
+  imageAlt: "Drive UK website on a laptop",
+  caption:
+    "Teaching learners across Rochdale, Oldham, Bury and Greater Manchester for 25+ years.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const driveUkCta = {
+  title: "Running a",
+  titleHighlight: "local service business?",
+  description:
+    "We'll handle the brand, the website and the ads, so the phone keeps ringing.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  image: "/images/work/drive-uk/cta-image.png",
+  imageAlt: "The Drive UK website on a laptop, on the bonnet of a red car",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const driveUkMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
   // Add the live site URL here.
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
-  projectIds: ["3d-cad-visuals", "smokey-carter"],
+  projectIds: ["class-to-5k", "smokey-carter"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

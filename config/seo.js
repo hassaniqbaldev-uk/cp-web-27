@@ -246,6 +246,11 @@ export const pageSeo = {
     description:
       "How we designed and built the Class to 5K site so schools and parents each get a clear route, then sign up and pay online in one form.",
   },
+  "/work/drive-uk": {
+    title: "Drive UK: Driving School Website & Brand | CreativePixels",
+    description:
+      "How we built Drive UK's brand, website and marketing, with a page for every area and lesson type and lesson prices learners can see in seconds.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

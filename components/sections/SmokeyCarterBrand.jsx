@@ -19,21 +19,13 @@ const SmokeyCarterBrand = () => {
         className="flex h-full shrink-0 items-center pt-[93px] pb-[22px] max-xl:h-auto max-xl:w-full max-xl:px-[40px] max-xl:py-0 max-sm:px-[20px]"
       >
         <div className="relative flex h-[720px] w-[1203px] shrink-0 items-start justify-between max-xl:h-auto max-xl:w-full max-xl:flex-col max-xl:items-center max-xl:gap-[40px]">
-          {/* Faint flames behind the products and the palette. */}
+          {/* A faint flame behind the products. */}
           <Image
             src="/images/work/smokey-carter/flame.png"
             alt=""
             width={132.863}
             height={147.397}
             className="pointer-events-none absolute top-[431.06px] left-[328.28px] h-[147.397px] w-[132.863px] max-w-none opacity-10 max-xl:hidden"
-          />
-
-          <Image
-            src="/images/work/smokey-carter/flame.png"
-            alt=""
-            width={177.145}
-            height={196.522}
-            className="pointer-events-none absolute top-[-82.05px] left-[1158.57px] h-[196.522px] w-[177.145px] max-w-none opacity-10 max-xl:hidden"
           />
 
           <div className="relative pt-[34px] max-xl:p-0 max-xl:text-center">

@@ -55,7 +55,7 @@ const Webflow = () => {
             </span>
           </>
         }
-        subtitle="Webflow sites from £1,500. WordPress or Squarespace migration included where needed."
+        subtitle="Webflow sites from £1,500. WordPress or Squarespace migration from £1,500."
         plans={webflowPricingPlans}
         details={webflowPricingDetails}
         note={

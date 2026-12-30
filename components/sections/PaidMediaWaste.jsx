@@ -87,9 +87,13 @@ const PaidMediaWaste = () => {
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
-          <ul className="mt-[65px] grid grid-cols-3 gap-[30px] max-xl:hidden">
+          {/* Three to a row; a shorter last row is centred. */}
+          <ul className="mt-[65px] flex flex-wrap justify-center gap-[30px] max-xl:hidden">
             {cards.map((card) => (
-              <li key={card.key} className="flex flex-col">
+              <li
+                key={card.key}
+                className="flex w-[calc((100%-60px)/3)] flex-col"
+              >
                 {card}
               </li>
             ))}

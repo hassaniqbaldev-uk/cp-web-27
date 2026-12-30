@@ -1170,7 +1170,7 @@ export const webDesignHeroStats = [
     height: 60,
     iconClassName: "size-[45px] max-sm:size-[36px]",
     value: "From £1,500",
-    description: "Websites live in 3 to 4 weeks",
+    description: "Websites live in 3 to 8 weeks",
   },
   {
     id: "ownership",
@@ -1377,7 +1377,7 @@ export const webDesignPricingPlans = [
     name: "Online store",
     prefix: "From",
     price: "£3,500",
-    timeline: "8 to 12 weeks.",
+    timeline: "4 to 6 weeks.",
     youGet:
       "Shopify or WooCommerce, product setup, payments, shipping, email flows.",
     bestFor: "Brands selling online.",
@@ -3200,7 +3200,7 @@ export const woocommercePricingPlans = [
     name: "WooCommerce store",
     prefix: "From",
     price: "£3,500",
-    timeline: "6 to 8 weeks.",
+    timeline: "4 to 6 weeks.",
     youGet:
       "Custom theme, products set up, payments, shipping, core emails, training.",
     ctaLabel: "Talk through your store",
@@ -3418,7 +3418,7 @@ export const shopifyPricingPlans = [
     name: "Starter store",
     prefix: "From",
     price: "£3,500",
-    timeline: "3 to 4 weeks.",
+    timeline: "4 to 6 weeks.",
     bestFor: "New brands and smaller ranges.",
     includes:
       "Premium theme set up and styled to your brand · Key pages · Products loaded · Payments and shipping · SEO basics.",
@@ -3430,7 +3430,7 @@ export const shopifyPricingPlans = [
     name: "Growth store",
     prefix: "From",
     price: "£6,000",
-    timeline: "6 to 8 weeks.",
+    timeline: "8 to 12 weeks.",
     bestFor: "Growing brands with a bigger range or custom needs.",
     includes:
       "Custom theme designed for your range · Filters and product data · Integrations · Klaviyo flows · Speed work.",
@@ -3443,7 +3443,7 @@ export const shopifyPricingPlans = [
     name: "Migration to Shopify",
     prefix: "From",
     price: "£2,500",
-    timeline: "8 to 12 weeks.",
+    timeline: "6 to 10 weeks.",
     bestFor: "Stores moving from WooCommerce, Magento or Squarespace.",
     includes:
       "Products, customers, orders, redirects and SEO moved · Theme rebuilt or restyled · Rankings checked after launch.",
@@ -4399,13 +4399,6 @@ export const paidMediaWaste = [
       "Recognition-led creative and a specific, low-effort offer such as a website review.",
   },
   {
-    id: "linkedin",
-    icons: ["linkedin", "folder"],
-    title: "LinkedIn",
-    description:
-      "B2B situations, founder video, one case study, a short brief form.",
-  },
-  {
     id: "landing-pages",
     icons: ["page", "googleAds"],
     title: "Landing pages",
@@ -5122,7 +5115,7 @@ export const customAppBuildSteps = [
     icon: "/images/services/build-test-icon-custom-app-build-steps.svg",
     iconWidth: 49,
     iconHeight: 51,
-    week: "Weeks 6",
+    week: "Weeks 3 to 10",
     title: "Build & test",
     description:
       "We build in short rounds you can review, then launch and train your team.",
@@ -5705,7 +5698,7 @@ export const ecommerceFaqs = [
     id: "timeline",
     question: "How long does a store take?",
     answer:
-      "Most stores take 4 to 10 weeks, depending on the number of products, integrations and custom features.",
+      "Most stores take 4 to 12 weeks, depending on the number of products, integrations and custom features.",
   },
   {
     id: "rankings",
@@ -5840,7 +5833,7 @@ export const shopifyFaqs = [
     id: "timeline",
     question: "How long does a Shopify build take?",
     answer:
-      "A starter store takes 4 to 6 weeks, and a growth store 6 to 10 weeks.",
+      "A starter store takes 4 to 6 weeks, and a growth store 8 to 12 weeks.",
   },
   {
     id: "migrate",

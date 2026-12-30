@@ -175,7 +175,7 @@ const WebflowHero = () => {
 
                 <span className="mt-[8px] text-[12px] leading-[16px] tracking-[-0.02em] text-white">
                   WordPress or Squarespace migration <br />
-                  included where needed.
+                  from £1,500.
                 </span>
               </div>
             </div>

@@ -57,7 +57,7 @@ const Shopify = () => {
             </span>
           </>
         }
-        subtitle="Shopify stores from £3,500. Migration from WooCommerce, Magento or Squarespace included where needed."
+        subtitle="Shopify stores from £3,500. Migration from WooCommerce, Magento or Squarespace from £2,500."
         plans={shopifyPricingPlans}
         details={shopifyPricingDetails}
       />

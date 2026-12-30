@@ -56,7 +56,7 @@ const Seo = () => {
             </span>
           </>
         }
-        subtitle="SEO audit from £750. Monthly SEO from £500. Measured against a baseline we agree at the start."
+        subtitle="SEO audit from £750. Monthly SEO from £500. Migration SEO from £1,000. Measured against a baseline we agree at the start."
         plans={seoPricingPlans}
         note={
           <>

@@ -185,8 +185,8 @@ const ShopifyHero = () => {
                 </span>
 
                 <span className="mt-[8px] text-[12px] leading-[16px] tracking-[-0.02em] text-white max-sm:mt-[6px] max-sm:text-[10px] max-sm:leading-[13px]">
-                  Migration from WooCommerce, Magento or Squarespace included
-                  where needed.
+                  Migration from WooCommerce, Magento or Squarespace from
+                  £2,500.
                 </span>
               </div>
             </div>

@@ -7777,8 +7777,9 @@ export const teleqoTechTestimonial = {
   title: "Four industries, four pages",
   quote:
     "Telecom, transportation, government and utilities. Each industry has its own page, written around the problems that buyer needs to solve.",
-  name: "Name",
-  role: "Owner, Teleqo tech",
+  // Add the person's name here; only the role shows until then.
+  name: "",
+  role: "Owner, Teleqo Tech",
   avatar: "/images/work/teleqo-tech/industries-avatar.png",
   image: "/images/work/teleqo-tech/testimonial-laptop-scene.png",
   imageAlt: "Teleqo Tech website on a laptop",
@@ -7892,7 +7893,8 @@ export const ivyDukeCheckout = {
   title: "Luxury Fabric dog beds",
   quote:
     "Apple Pay, Google Pay and Link on the product page, basket and checkout. Errors fixed, layout jumps removed and the full address shown before Place order.",
-  name: "Name",
+  // Add the person's name here; only the role shows until then.
+  name: "",
   role: "Owner, Ivy & Duke",
   image: "/images/work/ivy-duke/checkout-laptop.png",
   imageAlt: "Ivy & Duke product page on a laptop",
@@ -8033,8 +8035,9 @@ export const sunboxFeature = {
   title: "Built to compare vans",
   quote:
     "Each conversion has its own page with layouts and features, so buyers can compare a VW ID. Buzz with a Kia PV5 before they enquire.",
-  name: "Name",
-  role: "Owner, Subbox Campers",
+  // Add the person's name here; only the role shows until then.
+  name: "",
+  role: "Owner, Sunbox Campers",
   image: "/images/work/sunbox/feature-laptop.png",
   imageAlt: "Sunbox Campers homepage on a laptop",
 };
@@ -8174,8 +8177,9 @@ export const asulaFeature = {
   title: "Two products, one clear story",
   quote:
     "Extract maps assets from LiDAR. Visualize shares 3D data in the browser. Each has its own page and route to a demo.",
-  name: "Name",
-  role: "Owner, Asula geospatial",
+  // Add the person's name here; only the role shows until then.
+  name: "",
+  role: "Owner, Asula Geospatial",
   image: "/images/work/asula/feature-laptop.png",
   imageAlt: "Asula Geospatial homepage on a laptop",
 };
@@ -8320,7 +8324,8 @@ export const tycoonFeature = {
   title: "Built to feel alive",
   quote:
     "Custom touches built into Elementor: a glass header, a progress bar carousel, stacked cards and headings that reveal as you scroll.",
-  name: "Name",
+  // Add the person's name here; only the role shows until then.
+  name: "",
   role: "Owner, Tycoon",
   image: "/images/work/tycoon/feature-laptop.png",
   imageAlt: "Tycoon homepage on a laptop",
@@ -8466,7 +8471,8 @@ export const planetGloopFeature = {
   title: "Four steps to slime",
   quote:
     "The page walks parents through a visit in four simple steps, then shows the three sessions side by side: Play & Gloop, Glow & Explode and the Gloop Party.",
-  name: "Name",
+  // Add the person's name here; only the role shows until then.
+  name: "",
   role: "Owner, Planet Gloop",
   image: "/images/work/planet-gloop/feature-laptop.png",
   imageAlt: "Planet Gloop homepage on a laptop",
@@ -8609,7 +8615,8 @@ export const smokeyCarterFeature = {
   title: "Awards Up front",
   quote:
     "Great Taste winners sit right under the hero, so new customers see straight away why these rubs are worth a try. Each badge links to its own product page.",
-  name: "Name",
+  // Add the person's name here; only the role shows until then.
+  name: "",
   role: "Owner, The Smokey Carter",
   image: "/images/work/smokey-carter/feature-scene.png",
   imageAlt: "The Smokey Carter homepage on a laptop",
@@ -8850,40 +8857,40 @@ export const cadVisualsBrand = {
     "3D CAD Visuals design system: the 3D CAD Visuals logo, Cal Sans typeface, and the Dark Blue, Light Blue and White colour palette",
 };
 
-// Add each page screenshot's image path when it's ready; a grey placeholder shows until then.
+// The five page screenshots, as in the Figma design.
 export const cadVisualsPages = {
   title: "Every service,",
   titleHighlight: "on its own page",
   pages: [
     {
       id: "home",
-      image: "",
+      image: "/images/work/3d-cad-visuals/page-1.png",
       imageAlt: "3D CAD Visuals homepage",
       height: 527,
     },
     {
-      id: "interior-cgis",
-      image: "",
-      imageAlt: "3D CAD Visuals interior CGIs page",
+      id: "about",
+      image: "/images/work/3d-cad-visuals/page-2.png",
+      imageAlt: "3D CAD Visuals about page",
       height: 527,
     },
     {
-      id: "exterior-cgis",
-      image: "",
-      imageAlt: "3D CAD Visuals exterior CGIs page",
-      height: 527,
+      id: "our-work",
+      image: "/images/work/3d-cad-visuals/page-3.png",
+      imageAlt: "3D CAD Visuals portfolio page",
+      height: 528,
     },
     {
       id: "flythrough-videos",
-      image: "",
+      image: "/images/work/3d-cad-visuals/page-4.png",
       imageAlt: "3D CAD Visuals flythrough videos page",
-      height: 527,
+      height: 526,
     },
     {
-      id: "360-vr",
-      image: "",
-      imageAlt: "3D CAD Visuals 360° VR page",
-      height: 527,
+      id: "3d-visualisation",
+      image: "/images/work/3d-cad-visuals/page-5.png",
+      imageAlt: "3D CAD Visuals 3D visualisation services page",
+      height: 528,
     },
   ],
 };
@@ -8892,12 +8899,11 @@ export const cadVisualsFeature = {
   title: "A package for every buyer",
   quote:
     "Tailored CGI packages for architects, developers and estate agents, so each visitor finds what they need in one click.",
-  name: "5 services",
-  role: "Interiors, exteriors, product, flythroughs, 360° VR",
-  // Add the packages section image here; a grey placeholder shows until then.
-  image: "",
-  imageAlt:
-    "3D CAD Visuals packages for architects, developers and estate agents",
+  // Add the person's name here; only the role shows until then.
+  name: "",
+  role: "Owner, 3D CAD Visuals",
+  image: "/images/work/3d-cad-visuals/feature-laptop.png",
+  imageAlt: "The 3D CAD Visuals website on a laptop",
 };
 
 export const cadVisualsResults = {
@@ -8919,9 +8925,8 @@ export const cadVisualsResults = {
       label: "Speed and SEO fixes after launch",
     },
   ],
-  // Add the best CGI render from the portfolio here; a grey placeholder shows until then.
-  image: "",
-  imageAlt: "A CGI render from the 3D CAD Visuals portfolio",
+  image: "/images/work/3d-cad-visuals/results-laptop.jpg",
+  imageAlt: "The 3D CAD Visuals website on a laptop",
   caption:
     "We still look after the site, including speed and SEO improvements.",
   ctaLabel: "Book a 15-min call",
@@ -8935,9 +8940,8 @@ export const cadVisualsCta = {
     "We'll build a site that shows the work at its best and still loads fast.",
   ctaLabel: "Book a 15-min call",
   ctaHref: BOOK_CALL_HREF,
-  // Add the hero CGI render or the homepage on mobile here; a grey placeholder shows until then.
-  image: "",
-  imageAlt: "3D CAD Visuals homepage",
+  image: "/images/work/3d-cad-visuals/cta-house.jpg",
+  imageAlt: "The 3D CAD Visuals homepage on a laptop in front of a CGI house",
   scrollBackLabel: "Scroll to back",
 };
 

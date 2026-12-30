@@ -21,6 +21,24 @@ const CadVisualsBrand = () => {
             </p>
           </div>
 
+          {/* The 3D logo mark under the text. */}
+          <Image
+            src="/images/work/3d-cad-visuals/logo-3d.png"
+            alt=""
+            width={175.223}
+            height={180.167}
+            className="pointer-events-none absolute top-[516.13px] left-[0.34px] h-[180.167px] w-[175.223px] max-w-none max-xl:hidden"
+          />
+
+          {/* A faded outline of the logo mark at the panel's right edge. */}
+          <Image
+            src="/images/work/3d-cad-visuals/mark-right.svg"
+            alt=""
+            width={179.219}
+            height={217.624}
+            className="pointer-events-none absolute top-[563.74px] left-[1142.34px] h-[217.624px] w-[179.219px] max-w-none -scale-x-100 max-xl:hidden"
+          />
+
           {/* The board: logo, type, palette and a page mockup. */}
           <div className="relative mt-[21.4px] w-[688px] max-xl:mt-0 max-xl:w-full max-xl:max-w-[688px] max-xl:self-center">
             <Image

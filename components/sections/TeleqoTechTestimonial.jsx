@@ -46,7 +46,7 @@ const TeleqoTechTestimonial = () => {
                   {avatar && (
                     <Image
                       src={avatar}
-                      alt={name}
+                      alt={name || role}
                       fill
                       sizes="58px"
                       className="object-cover"
@@ -55,7 +55,7 @@ const TeleqoTechTestimonial = () => {
                 </div>
 
                 <div className="text-[18px] leading-[normal] tracking-[-0.02em] whitespace-nowrap text-black max-sm:whitespace-normal">
-                  <p className="text-[22px] font-bold">{name}</p>
+                  {name && <p className="text-[22px] font-bold">{name}</p>}
                   <p>{role}</p>
                 </div>
               </figcaption>

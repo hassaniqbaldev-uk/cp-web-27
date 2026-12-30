@@ -55,7 +55,7 @@ const IvyDukeCheckout = () => {
                   </div>
 
                   <div className="text-[18px] leading-[normal] tracking-[-0.02em] whitespace-nowrap text-black max-sm:whitespace-normal">
-                    <p className="text-[22px] font-bold">{name}</p>
+                    {name && <p className="text-[22px] font-bold">{name}</p>}
                     <p>{role}</p>
                   </div>
                 </figcaption>

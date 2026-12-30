@@ -19,6 +19,16 @@ const CadVisualsProblem = () => {
       >
         <div className="relative h-[720px] w-[1203px] shrink-0 max-xl:h-auto max-xl:w-full">
           <div className="relative h-full overflow-hidden rounded-[20px] bg-[linear-gradient(120.21deg,#fff_21.723%,#397cf9_79.627%)] max-xl:flex max-xl:flex-col-reverse">
+            {/* A faded outline of the logo mark in the card's top-right corner,
+                behind the image. */}
+            <Image
+              src="/images/work/3d-cad-visuals/problem-mark-top.svg"
+              alt=""
+              width={141.594}
+              height={171.937}
+              className="pointer-events-none absolute top-[36.41px] right-0 h-[171.937px] w-[141.594px] max-w-none -scale-x-100 max-xl:hidden"
+            />
+
             <Image
               src={image}
               alt={imageAlt}
@@ -26,15 +36,6 @@ const CadVisualsProblem = () => {
               height={721.75}
               sizes="(max-width: 1279px) 100vw, 676px"
               className="absolute top-[-1.5px] right-0 h-[721.75px] w-[675.27px] max-w-none max-xl:static max-xl:h-auto max-xl:w-full max-xl:max-w-[675.27px] max-xl:self-end"
-            />
-
-            {/* A faded outline of the logo mark in the card's top-right corner. */}
-            <Image
-              src="/images/work/3d-cad-visuals/problem-mark-top.svg"
-              alt=""
-              width={141.594}
-              height={171.937}
-              className="pointer-events-none absolute top-[36.41px] right-0 h-[171.937px] w-[141.594px] max-w-none -scale-x-100 max-xl:hidden"
             />
 
             <div className="relative z-10 pt-[62.4px] pl-[59px] max-xl:px-[40px] max-xl:pt-[50px] max-sm:px-[24px] max-sm:pt-[40px]">
@@ -64,15 +65,6 @@ const CadVisualsProblem = () => {
               </ul>
             </div>
           </div>
-
-          {/* A second faded logo outline below the card, past its right edge. */}
-          <Image
-            src="/images/work/3d-cad-visuals/problem-mark-bottom.svg"
-            alt=""
-            width={179.219}
-            height={217.624}
-            className="pointer-events-none absolute top-[585.53px] left-[1142.34px] h-[217.624px] w-[179.219px] max-w-none -scale-x-100 max-xl:hidden"
-          />
         </div>
       </div>
     </>

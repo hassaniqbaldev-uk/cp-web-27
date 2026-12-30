@@ -18,34 +18,33 @@ const CadVisualsPages = () => {
             </span>
           </h2>
 
-          <div className="relative mt-[44.4px] h-[575px] w-full overflow-hidden rounded-[20px] bg-[linear-gradient(120.21deg,#fff_21.723%,#397cf9_79.627%)] max-sm:mt-[30px] max-sm:h-[440px]">
+          <div className="relative mt-[44.4px] h-[575px] w-full overflow-hidden rounded-[20px] max-sm:mt-[30px] max-sm:h-[440px]">
+            {/* The card's white-to-blue fade, as in the design. */}
+            <Image
+              src="/images/work/3d-cad-visuals/pages-bg.png"
+              alt=""
+              fill
+              sizes="(max-width: 1279px) 100vw, 1203px"
+              className="pointer-events-none object-cover"
+            />
+
             <ul className="no-scrollbar relative flex items-start gap-[25px] pt-[46.3px] pl-[46px] max-xl:h-full max-xl:overflow-x-auto max-xl:overflow-y-hidden max-xl:pr-[46px] max-sm:gap-[16px] max-sm:px-[24px] max-sm:pt-[30px]">
               {pages.map(({ id, image, imageAlt, height }) => (
                 <li key={id} className="shrink-0">
-                  {/* A grey placeholder shows until the screenshot is added. */}
-                  {image ? (
-                    <Image
-                      src={image}
-                      alt={imageAlt}
-                      width={202}
-                      height={height}
-                      sizes="202px"
-                      className="h-auto w-[202px] max-w-none max-sm:w-[160px]"
-                    />
-                  ) : (
-                    <div
-                      role="img"
-                      aria-label={imageAlt}
-                      style={{ aspectRatio: `202 / ${height}` }}
-                      className="w-[202px] rounded-[10px] bg-[#d9d9d9] max-sm:w-[160px]"
-                    />
-                  )}
+                  <Image
+                    src={image}
+                    alt={imageAlt}
+                    width={202}
+                    height={height}
+                    sizes="202px"
+                    className="h-auto w-[202px] max-w-none max-sm:w-[160px]"
+                  />
                 </li>
               ))}
             </ul>
 
             {/* Fades the bottom of the pages into the card, edge to edge. */}
-            <div className="pointer-events-none absolute bottom-0 left-0 h-[105.4px] w-full bg-[linear-gradient(to_top,#397CF9_6.9%,#397CF900)]" />
+            <div className="pointer-events-none absolute bottom-0 left-0 h-[129px] w-full bg-[linear-gradient(to_top,#0041BB_6.9%,#0041BB00)]" />
           </div>
         </div>
       </div>

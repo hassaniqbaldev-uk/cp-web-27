@@ -41,7 +41,7 @@ const HIDE_DELTA = 5;
 
 const LOGO_WIDTH = "var(--logo-w)";
 
-const LIGHT_ROUTES = ["/about", "/partner-with-us"];
+const LIGHT_ROUTES = ["/about", "/partner-with-us", "/work/class-to-5k"];
 
 const NAV_LINK_CLASSNAME =
   "text-[18px] font-normal tracking-[-0.02em] capitalize transition-opacity duration-300 group-hover/nav:opacity-40 hover:opacity-100! data-popup-open:opacity-100!";

@@ -7384,6 +7384,17 @@ export const workListingProjects = [
     service: "Custom Development",
   },
   {
+    id: "class-to-5k",
+    client: "Class to 5K",
+    title: "From the classroom to a 5K finish line",
+    image: "/images/work/class-to-5k-work-card.jpg",
+    imageAlt: "The Class to 5K homepage and about page",
+    href: "/work/class-to-5k",
+    category: "website-design",
+    industry: "Education",
+    service: "Custom Development",
+  },
+  {
     id: "casa-botanica",
     client: "Casa Botanica Panama",
     title: "Boutique villa website with a custom booking system",
@@ -8953,6 +8964,152 @@ export const cadVisualsMoreWork = {
   badgeHref: "#",
   // Ids from workListingProjects; the cards reuse the Work page data.
   projectIds: ["amnis", "smokey-carter"],
+};
+
+// Class to 5K case study (/work/class-to-5k). Copy is as in the Figma design,
+// apart from the client line, the last two services and the CTA line, which
+// were left over from another case study there.
+export const classTo5kHero = {
+  titleHighlight: "a 5K finish line.",
+  title: "From the classroom to",
+  description:
+    "We designed and built the Class to 5K site for Coach Jules: a 10-week running challenge for primary schools, with a clear route for schools, a plan for parents and a simple way to sign up and pay.",
+  ctaLabel: "visit live site",
+  // Add the live site URL here.
+  ctaHref: "#",
+  client: "Class to 5K, running challenge for primary schools",
+  services: [
+    "Website design in Figma",
+    "WordPress & Elementor build",
+    "Sign-up & payment flow",
+    "Welcome email design",
+  ],
+  platform: "WordPress, Elementor, Figma",
+  // Add the video and poster here when they're ready; a grey placeholder shows until then.
+  video: "",
+  poster: "",
+  videoTitle: "Class to 5K case study video",
+};
+
+export const classTo5kProblem = {
+  title: "Two audiences, one finish line",
+  description:
+    "Teachers need to know it's simple to run. Parents need to know it's safe and fun. The site had to win both, then take payment without a phone call.",
+  problems: [
+    "Schools wanting a low-effort, structured plan",
+    "Parents wanting reassurance, not a race",
+    "A sign-up and payment flow that just works",
+  ],
+  image: "/images/work/class-to-5k/problem-devices.png",
+  imageAlt: "Class to 5K homepage and about page",
+};
+
+export const classTo5kBrand = {
+  title: "Designed from",
+  titleHighlight: "the brand",
+  description:
+    "We built a bright, friendly design system in Figma for Class to 5K: bold colours, rounded shapes and real photos of children crossing the line.",
+  image: "/images/work/class-to-5k/brand-board.png",
+  imageAlt:
+    "Class to 5K design system: the Class to 5K logo, Bangers typeface, and the Blue, Green and Yellow colour palette",
+};
+
+export const classTo5kPages = {
+  title: "Every audience,",
+  titleHighlight: "on its own page",
+  pages: [
+    {
+      id: "home",
+      image: "/images/work/class-to-5k/page-1.png",
+      imageAlt: "Class to 5K homepage",
+      height: 527,
+    },
+    {
+      id: "about",
+      image: "/images/work/class-to-5k/page-2.png",
+      imageAlt: "Class to 5K about page",
+      height: 527,
+    },
+    {
+      id: "blog-post",
+      image: "/images/work/class-to-5k/page-3.png",
+      imageAlt: "Class to 5K blog post page",
+      height: 528,
+    },
+    {
+      id: "for-schools",
+      image: "/images/work/class-to-5k/page-4.png",
+      imageAlt: "Class to 5K for schools page",
+      height: 526,
+    },
+    {
+      id: "for-parents",
+      image: "/images/work/class-to-5k/page-5.png",
+      imageAlt: "Class to 5K for parents page",
+      height: 528,
+    },
+  ],
+};
+
+export const classTo5kFeature = {
+  title: "For schools. For parents.",
+  quote:
+    "Two clear paths from the homepage: schools see the 10-week plan and free teacher resources, parents see the optional plan on TrainingPeaks.",
+  // Add the person's name here; only the role shows until then.
+  name: "",
+  role: "Owner, Class to 5K",
+  image: "/images/work/class-to-5k/feature-laptop.png",
+  imageAlt: "The Class to 5K homepage on a laptop",
+};
+
+export const classTo5kResults = {
+  title: "What changed",
+  titleHighlight: "after launch",
+  stats: [
+    {
+      id: "weeks",
+      value: "10 weeks",
+      label: "A clear plan schools can run from day one",
+    },
+    {
+      id: "online",
+      value: "Online",
+      label: "Sign-up and payment through one form",
+    },
+    {
+      id: "welcome",
+      value: "Welcome",
+      label: "A branded welcome email after every purchase",
+    },
+  ],
+  image: "/images/work/class-to-5k/results-laptop.png",
+  imageAlt: "The Class to 5K website on a laptop",
+  caption:
+    "We also designed the welcome email that goes to every school after they sign up.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+};
+
+export const classTo5kCta = {
+  title: "Selling to",
+  titleHighlight: "schools?",
+  description:
+    "We'll build a site that lets schools and parents sign up and pay online.",
+  ctaLabel: "Book a 15-min call",
+  ctaHref: BOOK_CALL_HREF,
+  image: "/images/work/class-to-5k/cta-laptop.png",
+  imageAlt: "The Class to 5K homepage on a laptop on a classroom desk",
+  scrollBackLabel: "Scroll to back",
+};
+
+export const classTo5kMoreWork = {
+  title: "Explore More of",
+  titleHighlight: "our work",
+  badgeLabel: "Visit live site we make",
+  // Add the live site URL here.
+  badgeHref: "#",
+  // Ids from workListingProjects; the cards reuse the Work page data.
+  projectIds: ["3d-cad-visuals", "smokey-carter"],
 };
 
 // Industries listing: one card per sector. The sector pages don't exist yet.

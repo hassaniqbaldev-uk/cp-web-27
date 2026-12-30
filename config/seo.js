@@ -241,6 +241,11 @@ export const pageSeo = {
     description:
       "How we designed and built the 3D CAD Visuals WordPress site so developers, architects and estate agents can see the work, pick a package and get in touch.",
   },
+  "/work/class-to-5k": {
+    title: "Class to 5K: School Running Challenge Website | CreativePixels",
+    description:
+      "How we designed and built the Class to 5K site so schools and parents each get a clear route, then sign up and pay online in one form.",
+  },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",
     description:

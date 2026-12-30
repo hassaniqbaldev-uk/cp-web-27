@@ -3,8 +3,15 @@
 import { useLenis } from "lenis/react";
 import Image from "next/image";
 
-// Spinning "scroll to back" ring; takes the page back to the top.
-export default function ScrollBackButton({ label, className = "" }) {
+// Spinning "scroll to back" ring; takes the page back to the top. White by
+// default; light pages pass their own ring, arrow and circle colours.
+export default function ScrollBackButton({
+  label,
+  className = "",
+  ringSrc = "/icons/scroll-to-back-ring.svg",
+  arrowSrc = "/icons/arrow-scroll-to-back.svg",
+  circleClassName = "bg-white/30 group-hover:bg-white/40",
+}) {
   const lenis = useLenis();
 
   const scrollBack = () => {
@@ -20,7 +27,7 @@ export default function ScrollBackButton({ label, className = "" }) {
       className={`group relative flex size-[200px] cursor-pointer items-center justify-center ${className}`}
     >
       <Image
-        src="/icons/scroll-to-back-ring.svg"
+        src={ringSrc}
         alt=""
         width={200}
         height={200}
@@ -28,9 +35,11 @@ export default function ScrollBackButton({ label, className = "" }) {
         className="animate-spin-slow absolute inset-0 group-hover:[animation-play-state:paused]"
       />
 
-      <span className="flex size-[119px] items-center justify-center rounded-full bg-white/30 transition-colors duration-300 group-hover:bg-white/40">
+      <span
+        className={`flex size-[119px] items-center justify-center rounded-full transition-colors duration-300 ${circleClassName}`}
+      >
         <Image
-          src="/icons/arrow-scroll-to-back.svg"
+          src={arrowSrc}
           alt=""
           width={32.8853}
           height={32.8853}

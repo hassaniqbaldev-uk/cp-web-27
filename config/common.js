@@ -7444,7 +7444,7 @@ export const workListingProjects = [
     imageAlt: "The Sunbox Campervan website on a laptop",
     href: "/work/sunbox",
     category: "website-design",
-    industry: "Trades & Home Services",
+    industry: "Travel & Hospitality",
     service: "WordPress",
   },
   {

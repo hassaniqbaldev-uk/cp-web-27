@@ -1,6 +1,7 @@
 "use client";
 
 import Cal, { getCalApi } from "@calcom/embed-react";
+import { trackLead } from "@/lib/analytics/track";
 import { CAL_LINK } from "@/lib/cal";
 import { useEffect } from "react";
 
@@ -22,6 +23,12 @@ const CalInline = ({ className = "" }) => {
         },
         hideEventTypeDetails: false,
         layout: "month_view",
+      });
+
+      // A booked call counts as a lead in GTM, like a sent form.
+      cal("on", {
+        action: "bookingSuccessfulV2",
+        callback: () => trackLead("book_call"),
       });
     })();
   }, []);

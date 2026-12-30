@@ -2,6 +2,7 @@
 
 import { contactPhone } from "@/config/navigation";
 import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { trackLead } from "@/lib/analytics/track";
 import { spamConfig } from "@/lib/spam/spamConfig";
 import { ArrowUpRight, ChevronDown, Plus } from "lucide-react";
 import Link from "next/link";
@@ -75,6 +76,7 @@ const ServiceContactForm = ({
         return;
       }
 
+      trackLead("service_contact");
       form.reset();
       setSent(true);
     } catch {

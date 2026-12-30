@@ -2,6 +2,7 @@
 
 import { contactTopics } from "@/config/common";
 import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { trackLead } from "@/lib/analytics/track";
 import { spamConfig } from "@/lib/spam/spamConfig";
 import {
   ArrowUpRight,
@@ -86,6 +87,7 @@ const ContactForm = ({ showAssurances = false }) => {
         return;
       }
 
+      trackLead("contact");
       form.reset();
       setSentName(fields.name?.trim() || "");
     } catch {

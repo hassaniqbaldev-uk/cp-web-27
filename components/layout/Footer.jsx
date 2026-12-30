@@ -32,7 +32,11 @@ const Footer = ({ cta = <HomeFooterCta /> }) => {
 
       {cta}
 
-      <div className="relative z-10 mx-[15px] mb-[15px] rounded-[30px] bg-white/15 backdrop-blur-[20px] max-sm:mx-[10px] max-sm:mb-[10px] max-sm:rounded-[20px]">
+      {/* Without a CTA above it, the panel needs room for the logo that
+          sits over its top edge. */}
+      <div
+        className={`relative z-10 mx-[15px] mb-[15px] rounded-[30px] ${cta ? "" : "mt-[110px] max-sm:mt-[80px]"} bg-white/15 backdrop-blur-[20px] max-sm:mx-[10px] max-sm:mb-[10px] max-sm:rounded-[20px]`}
+      >
         <Container className="relative pt-[110px] pb-[45px] max-xl:px-[40px] max-sm:px-[20px] max-sm:pt-[80px] max-sm:pb-[30px]">
           <Link
             href="/"

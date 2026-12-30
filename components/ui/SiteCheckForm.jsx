@@ -1,6 +1,7 @@
 "use client";
 
 import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { trackLead } from "@/lib/analytics/track";
 import { spamConfig } from "@/lib/spam/spamConfig";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useId, useState } from "react";
@@ -65,6 +66,7 @@ const SiteCheckForm = () => {
         return;
       }
 
+      trackLead("site_check");
       form.reset();
       setSent(true);
     } catch {

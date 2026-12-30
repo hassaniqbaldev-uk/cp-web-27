@@ -6,6 +6,7 @@ import Image from "next/image";
 import BookCallButton from "../ui/BookCallButton";
 import HoneypotField from "../ui/HoneypotField";
 import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { trackLead } from "@/lib/analytics/track";
 import { spamConfig } from "@/lib/spam/spamConfig";
 
 const jobTypes = [
@@ -156,6 +157,7 @@ const BlackFridayQuoteForm = () => {
         return;
       }
 
+      trackLead("black_friday");
       setSubmitted(true);
     } catch {
       setError("Something went wrong. Please try again, or book a call.");

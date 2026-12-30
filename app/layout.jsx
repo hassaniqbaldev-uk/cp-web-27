@@ -1,6 +1,7 @@
 import "./globals.css";
 import SparkleCursor from "@/components/ui/SparkleCursor";
 import CookieConsent from "@/components/ui/CookieConsent";
+import ContactClickTracker from "@/components/ui/ContactClickTracker";
 import { DM_Sans } from "next/font/google";
 import Script from "next/script";
 import Providers from "@/providers/providers";
@@ -55,6 +56,8 @@ export default function RootLayout({ children }) {
         <Providers>{children}</Providers>
 
         <CookieConsent />
+
+        <ContactClickTracker />
 
         {/* {!feedbucketKey && (
           <SparkleCursor

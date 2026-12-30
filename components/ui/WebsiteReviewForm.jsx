@@ -1,4 +1,17 @@
+"use client";
+
+import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { trackLead } from "@/lib/analytics/track";
+import { spamConfig } from "@/lib/spam/spamConfig";
 import { ArrowUpRight, CalendarDays, Clock } from "lucide-react";
+import { useEffect, useState } from "react";
+import FormThankYou from "./FormThankYou";
+import HoneypotField from "./HoneypotField";
+
+// How long the thank-you message shows before the blank form comes back.
+const RESET_DELAY_MS = 8000;
+
+const ERROR_MESSAGE = "Something went wrong. Please try again, or book a call.";
 
 const assurances = [
   {
@@ -13,9 +26,73 @@ const assurances = [
   },
 ];
 
+// Sends to /api/website-review, which emails the request (recipients in
+// lib/mail/recipients.js) and a thank-you email to the visitor.
 const WebsiteReviewForm = () => {
+  const [submitting, setSubmitting] = useState(false);
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState("");
+  const { honeypotRef, honeypotName, getToken, getHoneypot } =
+    useSpamProtection(spamConfig.actions.websiteReview);
+
+  // After the thank-you message has shown for a while, bring the form back.
+  useEffect(() => {
+    if (!sent) return;
+
+    const timer = setTimeout(() => setSent(false), RESET_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [sent]);
+
+  const submit = async (event) => {
+    event.preventDefault();
+    setError("");
+    setSubmitting(true);
+
+    const form = event.currentTarget;
+    const fields = Object.fromEntries(new FormData(form));
+
+    try {
+      const token = await getToken();
+
+      const response = await fetch("/api/website-review", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          website: fields.website,
+          name: fields.name,
+          email: fields.email,
+          concern: fields.concern,
+          page: window.location.pathname,
+          token,
+          [honeypotName]: getHoneypot(),
+        }),
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok || !result.ok) {
+        setError(ERROR_MESSAGE);
+        return;
+      }
+
+      trackLead("website_review");
+      form.reset();
+      setSent(true);
+    } catch {
+      setError(ERROR_MESSAGE);
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  if (sent) {
+    return <FormThankYou onBack={() => setSent(false)} />;
+  }
+
   return (
-    <form className="flex flex-col gap-[30px]">
+    <form onSubmit={submit} className="relative flex flex-col gap-[30px]">
+      <HoneypotField inputRef={honeypotRef} name={honeypotName} />
+
       <div className="relative">
         <label
           htmlFor="review-website"
@@ -28,7 +105,8 @@ const WebsiteReviewForm = () => {
         <input
           id="review-website"
           name="website"
-          type="url"
+          type="text"
+          inputMode="url"
           required
           autoComplete="url"
           placeholder="https://"
@@ -95,11 +173,21 @@ const WebsiteReviewForm = () => {
         />
       </div>
 
+      {error && (
+        <p
+          role="alert"
+          className="-my-[10px] text-[16px] font-bold tracking-[-0.02em] text-black"
+        >
+          {error}
+        </p>
+      )}
+
       <button
         type="submit"
-        className="flex w-full items-center justify-center gap-[10px] rounded-full bg-black py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase"
+        disabled={submitting}
+        className="flex w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-black py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase disabled:cursor-wait disabled:opacity-60"
       >
-        Request the review
+        {submitting ? "Sending…" : "Request the review"}
         <ArrowUpRight size={18} strokeWidth={2.5} />
       </button>
 

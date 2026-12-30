@@ -1,6 +1,7 @@
 "use client";
 
 import { useSpamProtection } from "@/hooks/useSpamProtection";
+import { trackLead } from "@/lib/analytics/track";
 import { spamConfig } from "@/lib/spam/spamConfig";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useId, useState } from "react";
@@ -63,6 +64,7 @@ const GrowthCheckForm = () => {
         return;
       }
 
+      trackLead("growth_check");
       form.reset();
       setSent(true);
     } catch {

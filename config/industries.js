@@ -76,13 +76,7 @@ export const industryDetails = [
         height: 737,
         alt: "3D magnifying glass over a candidate icon",
       },
-      // Placeholder: Meta ads copy carried over in the Figma design.
-      card: {
-        before: "Meta ads from ",
-        highlight: "£500",
-        after: " a month + ad spend.",
-        note: "Creative and copy included.",
-      },
+      card: defaultHeroCard,
     },
     features: [
       {

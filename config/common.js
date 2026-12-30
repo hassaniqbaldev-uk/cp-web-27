@@ -2381,24 +2381,24 @@ export const croHeroCards = [
   {
     id: "conversions",
     icon: HiChartBar,
-    title: "Higher\nConversions",
-    value: "+46%",
+    title: "Revenue in\nweek one",
+    value: "+16%",
     valueClassName: "text-dark-pink",
     className: "top-[-16px] left-0 max-sm:top-[-4%] max-sm:left-[-8px]",
   },
   {
     id: "sales",
     icon: HiShoppingCart,
-    title: "More sales\nand traffic",
-    value: "+32%",
+    title: "Orders with\nan add-on",
+    value: "8.3%",
     valueClassName: "text-orange",
     className: "top-[303px] left-[39px] max-sm:top-[64%] max-sm:left-[2%]",
   },
   {
     id: "drop-off",
     icon: HiUsers,
-    title: "Lower\nDrop off",
-    value: "−28%",
+    title: "Lighter\nhomepage",
+    value: "−92%",
     valueClassName: "text-blue",
     className:
       "top-[270px] left-[413px] max-sm:top-[52%] max-sm:right-[-8px] max-sm:left-auto",
@@ -2782,26 +2782,27 @@ export const ecommerceIncluded = [
 ];
 
 export const ecommerceFeaturedWork = {
-  image: "/images/home/casa-work-img.jpg",
-  imageAlt: "The Casa Botanica Panama homepage on a laptop",
-  tags: ["Featured", "Web", "WordPress", "Migration"],
-  title: "Casa Botanica Panama",
+  image: "/images/home/ivy-work-img.jpg",
+  imageAlt: "The Ivy & Duke homepage on a laptop",
+  tags: ["Featured", "Ecommerce", "WooCommerce", "CRO"],
+  title: "Ivy & Duke",
   description:
-    "A luxury villa brand moved off Squarespace and rebuilt around the stay, the photography and one clear route to book.",
+    "A family-run maker of handmade dog beds. 49 fixes across the buy box, checkout and speed lifted revenue 16% in the first full week.",
   facts: [
-    { label: "Role", value: "Design, build, migration" },
-    { label: "Platform", value: "WordPress" },
+    { label: "Role", value: "Store audit, CRO, build" },
+    { label: "Platform", value: "WooCommerce" },
   ],
-  cta: { label: "View case study", href: "/work/casa-botanica" },
+  cta: { label: "View case study", href: "/work/ivy-duke" },
 };
 
 export const ecommerceWork = [
   {
-    id: "ndifo",
-    image: "/images/services/ndifo-custom-app-casestudy.png",
-    imageAlt: "The Ndifo Safari website on a laptop",
-    title: "Ndifo Safari",
-    subtitle: "Luxury safari website, redesigned for direct enquiries.",
+    id: "trend-furnishings",
+    image: "/images/services/trend-furnishing-custom-app-casestudy.png",
+    imageAlt: "The Trend Furnishings website on a laptop",
+    title: "Trend Furnishings",
+    subtitle:
+      "Made-to-measure curtains, priced live as customers enter their sizes.",
     cta: { label: "Visit live site", href: "/work" },
   },
   {
@@ -7472,10 +7473,10 @@ export const workListingProjects = [
   },
   {
     id: "trend-furnishing",
-    client: "Trend Furnishing",
+    client: "Trend Furnishings",
     title: "Curtain shop with made-to-measure pricing",
     image: "/images/work/trend-furnishing-work-card.jpg",
-    imageAlt: "The Trend Furnishing website on a laptop",
+    imageAlt: "The Trend Furnishings website on a laptop",
     // No case study page yet, so the card isn't a link.
     href: null,
     category: "ecommerce",
@@ -7516,18 +7517,6 @@ export const workListingProjects = [
     category: "website-design",
     industry: "Ecommerce & Retail",
     service: "Custom App",
-  },
-  {
-    id: "ivy-duke-bbq",
-    client: "Ivy & Duke",
-    title: "Complete Website Redesign for BBQ Rubs and Sauces Store",
-    image: "/images/work/ivy-duke-bbq-work-card.jpg",
-    imageAlt: "The BBQ rubs and sauces website on a desktop screen",
-    // No case study page yet, so the card isn't a link.
-    href: null,
-    category: "ecommerce",
-    industry: "Ecommerce & Retail",
-    service: "WooCommerce",
   },
 ];
 

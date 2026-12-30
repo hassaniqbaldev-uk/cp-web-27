@@ -121,11 +121,7 @@ const WebflowHero = () => {
 
               <div className="gradient-border absolute top-[-22px] left-[81px] z-10 flex h-[121px] w-[128px] flex-col rounded-[15px] bg-white/15 px-[14px] py-[12px] backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[-4.5%] max-sm:left-[8%] max-sm:origin-top-left max-sm:scale-[0.7]">
                 <span className="text-[13px] leading-[20px] tracking-[-0.02em] whitespace-nowrap text-white">
-                  Business growth
-                </span>
-
-                <span className="text-blue text-[16px] leading-[20px] font-bold tracking-[-0.05em]">
-                  +42%
+                  Site traffic
                 </span>
 
                 <svg

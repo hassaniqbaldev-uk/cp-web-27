@@ -135,7 +135,7 @@ export const blogPlaceholderPosts = [
       "How we built live prices for curtains that change with every size and fabric.",
     publishedAt: "2026-10-20",
     image: "/images/work/trend-furnishing-work-card.jpg",
-    imageAlt: "The Trend Furnishing website on a laptop",
+    imageAlt: "The Trend Furnishings website on a laptop",
     category: "Ecommerce",
     author: "CreativePixels",
     readTime: 6,

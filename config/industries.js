@@ -606,7 +606,7 @@ export const industryDetails = [
       ],
     },
     proof: {
-      label: "Trend Furnishing",
+      label: "Trend Furnishings",
       title: "Curtain shop with made-to-measure pricing",
       image: {
         src: "/images/services/trend-furnishing-custom-app-casestudy.png",

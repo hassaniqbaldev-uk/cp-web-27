@@ -49,7 +49,7 @@ const EcommerceNeeds = () => {
             className="text-center"
             title={
               <>
-                A new store, a rebuild <br className="sm:max-xl:hidden" />
+                A rebuild <br className="sm:max-xl:hidden" />
                 <span className="text-black/50">
                   or a move to a new platform
                 </span>

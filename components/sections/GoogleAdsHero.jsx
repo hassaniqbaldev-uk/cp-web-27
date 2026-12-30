@@ -137,11 +137,11 @@ const GoogleAdsHero = () => {
 
               <div className="gradient-border absolute top-[322px] left-[470px] z-10 flex h-[150px] w-[159px] flex-col rounded-[15px] bg-white/15 px-[17px] py-[16px] backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[62%] max-sm:right-[-8px] max-sm:left-auto max-sm:origin-top-right max-sm:scale-[0.62]">
                 <span className="text-[16px] leading-[24px] tracking-[-0.02em] whitespace-nowrap text-white">
-                  Business growth
+                  Sunbox enquiries
                 </span>
 
                 <span className="text-blue text-[20px] leading-[25px] font-bold tracking-[-0.05em]">
-                  +42%
+                  142 in 30 days
                 </span>
 
                 <svg

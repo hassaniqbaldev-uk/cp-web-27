@@ -7332,7 +7332,7 @@ export const workListingProjects = [
     imageAlt: "The Tycoon Enterprise website on a laptop",
     href: "/work/tycoon",
     category: "website-design",
-    industry: "Education",
+    industry: "Charities & Non-profits",
     service: "WordPress",
   },
   {
@@ -7492,7 +7492,7 @@ export const workListingProjects = [
     // No case study page yet, so the card isn't a link.
     href: null,
     category: "redesign",
-    industry: "Education",
+    industry: "Driving Schools",
     service: "WordPress",
   },
   {

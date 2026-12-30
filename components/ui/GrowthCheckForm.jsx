@@ -101,7 +101,7 @@ const GrowthCheckForm = () => {
         disabled={submitting}
         className="flex h-[53px] w-full cursor-pointer items-center justify-center gap-[10px] rounded-full bg-white text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase disabled:cursor-wait disabled:opacity-60 max-sm:h-[50px] max-sm:text-[14px]"
       >
-        {submitting ? "Sending…" : "Show us the campaign and page"}
+        {submitting ? "Sending…" : "Get my free health check"}
         <ArrowUpRight size={18} strokeWidth={2.5} />
       </button>
 

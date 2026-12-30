@@ -34,7 +34,7 @@ const EcommerceQuiz = () => {
                   href="/contact"
                   className="mt-[40px] rounded-full bg-white px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:mt-[24px] max-sm:px-[20px] max-sm:py-[12px] max-sm:text-[14px]"
                 >
-                  Show us the campaign and page
+                  Talk through your store
                 </Button>
               </div>
             </div>

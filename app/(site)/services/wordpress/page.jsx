@@ -59,7 +59,7 @@ const Wordpress = () => {
         }
         subtitle="Focused WordPress sites from £1,500. Custom builds from £3,500. Staged payments and a 3-month guarantee."
         plans={wordpressPricingPlans}
-        note="Agency-built online stores typically cost £5,000 to £15,000. Ours start from £3,500."
+        note="Agency websites typically cost £3,000 to £12,000. Ours start from £1,500."
       />
 
       <Faqs

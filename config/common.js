@@ -1702,7 +1702,7 @@ export const seoMonthly = [
     icon: "/images/common/stat-icons/search.svg",
     title: "Tech audit with priorities",
     description:
-      "What people search, how much, and which searches actually turn into enquiries or sales.",
+      "Technical problems found and ranked by impact, so the biggest fixes come first.",
   },
   {
     id: "performance",
@@ -1896,7 +1896,7 @@ export const aiNeeds = [
     icon: "/images/common/stat-icons/globe.svg",
     title: "Connected systems fit when:",
     description:
-      "Your team repeats the same steps across tools daily: copying, chasing, re‑typing.",
+      "Your CRM, store, accounts and inbox don’t talk to each other, so the same data is entered more than once.",
     cta: { label: "Connect my systems", href: "/contact" },
   },
 ];
@@ -2073,7 +2073,7 @@ export const aiPricingPlans = [
     name: "First workflow",
     prefix: "From",
     price: "£1,500",
-    suffix: "/ Month",
+    suffix: "one-off",
     timeline: "2 to 4 weeks",
     youGet:
       "One process mapped and automated across your tools, tested and documented",
@@ -2086,7 +2086,7 @@ export const aiPricingPlans = [
     name: "AI agent or document automation",
     prefix: "From",
     price: "£3,000",
-    suffix: "/ Month",
+    suffix: "one-off",
     timeline: "4 to 6 weeks",
     youGet:
       "An agent or RAG system built on your documents, with human review built in",
@@ -2465,7 +2465,7 @@ export const croFixes = [
     iconClassName: "text-orange",
     title: "Messaging\nand hierarchy",
     description:
-      "More refined propositions, a clearer and more structured page flow, and stronger, more compelling calls.",
+      "More refined propositions, a clearer and more structured page flow, and stronger, more compelling calls to action.",
     className: "bg-[#FCEFDE]",
   },
   {
@@ -2492,7 +2492,7 @@ export const croFixes = [
     iconClassName: "text-[#2FAE6A]",
     title: "Landing\npages",
     description:
-      "Better the page saying what the ad promised between ads/search & the destination experience.",
+      "Pages that say what the ad or search promised, so visitors know they’re in the right place.",
     className: "bg-[#E1F3E8]",
   },
 ];
@@ -3740,7 +3740,7 @@ export const metaAdsProcess = [
   },
   {
     id: "creative",
-    title: "Creative that names problem:",
+    title: "Creative that names the problem:",
     description:
       "We open with the problem your customer has, before we mention what you sell. Static and video ads that feel familiar to them, with founder-led video where it builds trust.",
   },
@@ -3816,7 +3816,10 @@ export const metaAdsResults = [
   },
 ];
 
-export const metaAdsPricingDetails = shopifyPricingDetails;
+// Monthly management has no build timeline, so that row is left out.
+export const metaAdsPricingDetails = shopifyPricingDetails.filter(
+  ({ key }) => key !== "timeline",
+);
 
 export const metaAdsPricingPlans = [
   {
@@ -3825,7 +3828,6 @@ export const metaAdsPricingPlans = [
     prefix: "From",
     price: "£500",
     suffix: "a month",
-    timeline: "3 to 4 weeks.",
     bestFor: "Local services with one offer.",
     includes:
       "One campaign · Ad copy and static creative · Pixel and conversion tracking · Monthly report.",
@@ -3838,7 +3840,6 @@ export const metaAdsPricingPlans = [
     prefix: "From",
     price: "£750",
     suffix: "a month",
-    timeline: "6 to 8 weeks.",
     bestFor: "Online stores and growing businesses.",
     includes:
       "Everything in Starter · Short video direction · Remarketing · Creative tested weekly · Monthly call.",
@@ -3852,7 +3853,6 @@ export const metaAdsPricingPlans = [
     prefix: "From",
     price: "£1,000",
     suffix: "a month",
-    timeline: "8 to 12 weeks.",
     bestFor: "Several offers, products or locations.",
     includes:
       "Everything in Growth · Several campaigns · Landing page testing · Fortnightly check-ins.",
@@ -3871,7 +3871,7 @@ export const printEventsHeroStats = [
     width: 60,
     height: 60,
     iconClassName: "size-[45px] max-sm:size-[36px]",
-    value: "Two round",
+    value: "Two rounds",
     description: "Two Revision Rounds Included",
   },
   {
@@ -4389,14 +4389,14 @@ export const paidMediaWaste = [
     icons: ["google", "searchConsole"],
     title: "Google Search",
     description:
-      "High-intent queries, exact the page saying what the ad promised, landing pages built for the ad group.",
+      "High-intent queries, with a landing page per ad group that says exactly what the ad promised.",
   },
   {
     id: "social",
     icons: ["meta", "instagram"],
     title: "Meta and Instagram",
     description:
-      "Recognition-led creative and a specific, low-problems offer such as a website review.",
+      "Recognition-led creative and a specific, low-effort offer such as a website review.",
   },
   {
     id: "linkedin",
@@ -4521,11 +4521,6 @@ export const paidMediaPages = [
 
 export const paidMediaPricingDetails = [
   {
-    key: "timeline",
-    label: "Timeline",
-    icon: "/images/services/timeline-icon-pricing.svg",
-  },
-  {
     key: "bestFor",
     label: "Best for",
     icon: "/images/services/you-get-icon-pricing.svg",
@@ -4544,7 +4539,6 @@ export const paidMediaPricingPlans = [
     prefix: "From",
     price: "£500",
     suffix: "a month",
-    timeline: "3 to 6 weeks",
     bestFor: "People already searching",
     includes:
       "Search campaign · Keywords and negatives · Conversion tracking · Monthly report",
@@ -4557,7 +4551,6 @@ export const paidMediaPricingPlans = [
     prefix: "From",
     price: "£500",
     suffix: "a month",
-    timeline: "6 to 8 weeks",
     bestFor: "People not searching yet",
     includes:
       "Ad copy and static creative · Pixel and conversion tracking · Monthly report",
@@ -4571,7 +4564,6 @@ export const paidMediaPricingPlans = [
     prefix: "From",
     price: "£900",
     suffix: "a month",
-    timeline: "8 to 12 weeks",
     bestFor: "Catching and creating demand, with remarketing on both",
     includes:
       "Everything in both · One combined monthly report · Budget moved between channels based on results",
@@ -4916,7 +4908,7 @@ export const brandingPricingPlans = [
     timeline: "6 to 10 weeks.",
     youGet:
       "Everything in Full, plus website updates, social templates, documents and decks.",
-    bestFor: "Software already in use and growing.",
+    bestFor: "A new brand that needs to be rolled out everywhere.",
     ctaLabel: "Plan a full rollout",
     ctaHref: "/contact",
   },

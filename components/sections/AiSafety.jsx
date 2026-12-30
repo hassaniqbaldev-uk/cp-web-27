@@ -109,7 +109,7 @@ const AiSafety = () => {
     <div key="human" className={cardClassName}>
       <div>
         <h3 className="text-[35px] leading-[40px] font-bold tracking-[-0.06em] text-black max-sm:text-[24px] max-sm:leading-[28px]">
-          A human stays in loop
+          A human stays in the loop
         </h3>
 
         <p className="text-text-body mt-[25px] text-[18px] leading-[28px] tracking-[-0.02em] max-sm:mt-[12px] max-sm:text-[16px] max-sm:leading-[24px]">

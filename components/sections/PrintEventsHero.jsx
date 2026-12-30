@@ -85,10 +85,10 @@ const PrintEventsHero = () => {
               </div>
 
               <Link
-                href="/contact"
+                href="#print-events-work"
                 className="group mt-[30px] inline-flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[20px] max-sm:text-[16px]"
               >
-                Get a free ads review
+                See print we’ve designed
                 <ArrowUpRight
                   size={18}
                   strokeWidth={2.5}

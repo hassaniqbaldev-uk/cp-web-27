@@ -75,7 +75,7 @@ const WoocommerceFit = () => {
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <SectionHeading
             className="text-center"
-            title="WooCommerce, or shopify"
+            title="WooCommerce, or Shopify"
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[30px] max-sm:leading-[32px]"
           />
 

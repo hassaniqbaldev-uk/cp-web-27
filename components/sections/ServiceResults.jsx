@@ -61,31 +61,34 @@ const ServiceResults = ({
             {description}
           </p>
 
-          <ul className="mt-[40px] flex max-xl:grid max-xl:grid-cols-3 max-sm:mt-[24px]">
-            {stats.map(({ id: statId, icon, value, label }) => (
-              <li
-                key={statId}
-                className="flex flex-col items-start border-l border-black/20 px-[41px] first:border-l-0 first:pl-0 last:pr-0 max-xl:px-[16px] max-sm:px-[12px]"
-              >
-                <span
-                  className={`flex size-[56px] items-center justify-center rounded-full max-sm:size-[44px] ${iconClassName}`}
+          {/* The stats only show once every figure has been filled in. */}
+          {stats.every(({ value }) => value) && (
+            <ul className="mt-[40px] flex max-xl:grid max-xl:grid-cols-3 max-sm:mt-[24px]">
+              {stats.map(({ id: statId, icon, value, label }) => (
+                <li
+                  key={statId}
+                  className="flex flex-col items-start border-l border-black/20 px-[41px] first:border-l-0 first:pl-0 last:pr-0 max-xl:px-[16px] max-sm:px-[12px]"
                 >
-                  <ColorIcon
-                    src={icon}
-                    className="size-[30px] max-sm:size-[24px]"
-                  />
-                </span>
+                  <span
+                    className={`flex size-[56px] items-center justify-center rounded-full max-sm:size-[44px] ${iconClassName}`}
+                  >
+                    <ColorIcon
+                      src={icon}
+                      className="size-[30px] max-sm:size-[24px]"
+                    />
+                  </span>
 
-                <span className="mt-[8px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-xl:text-[28px] max-xl:leading-[34px] max-sm:text-[24px] max-sm:leading-[30px]">
-                  {value}
-                </span>
+                  <span className="mt-[8px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] whitespace-nowrap text-black max-xl:text-[28px] max-xl:leading-[34px] max-sm:text-[24px] max-sm:leading-[30px]">
+                    {value}
+                  </span>
 
-                <span className="text-text-body text-[18px] leading-[26px] tracking-[-0.02em] max-sm:text-[14px] max-sm:leading-[20px]">
-                  {label}
-                </span>
-              </li>
-            ))}
-          </ul>
+                  <span className="text-text-body text-[18px] leading-[26px] tracking-[-0.02em] max-sm:text-[14px] max-sm:leading-[20px]">
+                    {label}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </div>
     ),

@@ -2267,11 +2267,13 @@ export const growthTimeline = [
     text: "Conversion changes on the key pages.",
   },
   {
+    // Hidden until the real content is added; remove draft to show it.
+    draft: true,
     id: "month-12",
     label: "Month 12",
     text: "Result, e.g. “Enquiries up X% on the same traffic.”",
   },
-];
+].filter(({ draft }) => !draft);
 
 export const growthPricingDetails = [
   {
@@ -2842,7 +2844,8 @@ export const ecommercePricingPlans = [
     price: "£3,500",
     timeline: "4 to 6 weeks.",
     youGet:
-      "Shopify or WooCommerce, up to [X] products, payments, shipping, core emails, training.",
+      // Add the product limit here (it was "up to [X] products").
+      "Shopify or WooCommerce, payments, shipping, core emails, training.",
     bestFor: "New brands and small catalogues.",
     ctaLabel: "Plan my store",
     ctaHref: "/contact",
@@ -3342,6 +3345,8 @@ export const shopifyProjects = [
     href: "/work",
   },
   {
+    // Hidden until the real content is added; remove draft to show it.
+    draft: true,
     id: "project-3",
     image: "/images/services/project-3-shopify-projects.png",
     imageWidth: 1120,
@@ -3364,6 +3369,8 @@ export const shopifyProjects = [
     href: "/work",
   },
   {
+    // Hidden until the real content is added; remove draft to show it.
+    draft: true,
     id: "project-4",
     image: "/images/services/project-4-shopify-projects.png",
     imageWidth: 1120,
@@ -3385,7 +3392,7 @@ export const shopifyProjects = [
     ctaLabel: "See all our ecommerce work",
     href: "/work",
   },
-];
+].filter(({ draft }) => !draft);
 
 export const shopifyPricingDetails = [
   {
@@ -3785,17 +3792,18 @@ export const metaAdsResults = [
     imageAlt: "Drive UK Services website on a laptop",
     title: "Drive UK",
     description: "Drive UK Meta Ads results, with leads tracked end to end.",
+    // Add the conversion and enquiry figures; the stats stay hidden until then.
     stats: [
       {
         id: "conversion",
         icon: "/images/common/stat-icons/chart-up.svg",
-        value: "00",
+        value: "",
         label: "Conversion",
       },
       {
         id: "enquiries",
         icon: "/images/common/stat-icons/person.svg",
-        value: "00",
+        value: "",
         label: "Enquiries",
       },
       {
@@ -4048,7 +4056,6 @@ export const printEventsPricing = [
     id: "business-cards",
     piece: "Business cards",
     price: "£150",
-    suffix: "[proposed]",
     notes: "Front and back, print-ready.",
   },
   {
@@ -4061,14 +4068,12 @@ export const printEventsPricing = [
     id: "brochure",
     piece: "Brochure or catalogue",
     price: "£500",
-    suffix: "[proposed]",
     notes: "Up to 8 pages; longer quoted by page count.",
   },
   {
     id: "exhibition",
     piece: "Exhibition set",
     price: "£1,000",
-    suffix: "[proposed]",
     notes:
       "Backdrop, roller banner and one piece of literature. Typically 1 to 2 weeks.",
   },
@@ -4720,6 +4725,8 @@ export const brandingCaseStudies = [
     href: "/work",
   },
   {
+    // Hidden until the real content is added; remove draft to show it.
+    draft: true,
     id: "project-4",
     image: "/images/services/project-4-branding-case-study.png",
     imageWidth: 1121,
@@ -4732,7 +4739,7 @@ export const brandingCaseStudies = [
     ctaLabel: "See the full project",
     href: "/work",
   },
-];
+].filter(({ draft }) => !draft);
 
 export const brandingIdentityItems = [
   {

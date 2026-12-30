@@ -28,9 +28,10 @@ const tiles = [
   {
     id: "john",
     image: "/images/services/john-avatar-print-events-brand.png",
-    alt: "John Smith",
+    alt: "",
     imageClassName: "size-full rounded-full object-cover",
-    name: "John Smith",
+    // Add the team member's name here; the label stays hidden until then.
+    name: "",
     nameClassName: "bg-blue mt-[59px] ml-[111px] rounded-full rounded-tl-none ",
   },
 ];

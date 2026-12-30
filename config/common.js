@@ -7321,7 +7321,10 @@ export const workReview = {
 // Work listing (new design). Category, industry and service values are placeholders to adjust.
 export const workListingFilters = [
   { id: "all", label: "All projects" },
-  { id: "website-design", label: "Website design" },
+  { id: "website-design", label: "Website design & build" },
+  { id: "redesign", label: "Redesign & rebrand" },
+  { id: "ecommerce", label: "Ecommerce" },
+  { id: "cro", label: "CRO" },
   { id: "mobile-app", label: "Mobile App" },
   { id: "packaging", label: "Packaging" },
   { id: "branding", label: "Branding" },
@@ -7337,7 +7340,7 @@ export const workListingProjects = [
     href: "/work/tycoon",
     category: "website-design",
     industry: "Education",
-    service: "Website Redesign",
+    service: "WordPress",
   },
   {
     id: "planet-gloop",
@@ -7347,8 +7350,8 @@ export const workListingProjects = [
     imageAlt: "The Planet Gloop website on a laptop",
     href: "/work/planet-gloop",
     category: "website-design",
-    industry: "Hospitality",
-    service: "Custom Development",
+    industry: "Travel & Hospitality",
+    service: "WordPress",
   },
   {
     id: "smokey-carter",
@@ -7357,9 +7360,9 @@ export const workListingProjects = [
     image: "/images/work/smokey-carter-work-card.jpg",
     imageAlt: "The Smokey Carter website on a desktop monitor",
     href: "/work/smokey-carter",
-    category: "website-design",
-    industry: "Food & Drink",
-    service: "Ecommerce",
+    category: "ecommerce",
+    industry: "Ecommerce & Retail",
+    service: "WooCommerce",
   },
   {
     id: "amnis",
@@ -7370,7 +7373,7 @@ export const workListingProjects = [
     href: "/work/amnis",
     category: "website-design",
     industry: "Recruitment & Staffing",
-    service: "Custom Development",
+    service: "WordPress",
   },
   {
     id: "3d-cad-visuals",
@@ -7380,8 +7383,8 @@ export const workListingProjects = [
     imageAlt: "The 3D CAD Visuals website on desktop pages",
     href: "/work/3d-cad-visuals",
     category: "website-design",
-    industry: "Architectural CGI",
-    service: "Custom Development",
+    industry: "Tech & B2B",
+    service: "WordPress",
   },
   {
     id: "class-to-5k",
@@ -7392,7 +7395,7 @@ export const workListingProjects = [
     href: "/work/class-to-5k",
     category: "website-design",
     industry: "Education",
-    service: "Custom Development",
+    service: "WordPress",
   },
   {
     id: "casa-botanica",
@@ -7402,8 +7405,8 @@ export const workListingProjects = [
     imageAlt: "The Casa Botanica Panama website on a laptop",
     href: "/work/casa-botanica",
     category: "website-design",
-    industry: "Hospitality",
-    service: "Custom Development",
+    industry: "Travel & Hospitality",
+    service: "WordPress",
   },
   {
     id: "teleqo-tech",
@@ -7412,9 +7415,9 @@ export const workListingProjects = [
     image: "/images/work/teleqo-tech-work-card.jpg",
     imageAlt: "The Teleqo Tech website on a laptop",
     href: "/work/teleqo-tech",
-    category: "website-design",
-    industry: "Mobile Mapping",
-    service: "Website Redesign",
+    category: "redesign",
+    industry: "Tech & B2B",
+    service: "WordPress",
   },
   {
     id: "asula",
@@ -7424,9 +7427,9 @@ export const workListingProjects = [
     image: "/images/work/asula-work-card.jpg",
     imageAlt: "The Asula Geospatial website on a laptop",
     href: "/work/asula",
-    category: "website-design",
-    industry: "Mobile Mapping",
-    service: "Website Redesign",
+    category: "redesign",
+    industry: "Tech & B2B",
+    service: "WordPress",
   },
   {
     id: "fultons",
@@ -7436,9 +7439,9 @@ export const workListingProjects = [
     imageAlt: "The Fultons Jewellery website on a laptop",
     // No case study page yet, so the card isn't a link.
     href: null,
-    category: "website-design",
-    industry: "Retail",
-    service: "Website Redesign",
+    category: "ecommerce",
+    industry: "Ecommerce & Retail",
+    service: "WooCommerce",
   },
   {
     id: "sunbox",
@@ -7448,8 +7451,8 @@ export const workListingProjects = [
     imageAlt: "The Sunbox Campervan website on a laptop",
     href: "/work/sunbox",
     category: "website-design",
-    industry: "Automotive",
-    service: "Custom Development",
+    industry: "Trades & Home Services",
+    service: "WordPress",
   },
   {
     id: "ndifo-safari",
@@ -7459,9 +7462,9 @@ export const workListingProjects = [
     imageAlt: "The Ndifo Safari website on a laptop",
     // No case study page yet, so the card isn't a link.
     href: null,
-    category: "website-design",
-    industry: "Travel",
-    service: "Website Redesign",
+    category: "redesign",
+    industry: "Travel & Hospitality",
+    service: "Shopify",
   },
   {
     id: "lola-blake",
@@ -7471,8 +7474,8 @@ export const workListingProjects = [
     imageAlt: "The Lola & Blake website on a laptop",
     // No case study page yet, so the card isn't a link.
     href: null,
-    category: "website-design",
-    industry: "Fashion",
+    category: "cro",
+    industry: "Ecommerce & Retail",
     service: "CRO",
   },
   {
@@ -7483,9 +7486,9 @@ export const workListingProjects = [
     imageAlt: "The Trend Furnishing website on a laptop",
     // No case study page yet, so the card isn't a link.
     href: null,
-    category: "website-design",
-    industry: "Home & Interiors",
-    service: "Ecommerce",
+    category: "ecommerce",
+    industry: "Ecommerce & Retail",
+    service: "WooCommerce",
   },
   {
     id: "drive-uk",
@@ -7495,9 +7498,9 @@ export const workListingProjects = [
     imageAlt: "The Drive UK website on a laptop",
     // No case study page yet, so the card isn't a link.
     href: null,
-    category: "website-design",
+    category: "redesign",
     industry: "Education",
-    service: "Website Redesign",
+    service: "WordPress",
   },
   {
     id: "ivy-duke-dog-beds",
@@ -7506,9 +7509,9 @@ export const workListingProjects = [
     image: "/images/work/ivy-duke-dog-beds-work-card.jpg",
     imageAlt: "The Ivy & Duke dog bed website on a laptop",
     href: "/work/ivy-duke",
-    category: "website-design",
-    industry: "Pets",
-    service: "CRO",
+    category: "ecommerce",
+    industry: "Ecommerce & Retail",
+    service: "WooCommerce",
   },
   {
     id: "biome4pets",
@@ -7519,8 +7522,8 @@ export const workListingProjects = [
     // No case study page yet, so the card isn't a link.
     href: null,
     category: "website-design",
-    industry: "Pets",
-    service: "Custom Development",
+    industry: "Ecommerce & Retail",
+    service: "Custom App",
   },
   {
     id: "ivy-duke-bbq",
@@ -7530,9 +7533,9 @@ export const workListingProjects = [
     imageAlt: "The BBQ rubs and sauces website on a desktop screen",
     // No case study page yet, so the card isn't a link.
     href: null,
-    category: "website-design",
-    industry: "Food & Drink",
-    service: "Ecommerce",
+    category: "ecommerce",
+    industry: "Ecommerce & Retail",
+    service: "WooCommerce",
   },
 ];
 

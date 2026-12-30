@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useId, useState } from "react";
+import FormSelect from "./FormSelect";
 import FormThankYou from "./FormThankYou";
 import HoneypotField from "./HoneypotField";
 
@@ -113,28 +114,12 @@ const ContactForm = ({ showAssurances = false }) => {
           What do you need help with?
         </label>
 
-        <select
+        <FormSelect
           id={fieldId("topic")}
           name="topic"
           required
-          defaultValue=""
-          className="invalid:text-text-body/60 w-full cursor-pointer appearance-none rounded-[10px] border border-black/15 bg-white py-[18px] pr-[60px] pl-[20px] text-[18px] tracking-[-0.02em] text-black focus:border-black focus:outline-none"
-        >
-          <option value="" disabled>
-            Web &amp; Ecommerce / Brand &amp; Experience ...
-          </option>
-
-          {contactTopics.map(({ id, label, value }) => (
-            <option key={id} value={value} className="text-black">
-              {label}
-            </option>
-          ))}
-        </select>
-
-        <ChevronDown
-          size={20}
-          strokeWidth={2}
-          className="pointer-events-none absolute top-1/2 right-[20px] -translate-y-1/2 text-black"
+          placeholder="Web & Ecommerce / Brand & Experience ..."
+          options={contactTopics}
         />
       </div>
 

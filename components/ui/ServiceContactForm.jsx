@@ -8,6 +8,7 @@ import { ArrowUpRight, ChevronDown, Plus } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useId, useState } from "react";
 import { fieldClassName, labelClassName } from "./formFieldClasses";
+import FormSelect from "./FormSelect";
 import FormThankYou from "./FormThankYou";
 import HoneypotField from "./HoneypotField";
 
@@ -148,25 +149,14 @@ const ServiceContactForm = ({
             Select services
           </label>
 
-          <select
+          <FormSelect
             id={fieldId("service")}
             name="service"
-            defaultValue=""
-            className={`has-[option[value='']:checked]:text-text-body/60 cursor-pointer appearance-none pr-[50px] ${fieldClassName}`}
-          >
-            <option value="">What do you need?</option>
-
-            {services.map((service) => (
-              <option key={service} value={service} className="text-black">
-                {service}
-              </option>
-            ))}
-          </select>
-
-          <ChevronDown
-            size={20}
-            strokeWidth={2}
-            className="pointer-events-none absolute top-1/2 right-[20px] -translate-y-1/2 text-black"
+            placeholder="What do you need?"
+            options={services.map((service) => ({
+              value: service,
+              label: service,
+            }))}
           />
         </div>
       ) : (

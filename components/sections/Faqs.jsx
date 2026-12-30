@@ -26,10 +26,16 @@ const Faqs = ({
   id = "faqs",
   className = "py-[120px] max-sm:py-[80px]",
 }) => {
+  // Questions without an answer yet are left out, and the section hides if
+  // none are left.
+  const shown = items.filter(({ answer }) => answer);
+
+  if (shown.length === 0) return null;
+
   return (
     <>
       <Section id={id} className={className}>
-        <JsonLd data={faqPageSchema(items)} />
+        <JsonLd data={faqPageSchema(shown)} />
 
         <Container className="max-xl:px-[40px] max-sm:px-[20px]">
           <div className="flex items-start justify-between gap-[45px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:gap-[30px]">
@@ -98,7 +104,7 @@ const Faqs = ({
 
             <div className="w-[585px] max-xl:w-full">
               <Accordion className="gap-[10px]">
-                {items.map(({ id: faqId, question, answer }) => (
+                {shown.map(({ id: faqId, question, answer }) => (
                   <AccordionItem
                     key={faqId}
                     value={faqId}

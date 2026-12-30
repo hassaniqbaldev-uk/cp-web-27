@@ -250,38 +250,38 @@ export const industryDetails = [
       {
         id: "timeline",
         question: "How long does a recruitment website take?",
-        // Placeholder: answer to come.
-        answer: "[Answer to come]",
+        // Add the answer here; the question stays hidden until then.
+        answer: "",
       },
       {
         id: "ats-crm",
         question: "Can you connect our ATS or CRM?",
-        // Placeholder: answer to come.
-        answer: "[Answer to come]",
+        // Add the answer here; the question stays hidden until then.
+        answer: "",
       },
       {
         id: "google-jobs",
         question: "Will our jobs show on Google for Jobs?",
-        // Placeholder: answer to come.
-        answer: "[Answer to come]",
+        // Add the answer here; the question stays hidden until then.
+        answer: "",
       },
       {
         id: "no-account",
         question: "Can candidates apply without an account?",
-        // Placeholder: answer to come.
-        answer: "[Answer to come]",
+        // Add the answer here; the question stays hidden until then.
+        answer: "",
       },
       {
         id: "sector-office-pages",
         question: "Can we have pages for each sector and office?",
-        // Placeholder: answer to come.
-        answer: "[Answer to come]",
+        // Add the answer here; the question stays hidden until then.
+        answer: "",
       },
       {
         id: "post-jobs",
         question: "Can our team post jobs themselves?",
-        // Placeholder: answer to come.
-        answer: "[Answer to come]",
+        // Add the answer here; the question stays hidden until then.
+        answer: "",
       },
       supportFaq,
     ],

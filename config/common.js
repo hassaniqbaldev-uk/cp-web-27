@@ -9189,20 +9189,20 @@ export const industriesFaqs = [
   {
     id: "my-industry",
     question: "Have you worked in my industry before?",
-    // Placeholder: answer to come.
-    answer: "[Answer to come]",
+    // Add the answer here; the question stays hidden until then.
+    answer: "",
   },
   {
     id: "sector-work",
     question: "Can I see work from my sector?",
-    // Placeholder: answer to come.
-    answer: "[Answer to come]",
+    // Add the answer here; the question stays hidden until then.
+    answer: "",
   },
   {
     id: "regulated-sectors",
     question: "Do you understand rules in regulated sectors?",
-    // Placeholder: answer to come.
-    answer: "[Answer to come]",
+    // Add the answer here; the question stays hidden until then.
+    answer: "",
   },
   {
     id: "start",
@@ -9225,8 +9225,8 @@ export const industriesFaqs = [
   {
     id: "outside-uk",
     question: "Do you work with businesses outside the UK?",
-    // Placeholder: answer to come.
-    answer: "[Answer to come]",
+    // Add the answer here; the question stays hidden until then.
+    answer: "",
   },
 ];
 

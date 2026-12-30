@@ -7797,7 +7797,7 @@ export const teleqoTechCta = {
   title: "A sharper brand for a",
   titleHighlight: "technical",
   description:
-    "We’ll look at your site and booking setup and show you where you’re losing direct bookings.",
+    "We’ll look at your site and messaging and show you where buyers get lost before they request a quote.",
   ctaLabel: "Book a 15-min call",
   ctaHref: BOOK_CALL_HREF,
   image: "/images/work/teleqo-tech/cta-laptop.png",
@@ -7814,14 +7814,14 @@ export const ivyDukeHero = {
   ctaLabel: "Visit live site",
   // Add the live site URL here.
   ctaHref: "#",
-  client: "Teleqo Tech, US mobile mapping and LiDAR provider",
+  client: "Ivy & Duke, luxury fabric dog bed shop",
   services: [
-    "UI/UX design & branding",
-    "WordPress build",
-    "Outcome-led content",
-    "SEO, CRO & migration",
+    "WooCommerce design & build",
+    "Store audit & CRO",
+    "Product page & checkout",
+    "Speed, SEO & tracking",
   ],
-  platform: "WordPress, Elementor, Figma",
+  platform: "WordPress, WooCommerce",
   // Add the video and poster here when they're ready; a grey placeholder shows until then.
   video: "",
   poster: "",
@@ -7920,7 +7920,7 @@ export const ivyDukeResults = {
   image: "/images/work/ivy-duke/results.png",
   imageAlt: "Ivy & Duke website on a laptop on a green sofa",
   caption:
-    "We still look after Teleqo's SEO and content, with new industry pages planned to win more search traffic.",
+    "Every change was tied to the number it should move, from the product page through to the checkout.",
   ctaLabel: "Book a 15-min call",
   ctaHref: BOOK_CALL_HREF,
 };

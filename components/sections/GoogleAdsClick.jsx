@@ -13,7 +13,7 @@ const GoogleAdsClick = () => {
             <div className="flex flex-col items-start max-xl:items-center max-xl:text-center">
               <SectionHeading
                 title="The landing page decides if the click pays."
-                titleClassName="text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] whitespace-nowrap text-white max-xl:text-balance max-xl:whitespace-normal max-sm:text-[30px] max-sm:leading-[32px]"
+                titleClassName="max-w-[575px] text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] text-balance text-white max-xl:mx-auto max-sm:text-[30px] max-sm:leading-[32px]"
                 subtitle="A well-managed account still loses money if the ad sends people to a homepage built for something else. We write the ad and the landing page as one thing, so the page says what the search asked for. Then we track what happens next: forms, calls, bookings and sales."
                 subtitleClassName="mt-[20px] max-w-[575px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-xl:mx-auto max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
               />

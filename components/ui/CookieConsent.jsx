@@ -5,7 +5,11 @@ import { useEffect, useState } from "react";
 import { Container } from "@/components/ui/Container";
 
 // Same key the consent defaults script in app/layout.jsx reads on page load.
-const CONSENT_KEY = "cp-cookie-consent";
+export const CONSENT_KEY = "cp-cookie-consent";
+
+// Fired on window once the visitor chooses, for things that wait on the
+// banner (the WhatsApp launcher).
+export const CONSENT_EVENT = "cp-cookie-consent-change";
 
 const consentState = (value) => ({
   ad_storage: value,
@@ -29,6 +33,7 @@ export default function CookieConsent() {
     window.gtag?.("consent", "update", consentState(value));
     // GTM trigger for tags that should fire once consent is given.
     window.dataLayer?.push({ event: "cookie_consent_update", consent: value });
+    window.dispatchEvent(new Event(CONSENT_EVENT));
     setOpen(false);
   };
 

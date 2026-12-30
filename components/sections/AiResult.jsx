@@ -4,7 +4,6 @@ import { aiResult } from "@/config/common";
 import { Tabs } from "@base-ui/react/tabs";
 import Image from "next/image";
 import { useState } from "react";
-import { ImQuotesLeft } from "react-icons/im";
 import Button from "../ui/Button";
 import ColorIcon from "../ui/ColorIcon";
 import { Container } from "../ui/Container";
@@ -122,17 +121,9 @@ const AiResult = () => {
 
               <span className="my-[30px] h-px w-full bg-white/50 max-sm:my-[20px]" />
 
-              <figure>
-                <ImQuotesLeft size={18} />
-
-                <blockquote className="mt-[12px] text-[18px] leading-[26px] tracking-[-0.02em] italic max-sm:text-[16px] max-sm:leading-[24px]">
-                  {quote.text}
-                </blockquote>
-
-                <figcaption className="mt-[15px] text-[13px] leading-[18px] tracking-[-0.02em]">
-                  — {quote.author}
-                </figcaption>
-              </figure>
+              <p className="text-[18px] leading-[26px] tracking-[-0.02em] max-sm:text-[16px] max-sm:leading-[24px]">
+                {quote.text}
+              </p>
 
               <div className="mt-auto flex pt-[25px] max-sm:w-full max-sm:pt-[22px]">
                 <Button

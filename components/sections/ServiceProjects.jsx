@@ -174,27 +174,32 @@ const ServiceProjects = ({
                       },
                     )}
 
-                    <span
-                      className={`my-[30px] w-full max-sm:my-[20px] ${points.length > 1 ? "mb-0" : "h-px bg-black/10"}`}
-                    />
+                    {/* The client quote is optional: only real quotes go here. */}
+                    {quote && (
+                      <>
+                        <span
+                          className={`my-[30px] w-full max-sm:my-[20px] ${points.length > 1 ? "mb-0" : "h-px bg-black/10"}`}
+                        />
 
-                    <figure className="bg-grey/40 flex w-full items-start gap-[20px] rounded-[15px] p-[25px] max-sm:gap-[12px] max-sm:p-[16px]">
-                      <ImQuotesLeft
-                        size={22}
-                        className="mt-[4px] shrink-0"
-                        style={{ color: accent }}
-                      />
+                        <figure className="bg-grey/40 flex w-full items-start gap-[20px] rounded-[15px] p-[25px] max-sm:gap-[12px] max-sm:p-[16px]">
+                          <ImQuotesLeft
+                            size={22}
+                            className="mt-[4px] shrink-0"
+                            style={{ color: accent }}
+                          />
 
-                      <div>
-                        <figcaption className="text-[25px] leading-[30px] font-bold tracking-[-0.05em] text-black max-sm:text-[20px] max-sm:leading-[25px]">
-                          {quote.name}
-                        </figcaption>
+                          <div>
+                            <figcaption className="text-[25px] leading-[30px] font-bold tracking-[-0.05em] text-black max-sm:text-[20px] max-sm:leading-[25px]">
+                              {quote.name}
+                            </figcaption>
 
-                        <blockquote className="text-text-body mt-[5px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:text-[15px] max-sm:leading-[22px]">
-                          {quote.text}
-                        </blockquote>
-                      </div>
-                    </figure>
+                            <blockquote className="text-text-body mt-[5px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:text-[15px] max-sm:leading-[22px]">
+                              {quote.text}
+                            </blockquote>
+                          </div>
+                        </figure>
+                      </>
+                    )}
 
                     <div className="flex max-sm:w-full">
                       <Button

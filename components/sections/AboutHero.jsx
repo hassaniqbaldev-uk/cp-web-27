@@ -3,10 +3,10 @@
 import { aboutStats } from "@/config/common";
 import CountUp from "../ui/CountUp";
 import DragMarquee from "../ui/DragMarquee";
-import { ArrowUpRight } from "lucide-react";
+// import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Button from "../ui/Button";
-import ScrollLink from "../ui/ScrollLink";
+// import ScrollLink from "../ui/ScrollLink";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -67,6 +67,7 @@ const AboutHero = () => {
                 </Button>
               </div>
 
+              {/* Hidden with the team section (see about/page.jsx).
               <ScrollLink
                 href="#team"
                 offset={-120}
@@ -79,6 +80,7 @@ const AboutHero = () => {
                   className="shrink-0 transition-[rotate] duration-300 ease-out group-hover:rotate-45"
                 />
               </ScrollLink>
+              */}
             </div>
 
             <div className="w-[305px] rounded-[20px] bg-white px-[30px] pt-[30px] pb-[40px] max-xl:w-full max-xl:text-center max-sm:p-[35px]">

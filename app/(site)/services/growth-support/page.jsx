@@ -66,14 +66,14 @@ const GrowthSupport = () => {
             title={
               <span className="block w-fit bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.07em] whitespace-nowrap text-transparent max-xl:mx-auto">
                 <span className="text-white">
-                  Describe <br className="sm:max-xl:hidden" />
-                  the
+                  Tell us <br className="sm:max-xl:hidden" />
+                  about
                 </span>{" "}
-                manual <br />
-                process today.
+                <br className="max-xl:hidden" />
+                your site.
               </span>
             }
-            subtitle="Awkward bits included. We’ll tell you what can be automated, what shouldn’t be, and what a first workflow would cost."
+            subtitle="What it runs on, what’s not working and what you’d like to change. We’ll suggest the right plan and tell you honestly if you don’t need one."
             quote="Our site hasn’t been updated since launch and the developer has gone."
             submitLabel="Send my site details"
             services={growthFormServices}

@@ -1321,7 +1321,10 @@ export const webDesignPlatforms = [
     description:
       "Flexible and widely used, great for content-led sites and teams who edit often. We build with Elementor where your team wants to drag and drop.",
     bestFor: ["Marketing sites.", "Blogs and resources.", "WooCommerce."],
-    cta: { label: "Is WordPress right for us?", href: "/services/wordpress" },
+    cta: {
+      label: "When WordPress is the right choice",
+      href: "/services/wordpress",
+    },
   },
   {
     id: "shopify",
@@ -1994,7 +1997,6 @@ export const aiResult = {
   },
   quote: {
     text: "The repetitive part runs in the background. A person still checks every report before it goes out.",
-    author: "Alex Carter, Operations Lead, VitaLab",
   },
   cta: { label: "Show us your manual process", href: "/contact" },
 };
@@ -2797,7 +2799,7 @@ export const ecommerceWork = [
     image: "/images/services/ndifo-custom-app-casestudy.png",
     imageAlt: "The Ndifo Safari website on a laptop",
     title: "Ndifo Safari",
-    subtitle: "Luxury safari website redesigned.",
+    subtitle: "Luxury safari website, redesigned for direct enquiries.",
     cta: { label: "Visit live site", href: "/work" },
   },
   {
@@ -2805,7 +2807,23 @@ export const ecommerceWork = [
     image: "/images/services/fultons-custom-app-casestudy.png",
     imageAlt: "The Fultons Jewellery website on a laptop",
     title: "Fultons Jewellery",
-    subtitle: "Luxury safari website redesigned.",
+    subtitle: "WooCommerce shop for a jeweller in Keswick.",
+    cta: { label: "Visit live site", href: "/work" },
+  },
+  {
+    id: "smokey-carter",
+    image: "/images/services/smokey-carter-custom-app-casestudy.png",
+    imageAlt: "The Smokey Carter website on a laptop",
+    title: "The Smokey Carter",
+    subtitle: "Award-winning BBQ rubs and sauces, made easy to shop.",
+    cta: { label: "Visit live site", href: "/work" },
+  },
+  {
+    id: "lola-blake",
+    image: "/images/services/lola-blake-custom-app-casestudy.png",
+    imageAlt: "The Lola + Blake website on a laptop",
+    title: "Lola + Blake",
+    subtitle: "Faster nightwear shop, with speed and checkout work.",
     cta: { label: "Visit live site", href: "/work" },
   },
 ];
@@ -3012,7 +3030,7 @@ export const wordpressPricingPlans = [
     price: "£1,500",
     timeline: "3 to 4 weeks.",
     youGet:
-      "Custom design, up to [X] pages, Elementor or block editor, SEO setup, training.",
+      "Custom design, up to 5 pages, Elementor or block editor, SEO setup, training.",
     bestFor: "Small business sites.",
     ctaLabel: "Get started",
     ctaHref: "/contact",
@@ -3296,10 +3314,6 @@ export const shopifyProjects = [
           "A redesigned homepage that takes collectors straight to their scale, brand and new arrivals.",
       },
     ],
-    quote: {
-      name: "Peter jones",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See all our ecommerce work",
     href: "/work",
   },
@@ -3324,10 +3338,6 @@ export const shopifyProjects = [
           "A product upload template and filter setup, so the range can be added fast and filtered properly.",
       },
     ],
-    quote: {
-      name: "Peter jones",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See all our ecommerce work",
     href: "/work",
   },
@@ -3350,10 +3360,6 @@ export const shopifyProjects = [
         description: "[one line, ideally in the client’s words]",
       },
     ],
-    quote: {
-      name: "Peter jones",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See all our ecommerce work",
     href: "/work",
   },
@@ -3376,10 +3382,6 @@ export const shopifyProjects = [
         description: "[one line, ideally in the client’s words]",
       },
     ],
-    quote: {
-      name: "Peter jones",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See all our ecommerce work",
     href: "/work",
   },
@@ -4280,11 +4282,10 @@ export const webflowPricingPlans = [
     name: "Starter site",
     prefix: "From",
     price: "£1,500",
-    suffix: "(5+ pages)",
     timeline: "3 to 6 weeks.",
     bestFor: "Small marketing sites and landing pages.",
     includes:
-      "Custom design · Up to [5] pages · Contact form · SEO basics · Training.",
+      "Custom design · Up to 5 pages · Contact form · SEO basics · Training.",
     ctaLabel: "Book a 15-min call",
     ctaHref: BOOK_CALL_HREF,
   },
@@ -4429,7 +4430,7 @@ export const paidMediaPages = [
     title: "Exact the page saying what the\nad promised",
     description:
       "Reduced header, service-led H1 with price and trust, immediate proof, what is included, investment, short FAQ, short form. Call optional.",
-    cta: { label: "See the PPC mode", href: "/services/google-ads" },
+    cta: { label: "See a search landing page", href: "/services/google-ads" },
     ad: {
       icon: FcGoogle,
       title: "Your Ad",
@@ -4471,7 +4472,7 @@ export const paidMediaPages = [
     title: "Start With Their Problem, Not\nYour Product",
     description:
       "Recognition-led headline, a short founder video, a specific review offer with a sample deliverable, three-step route and an ultra-short form.",
-    cta: { label: "See the Meta mode", href: "/services/meta-ads" },
+    cta: { label: "See a social landing page", href: "/services/meta-ads" },
     ad: {
       icon: FaMeta,
       iconClassName: "text-[#0081FB]",
@@ -4686,8 +4687,8 @@ export const brandingCaseStudies = [
     description:
       "Brand material created from scratch, from the identity to print and social templates, so everything looks like one business.",
     quote: {
-      name: "John Smith",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
+      name: "Alex, Founder, Loop Asset Management",
+      text: "CreativePixels did an incredible job helping us to create branding material from scratch. They were extremely flexible, and exceeded our expectations.",
     },
     ctaLabel: "See the full project",
     href: "/work",
@@ -4702,10 +4703,6 @@ export const brandingCaseStudies = [
     title: "Little Astro",
     description:
       "Brand material created from scratch, from the identity to print and social templates, so everything looks like one business.",
-    quote: {
-      name: "John Smith",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See the full project",
     href: "/work",
   },
@@ -4719,10 +4716,6 @@ export const brandingCaseStudies = [
     title: "Drive UK",
     description:
       "A clear, consistent look across the driving school’s website, local area pages and printed materials.",
-    quote: {
-      name: "John Smith",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See the full project",
     href: "/work",
   },
@@ -4736,10 +4729,6 @@ export const brandingCaseStudies = [
     title: "What we did and where it was rolled out.",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
-    quote: {
-      name: "John Smith",
-      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
-    },
     ctaLabel: "See the full project",
     href: "/work",
   },
@@ -5381,9 +5370,9 @@ export const webDesignFaqs = [
   },
   {
     id: "outside-manchester",
-    question: "Do you work with businesses outside Manchester?",
+    question: "Do you work with businesses outside the UK?",
     answer:
-      "Yes. We work with businesses across the UK, the US and Australia. Everything runs on calls and shared links, so where you are doesn’t matter.",
+      "Yes. We’re based in Manchester and work with clients across the UK, the US and Australia. Calls are on Zoom or Teams, and we plan around your time zone.",
   },
   {
     id: "redesign",
@@ -9133,8 +9122,8 @@ export const servicesFaqs = [
   },
   {
     id: "location",
-    question: "Do you work with businesses outside Manchester?",
+    question: "Do you work with businesses outside the UK?",
     answer:
-      "Yes. We work with businesses across the UK, the US and Australia. Everything runs on calls and shared links, so where you are doesn’t matter.",
+      "Yes. We’re based in Manchester and work with clients across the UK, the US and Australia. Calls are on Zoom or Teams, and we plan around your time zone.",
   },
 ];

@@ -57,7 +57,7 @@ const WebsiteDesignDevelopment = () => {
           <>
             How much does a <br />
             <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-              Website cost?
+              website cost?
             </span>
           </>
         }

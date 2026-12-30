@@ -6,6 +6,10 @@ import BookCallButton from "../ui/BookCallButton";
 import WhatsappIcon from "../ui/WhatsappIcon";
 import { useWhatsappChat } from "./WhatsappChatContext";
 import { contactPhone } from "@/config/navigation";
+import {
+  CONSENT_EVENT as COOKIE_CONSENT_EVENT,
+  CONSENT_KEY as COOKIE_CONSENT_KEY,
+} from "../ui/CookieConsent";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 
@@ -120,8 +124,14 @@ const CloseIcon = ({ className = "h-[16px] w-[16px]" }) => (
   </svg>
 );
 
-const WhatsAppWidget = () => {
+// showLauncherOnMobile: the main site's header has no WhatsApp icon, so there
+// the floating launcher shows on every screen size and the panel opens above
+// it. The Black Friday page keeps its header icon on max-xl.
+const WhatsAppWidget = ({ showLauncherOnMobile = false }) => {
   const { open, setOpen } = useWhatsappChat();
+  // Hidden until the cookie banner is answered, so the launcher never sits on
+  // top of its buttons.
+  const [consentPending, setConsentPending] = useState(true);
   const [teaser, setTeaser] = useState(false);
   const [online, setOnline] = useState(true);
   const [message, setMessage] = useState("");
@@ -138,6 +148,23 @@ const WhatsAppWidget = () => {
       cancelAnimationFrame(frame);
       clearInterval(timer);
     };
+  }, []);
+
+  // Show once the visitor has made a cookie choice (now or on an earlier visit).
+  useEffect(() => {
+    const check = () => {
+      let decided = false;
+      try {
+        decided = Boolean(localStorage.getItem(COOKIE_CONSENT_KEY));
+      } catch {
+        decided = true;
+      }
+      setConsentPending(!decided);
+    };
+
+    check();
+    window.addEventListener(COOKIE_CONSENT_EVENT, check);
+    return () => window.removeEventListener(COOKIE_CONSENT_EVENT, check);
   }, []);
 
   // Teaser bubble, once per session
@@ -238,7 +265,9 @@ const WhatsAppWidget = () => {
   };
 
   return (
-    <div className="fixed right-[24px] bottom-[24px] z-[110] max-sm:right-[16px] max-sm:bottom-[16px]">
+    <div
+      className={`fixed right-[24px] bottom-[24px] z-[110] max-sm:right-[16px] max-sm:bottom-[16px] ${consentPending ? "hidden" : ""}`}
+    >
       {/* Panel */}
       <div
         ref={panelRef}
@@ -247,7 +276,11 @@ const WhatsAppWidget = () => {
         aria-label="Chat with CreativePixels on WhatsApp"
         aria-hidden={!open}
         style={{ transformOrigin: "bottom right" }}
-        className="invisible absolute right-0 bottom-[calc(100%+12px)] w-[calc(100vw-32px)] max-w-[360px] overflow-hidden rounded-[24px] bg-white opacity-0 shadow-[0px_24px_60px_0px_#07070733] max-xl:fixed max-xl:top-[120px] max-xl:right-[16px] max-xl:bottom-auto max-xl:left-auto"
+        className={`invisible absolute right-0 bottom-[calc(100%+12px)] w-[calc(100vw-32px)] max-w-[360px] overflow-hidden rounded-[24px] bg-white opacity-0 shadow-[0px_24px_60px_0px_#07070733] ${
+          showLauncherOnMobile
+            ? "max-h-[calc(100dvh-120px)] overflow-y-auto"
+            : "max-xl:fixed max-xl:top-[120px] max-xl:right-[16px] max-xl:bottom-auto max-xl:left-auto"
+        }`}
       >
         {/* Header */}
         <div className="relative overflow-hidden bg-[#070707] px-[20px] pt-[20px] pb-[24px] text-white">
@@ -398,7 +431,8 @@ const WhatsAppWidget = () => {
         </button>
       </div>
 
-      {/* Launcher (desktop only; max-xl opens from the header icon) */}
+      {/* Launcher (on Black Friday, desktop only; max-xl opens from the
+          header icon) */}
       <button
         ref={buttonRef}
         type="button"
@@ -406,7 +440,9 @@ const WhatsAppWidget = () => {
         aria-expanded={open}
         aria-controls="cp-wa-panel"
         aria-label={open ? "Close WhatsApp chat" : "Chat with us on WhatsApp"}
-        className="group relative flex h-[64px] w-[64px] items-center justify-center rounded-full transition-transform duration-300 hover:scale-105 active:scale-95 max-xl:hidden"
+        className={`group relative flex h-[64px] w-[64px] items-center justify-center rounded-full transition-transform duration-300 hover:scale-105 active:scale-95 ${
+          showLauncherOnMobile ? "" : "max-xl:hidden"
+        }`}
       >
         {/* CP gradient ring */}
         <span

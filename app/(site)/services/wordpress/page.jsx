@@ -51,13 +51,13 @@ const Wordpress = () => {
         id="wordpress-pricing"
         title={
           <>
-            How much does an <br />
+            How much does a <br />
             <span className="mr-[-0.06em] bg-[linear-gradient(90deg,var(--color-dark-pink)_0%,var(--color-orange)_100%)] bg-clip-text pr-[0.06em] text-transparent">
-              wordpress site cost?
+              WordPress site cost?
             </span>
           </>
         }
-        subtitle="Focused WordPress builds from £1,500. Staged payments. 3-month guarantee."
+        subtitle="Focused WordPress sites from £1,500. Custom builds from £3,500. Staged payments and a 3-month guarantee."
         plans={wordpressPricingPlans}
         note="Agency-built online stores typically cost £5,000 to £15,000. Ours start from £3,500."
       />

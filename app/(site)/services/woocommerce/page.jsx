@@ -67,8 +67,7 @@ const Woocommerce = () => {
         id="woocommerce-faqs"
         title={
           <>
-            Woo <br className="sm:max-xl:hidden" />
-            Commerce <br className="max-xl:hidden" />
+            WooCommerce <br className="max-xl:hidden" />
             <span className="text-black/50">FAQs</span>
           </>
         }

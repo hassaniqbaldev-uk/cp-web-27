@@ -4,7 +4,8 @@ import AboutJourney from "@/components/sections/AboutJourney";
 import AboutReach from "@/components/sections/AboutReach";
 import AboutStory from "@/components/sections/AboutStory";
 import WorkReviews from "@/components/sections/WorkReviews";
-import AboutTeam from "@/components/sections/AboutTeam";
+// Team section hidden for now (and the hero's "Meet the team" link with it).
+// import AboutTeam from "@/components/sections/AboutTeam";
 import Brands from "@/components/sections/Brands";
 import Footer from "@/components/layout/Footer";
 import AboutFooterCta from "@/components/layout/AboutFooterCta";
@@ -19,7 +20,7 @@ const About = () => {
       <Brands />
       <AboutStory />
       <AboutJourney />
-      <AboutTeam />
+      {/* <AboutTeam /> */}
       <AboutBehaviours />
       <AboutReach />
       <WorkReviews />

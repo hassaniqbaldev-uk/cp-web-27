@@ -92,7 +92,7 @@ const PaidMediaHero = () => {
                 href="/website-review"
                 className="group mt-[30px] inline-flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.02em] text-white uppercase max-sm:mt-[20px] max-sm:text-[16px]"
               >
-                Get a free website review
+                Get a free ads review
                 <ArrowUpRight
                   size={18}
                   strokeWidth={2.5}

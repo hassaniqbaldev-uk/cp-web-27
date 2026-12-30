@@ -117,9 +117,9 @@ const WoocommerceHero = () => {
 
               <div className="gradient-border absolute top-[313px] left-[0px] z-10 flex w-[185px] flex-col items-center rounded-[15px] bg-white/15 px-[10px] py-[18px] text-center backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[60%] max-sm:left-[-8px] max-sm:w-[136px] max-sm:px-[8px] max-sm:py-[12px]">
                 <span className="text-[20px] leading-[26px] font-bold tracking-[-0.05em] whitespace-nowrap text-white max-sm:text-[14px] max-sm:leading-[18px]">
-                  Focused <br />
-                  <span className="text-blue">WordPress</span> builds <br />
-                  from <span className="text-blue">£1,500</span>
+                  <span className="text-blue">WooCommerce</span> <br />
+                  stores from <br />
+                  <span className="text-blue">£3,500</span>
                 </span>
 
                 <span className="mt-[8px] text-[12px] leading-[16px] tracking-[-0.02em] text-white max-sm:mt-[6px] max-sm:text-[10px] max-sm:leading-[13px]">

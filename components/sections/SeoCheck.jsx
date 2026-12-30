@@ -17,7 +17,7 @@ const SeoCheck = () => {
                 labelClassName="text-[22px] leading-[28px] tracking-[-0.02em] text-white uppercase max-sm:text-[15px] max-sm:leading-[20px]"
                 title="Get a free SEO check."
                 titleClassName="mt-[10px] text-[45px] leading-[50px] font-extrabold tracking-[-0.06em] text-white max-sm:mt-[8px] max-sm:text-[30px] max-sm:leading-[32px]"
-                subtitle="Send your website and the three searches you most want to be found for. We’ll tell you where you stand and what we’d fix first."
+                subtitle="Send your website and the two searches you most want to be found for. We’ll tell you where you stand and what we’d fix first."
                 subtitleClassName="mt-[20px] text-[22px] leading-[33px] tracking-[-0.02em] text-white max-xl:mx-auto max-xl:max-w-[640px] max-xl:text-balance max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[24px]"
               />
 

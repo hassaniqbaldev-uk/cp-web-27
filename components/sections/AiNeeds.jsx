@@ -72,7 +72,7 @@ const AiNeeds = () => {
               href="/services/custom-app-development"
               className="rounded-full border border-black px-[30px] py-[13px] text-[18px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[15px]"
             >
-              See custom software.
+              See custom software
             </Button>
           </div>
         </Container>

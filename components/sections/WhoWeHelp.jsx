@@ -1,6 +1,7 @@
 import { whoWeHelpCards } from "@/config/common";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import CircularTextButton from "../ui/CircularTextButton";
 import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
@@ -47,6 +48,7 @@ const WhoWeHelp = () => {
           {whoWeHelpCards.map(
             ({
               id,
+              href,
               icon,
               iconWidth,
               iconHeight,
@@ -54,8 +56,10 @@ const WhoWeHelp = () => {
               description,
               hoverClassName,
             }) => (
-              <div
+              <Link
                 key={id}
+                href={href}
+                draggable={false}
                 className={`bg-text-body flex h-[380px] w-[380px] flex-col justify-between rounded-[20px] p-[45px] transition duration-300 max-sm:h-full max-sm:w-[280px] max-sm:justify-start max-sm:p-[24px] ${hoverClassName}`}
               >
                 <Image
@@ -76,7 +80,7 @@ const WhoWeHelp = () => {
                     {description}
                   </p>
                 </div>
-              </div>
+              </Link>
             ),
           )}
         </DragMarquee>

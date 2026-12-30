@@ -67,7 +67,7 @@ const WorkHero = () => {
               id="work-search"
               type="search"
               name="q"
-              placeholder="Playfull education website for kids..."
+              placeholder="Shopify store for a skincare brand..."
               className="h-full min-w-0 flex-1 bg-transparent text-[22px] leading-[1.5] tracking-[-0.02em] text-white placeholder:text-white/48 focus:outline-none max-sm:text-[16px]"
             />
 

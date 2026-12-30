@@ -95,6 +95,7 @@ export default function DragMarquee({
       let isHovered = false;
       let targetTime = 0;
       let needsRender = false;
+      let movedPastSlop = false;
 
       const render = () => {
         if (!needsRender) return;
@@ -129,6 +130,7 @@ export default function DragMarquee({
         if (pointerId !== null || !event.isPrimary) return;
 
         pointerId = event.pointerId;
+        movedPastSlop = false;
         axis = event.pointerType === "mouse" ? "x" : "pending";
         startX = event.clientX;
         startY = event.clientY;
@@ -177,6 +179,9 @@ export default function DragMarquee({
       const onPointerUp = (event) => {
         if (event.pointerId !== pointerId) return;
 
+        // A real drag shouldn't also count as a click on a linked slide.
+        movedPastSlop = Math.abs(event.clientX - startX) > AXIS_SLOP;
+
         const wasDragging = axis === "x";
         const held = event.timeStamp - lastAt > 120;
 
@@ -210,7 +215,16 @@ export default function DragMarquee({
         });
       };
 
+      const onClick = (event) => {
+        if (!movedPastSlop) return;
+
+        movedPastSlop = false;
+        event.preventDefault();
+        event.stopPropagation();
+      };
+
       viewport.addEventListener("pointerdown", onPointerDown);
+      viewport.addEventListener("click", onClick, true);
       viewport.addEventListener("pointermove", onPointerMove);
       viewport.addEventListener("pointerup", onPointerUp);
       viewport.addEventListener("pointercancel", onPointerUp);
@@ -233,6 +247,7 @@ export default function DragMarquee({
       return () => {
         gsap.ticker.remove(render);
         viewport.removeEventListener("pointerdown", onPointerDown);
+        viewport.removeEventListener("click", onClick, true);
         viewport.removeEventListener("pointermove", onPointerMove);
         viewport.removeEventListener("pointerup", onPointerUp);
         viewport.removeEventListener("pointercancel", onPointerUp);

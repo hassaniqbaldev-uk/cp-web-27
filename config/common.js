@@ -615,6 +615,8 @@ export const serviceDisciplines = [
 export const whoWeHelpCards = [
   {
     id: "sme-founders",
+    // No single industry page fits, so this goes to the industries listing.
+    href: "/industries",
     icon: "/images/home/sme-founders-icon.svg",
     iconWidth: 59,
     iconHeight: 59,
@@ -628,6 +630,7 @@ export const whoWeHelpCards = [
   },
   {
     id: "ecommerce-brands",
+    href: "/industries/ecommerce-retail",
     icon: "/images/home/ecommerce-brands-icon.svg",
     iconWidth: 53,
     iconHeight: 60,
@@ -641,6 +644,7 @@ export const whoWeHelpCards = [
   },
   {
     id: "non-profit-charity",
+    href: "/industries/charities-non-profits",
     icon: "/images/home/non-profits-icon.svg",
     iconWidth: 59,
     iconHeight: 51,
@@ -654,6 +658,7 @@ export const whoWeHelpCards = [
   },
   {
     id: "b2b-services",
+    href: "/industries/tech-b2b",
     icon: "/images/home/b2b-services-icon.svg",
     iconWidth: 48,
     iconHeight: 54,
@@ -3768,53 +3773,27 @@ export const metaAdsFit = [
   },
 ];
 
+// One result only, so ServiceResults shows it as a single wide card.
+// Placeholder: the Drive UK description and numbers are waiting on the
+// real Meta Ads figures.
 export const metaAdsResults = [
   {
-    id: "sunbox",
-    image: "/images/services/sunbox-meta-ads-results.png",
-    imageAlt: "Sunbox Campers website pages",
-    title: "Sunbox Campers",
-    description:
-      "Campervan conversions with search ads and enquiries tracked in HubSpot.",
+    id: "drive-uk",
+    image: "/images/services/driveuk-custom-app-casestudy.png",
+    imageAlt: "Drive UK Services website on a laptop",
+    title: "Drive UK",
+    description: "Drive UK Meta Ads results, with leads tracked end to end.",
     stats: [
       {
         id: "conversion",
         icon: "/images/common/stat-icons/chart-up.svg",
-        value: "37",
+        value: "00",
         label: "Conversion",
       },
       {
         id: "enquiries",
         icon: "/images/common/stat-icons/person.svg",
-        value: "142",
-        label: "Enquiries",
-      },
-      {
-        id: "result",
-        icon: "/images/common/stat-icons/calendar.svg",
-        value: "30 days",
-        label: "Results after",
-      },
-    ],
-  },
-  {
-    id: "casabotanica",
-    image: "/images/services/casabotanica-meta-ads-results.png",
-    imageAlt: "Casa Botanica Panama website pages",
-    title: "Casa Botanica Panama",
-    description:
-      "Casa Botanica Panama Google Ads with bookings tracked end to end.",
-    stats: [
-      {
-        id: "conversion",
-        icon: "/images/common/stat-icons/chart-up.svg",
-        value: "28",
-        label: "Conversion",
-      },
-      {
-        id: "enquiries",
-        icon: "/images/common/stat-icons/person.svg",
-        value: "96",
+        value: "00",
         label: "Enquiries",
       },
       {

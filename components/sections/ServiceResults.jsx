@@ -18,24 +18,42 @@ const ServiceResults = ({
   iconClassName = "bg-[#1FAF6B]/15 text-[#1FAF6B]",
   cta,
 }) => {
+  // One result: a single full-width card, image on the left and content on
+  // the right (stacked again below 1024).
+  const single = items.length === 1;
+
   const cards = items.map(
     ({ id: itemId, image, imageAlt, title: name, description, stats }) => (
       <div
         key={itemId}
-        className="relative flex flex-1 flex-col rounded-[20px] bg-white p-[30px] pb-[50px] before:absolute before:inset-0 before:-z-10 before:rounded-[20px] before:shadow-[16px_16px_150px_0px_#00000017] max-lg:h-full max-lg:border max-lg:border-black/10 max-lg:before:shadow-none max-sm:p-[14px] max-sm:pb-[30px]"
+        className={`relative flex flex-1 flex-col rounded-[20px] bg-white p-[30px] pb-[50px] before:absolute before:inset-0 before:-z-10 before:rounded-[20px] before:shadow-[16px_16px_150px_0px_#00000017] max-lg:h-full max-lg:border max-lg:border-black/10 max-lg:before:shadow-none max-sm:p-[14px] max-sm:pb-[30px] ${
+          single ? "lg:flex-row lg:items-center lg:gap-[30px] lg:pb-[30px]" : ""
+        }`}
       >
-        <div className="bg-orange/10 relative h-[387px] overflow-hidden rounded-[20px] max-sm:h-[220px] max-sm:rounded-[14px]">
+        <div
+          className={`bg-orange/10 relative h-[387px] overflow-hidden rounded-[20px] max-sm:h-[220px] max-sm:rounded-[14px] ${
+            single ? "lg:h-[420px] lg:w-[560px] lg:shrink-0" : ""
+          }`}
+        >
           <Image
             src={image}
             alt={imageAlt}
             fill
-            sizes="(max-width: 1023px) 100vw, 525px"
+            sizes={
+              single
+                ? "(max-width: 1023px) 100vw, 560px"
+                : "(max-width: 1023px) 100vw, 525px"
+            }
             className="object-cover"
           />
         </div>
 
-        <div className="px-[30px] max-xl:px-[10px] max-sm:px-[6px]">
-          <h3 className="mt-[32px] text-[35px] leading-[42px] font-bold tracking-[-0.06em] text-black max-sm:mt-[20px] max-sm:text-[26px] max-sm:leading-[30px]">
+        <div
+          className={`px-[30px] max-xl:px-[10px] max-sm:px-[6px] ${single ? "lg:flex-1" : ""}`}
+        >
+          <h3
+            className={`mt-[32px] ${single ? "lg:mt-0" : ""} text-[35px] leading-[42px] font-bold tracking-[-0.06em] text-black max-sm:mt-[20px] max-sm:text-[26px] max-sm:leading-[30px]`}
+          >
             {name}
           </h3>
 
@@ -99,7 +117,9 @@ const ServiceResults = ({
           />
 
           {/* The shadows sit behind both cards so one never darkens the other. */}
-          <ul className="isolate mt-[65px] grid grid-cols-2 gap-[30px] max-xl:mt-[50px] max-xl:gap-[20px] max-lg:hidden">
+          <ul
+            className={`isolate mt-[65px] grid gap-[30px] max-xl:mt-[50px] max-xl:gap-[20px] max-lg:hidden ${single ? "grid-cols-1" : "grid-cols-2"}`}
+          >
             {cards.map((card) => (
               <li key={card.key} className="flex flex-col">
                 {card}

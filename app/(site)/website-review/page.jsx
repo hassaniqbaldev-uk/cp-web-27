@@ -12,7 +12,7 @@ const WebsiteReview = () => {
       <WebsiteReviewHero />
       <WebsiteReviewProcess />
       <BookCall id="website-review-book-call" />
-      <Footer />
+      <Footer cta={null} gradient={false} />
     </>
   );
 };

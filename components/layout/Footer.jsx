@@ -20,15 +20,18 @@ const contactIcons = {
   schedule: "/icons/schedule-icon.svg",
 };
 
-const Footer = ({ cta = <HomeFooterCta /> }) => {
+// `gradient={false}` drops the warm background glow behind the footer.
+const Footer = ({ cta = <HomeFooterCta />, gradient = true }) => {
   return (
     <footer className="relative overflow-hidden bg-black">
-      <Image
-        src="/images/common/gradient-bg-footer.png"
-        alt=""
-        fill
-        className="pointer-events-none z-0 object-cover object-top"
-      />
+      {gradient && (
+        <Image
+          src="/images/common/gradient-bg-footer.png"
+          alt=""
+          fill
+          className="pointer-events-none z-0 object-cover object-top"
+        />
+      )}
 
       {cta}
 

@@ -18,7 +18,7 @@ const urlFields = [
   {
     id: "social",
     label: "Instagram / LinkedIn URL",
-    placeholder: "www.yourdomain.com",
+    placeholder: "instagram.com/yourbrand",
   },
 ];
 

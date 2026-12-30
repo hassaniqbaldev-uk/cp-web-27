@@ -5,6 +5,9 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const IndustryProof = ({ proof }) => {
+  // A sector without its own project yet shows no proof section.
+  if (!proof || proof.draft) return null;
+
   const { label, title, image, href, stats } = proof;
 
   return (

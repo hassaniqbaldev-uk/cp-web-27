@@ -600,6 +600,8 @@ export const industryDetails = [
       ],
     },
     proof: {
+      // Hidden until there is a project from this sector; remove draft to show it.
+      draft: true,
       label: "Trend Furnishings",
       title: "Curtain shop with made-to-measure pricing",
       image: {
@@ -802,6 +804,8 @@ export const industryDetails = [
       ],
     },
     proof: {
+      // Hidden until there is a project from this sector; remove draft to show it.
+      draft: true,
       label: "Biome4Pets",
       title: "Custom Pet Microbiome Testing and Reporting Portal",
       image: {
@@ -1006,6 +1010,8 @@ export const industryDetails = [
       ],
     },
     proof: {
+      // Hidden until there is a project from this sector; remove draft to show it.
+      draft: true,
       label: "Tycoon Enterprise",
       title: "Website redesign for the Tycoon enterprise programme",
       image: {

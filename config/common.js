@@ -4761,6 +4761,42 @@ export const brandingCaseStudies = [
     href: "/work",
   },
   {
+    id: "custodia",
+    image: "/images/services/custodia-branding-case-study.png",
+    imageWidth: 1099,
+    imageHeight: 916,
+    imageAlt: "Custodia brand guidelines",
+    accent: "#1980C3",
+    title: "What we did and where it was rolled out.",
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+    quote: {
+      name: "John Smith",
+      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
+    },
+    ctaLabel: "See the full project",
+    href: "/work",
+  },
+  {
+    id: "kj-golf-academy",
+    image: "/images/services/kj-golf-branding-case-study.png",
+    imageWidth: 1099,
+    imageHeight: 916,
+    imageAlt: "KJ Golf Academy brand guidelines",
+    accent: "#518D00",
+    title: "What we did and where it was rolled out.",
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+    quote: {
+      name: "John Smith",
+      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
+    },
+    ctaLabel: "See the full project",
+    href: "/work",
+  },
+  {
+    // Not in the Figma slider for now; remove draft to show it again.
+    draft: true,
     id: "little-astro",
     image: "/images/services/project-2-branding-case-study.png",
     imageWidth: 1121,
@@ -4774,6 +4810,8 @@ export const brandingCaseStudies = [
     href: "/work",
   },
   {
+    // Not in the Figma slider for now; remove draft to show it again.
+    draft: true,
     id: "drive-uk",
     image: "/images/services/project-3-branding-case-study.png",
     imageWidth: 1121,
@@ -5433,10 +5471,10 @@ export const webflowCaseStudies = caseStudiesTagged("Webflow");
 // One image beside the accordion; stays the same whichever item is open.
 // Grey placeholder shows until src is set.
 export const customAppSolutionsImage = {
-  src: null,
-  alt: "",
-  width: 600,
-  height: 600,
+  src: "/images/services/phones-custom-app-solutions.jpg",
+  alt: "Fitness app screens on phones",
+  width: 1202,
+  height: 1262,
 };
 
 export const customAppSolutions = [

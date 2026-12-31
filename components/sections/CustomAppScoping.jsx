@@ -56,16 +56,16 @@ const CustomAppScoping = () => {
           </div>
 
           <PhoneVideo
-            mockup="/images/services/phone-mockup-cutom-app-scoping.png"
-            mockupWidth={811}
-            mockupHeight={960}
+            mockup="/images/services/phone-mockup-custom-app-scoping.png"
+            mockupWidth={1278}
+            mockupHeight={1517}
             src="/images/services/hassan-video-cutom-app-scoping.mp4"
             poster="/images/services/hassan-video-thumbnail-cutom-app-scoping.png"
-            screenClassName="top-[23px] left-[291px] h-[769px] w-[356px] max-xl:top-[2.4%] max-xl:left-[35.9%] max-xl:h-[80.1%] max-xl:w-[43.9%] max-sm:rounded-[14px]"
-            className="absolute! top-[-30px] right-0 w-[811px] max-xl:relative! max-xl:top-0 max-xl:mt-[40px] max-xl:ml-[calc(50%-405px)] max-xl:w-[700px] max-xl:max-w-none max-sm:mt-[30px] max-sm:-ml-[16%] max-sm:w-[115%]"
+            screenClassName="top-[1.03%] left-[9.66%] h-[85.06%] w-[47.51%] rounded-[14.3%/6.74%]!"
+            className="absolute! top-[-44px] right-[-94px] w-[617px] max-xl:relative! max-xl:right-0 max-xl:top-0 max-xl:mt-[40px] max-xl:ml-[calc(50%-206px)] max-xl:max-w-none max-sm:mt-[30px] max-sm:ml-[14.6%] max-sm:w-[106%]"
           />
 
-          <span className="pointer-events-none absolute right-[27px] bottom-[-130px] z-10 h-[151px] w-[650px] bg-[linear-gradient(0deg,#FFFCFC_0%,rgba(255,252,252,0)_100%)] max-xl:right-0 max-xl:bottom-0 max-xl:w-full max-sm:h-[120px]" />
+          <span className="pointer-events-none absolute right-[-94px] bottom-[-130px] z-10 h-[223px] w-[769px] bg-[linear-gradient(0deg,#FFFCFC_0%,rgba(255,252,252,0)_100%)] max-xl:right-0 max-xl:bottom-0 max-xl:w-full max-sm:h-[120px]" />
         </Container>
       </Section>
     </>

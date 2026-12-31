@@ -9,7 +9,8 @@ import CustomAppBuildSteps from "@/components/sections/CustomAppBuildSteps";
 import CustomAppFit from "@/components/sections/CustomAppFit";
 import CustomAppHero from "@/components/sections/CustomAppHero";
 import CustomAppSolutions from "@/components/sections/CustomAppSolutions";
-import CustomAppScoping from "@/components/sections/CustomAppScoping";
+// Hidden until the scoping video is ready.
+// import CustomAppScoping from "@/components/sections/CustomAppScoping";
 import CustomAppTechStack from "@/components/sections/CustomAppTechStack";
 import Faqs from "@/components/sections/Faqs";
 import ServiceCaseStudies from "@/components/sections/ServiceCaseStudies";
@@ -40,7 +41,8 @@ const CustomAppDevelopment = () => {
 
       <CustomAppBuildSteps />
 
-      <CustomAppScoping />
+      {/* Hidden until the scoping video is ready. */}
+      {/* <CustomAppScoping /> */}
 
       <CustomAppTechStack />
 

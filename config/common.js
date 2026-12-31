@@ -494,7 +494,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Sunbox Campers",
       categories: ["WordPress"],
-      href: "/work",
+      href: "/work/sunbox",
     },
   },
   {
@@ -550,7 +550,7 @@ export const serviceDisciplines = [
       label: "Featured project",
       title: "Drive UK",
       categories: ["WordPress"],
-      href: "/work",
+      href: "/work/drive-uk",
     },
   },
   {

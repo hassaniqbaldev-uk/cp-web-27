@@ -850,7 +850,7 @@ export const homeWorkProjects = [
     tag: "WordPress",
     title: "Campervan conversion website, with lead tracking into HubSpot",
     ctaLabel: "Case study",
-    href: "/work",
+    href: "/work/sunbox",
   },
   {
     id: "smokey-carter",

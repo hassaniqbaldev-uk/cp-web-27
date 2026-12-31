@@ -26,7 +26,8 @@ const CLOSE_SCROLL = 10;
 // A desktop header link that opens a large panel: groups on the left, the
 // active group's pages on the right, and a booking box underneath. Used for
 // Services and Industries; `menu` is their config from config/navigation.js.
-// The label links to `href` and the panel opens on hover.
+// The label links to `href` and the panel opens on hover, or by tapping the
+// arrow on touch screens.
 const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
   const { categories, cta } = menu;
   const [open, setOpen] = useState(false);
@@ -35,6 +36,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
 
   const labelRef = useRef(null);
   const popupRef = useRef(null);
+  const arrowRef = useRef(null);
   const clickedRef = useRef(false);
 
   const active = categories.find(({ id }) => id === activeId);
@@ -101,10 +103,21 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
         closeDelay={150}
         nativeButton={false}
         render={<Link href={href} />}
-        // Clicking follows the link; skip Base UI's toggle so the panel closes
-        // instead of staying pinned open.
+        // Clicking the label follows the link; skip Base UI's toggle so the
+        // panel closes instead of staying pinned open. Tapping the arrow
+        // toggles the panel instead, for touch screens with no hover (iPad).
         onClick={(event) => {
           event.preventBaseUIHandler();
+
+          if (arrowRef.current?.contains(event.target)) {
+            event.preventDefault();
+
+            if (!open) setActiveId(categories[0].id);
+            setOpen(!open);
+
+            return;
+          }
+
           clickedRef.current = true;
           close();
         }}
@@ -115,11 +128,17 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
       >
         <span ref={labelRef}>{label}</span>
 
-        <ChevronDown
-          size={16}
-          strokeWidth={2.5}
-          className="shrink-0 in-data-popup-open:rotate-180"
-        />
+        {/* A bigger tap area round the arrow, without moving it. */}
+        <span
+          ref={arrowRef}
+          className="m-[-12px] flex items-center justify-center p-[12px]"
+        >
+          <ChevronDown
+            size={16}
+            strokeWidth={2.5}
+            className="shrink-0 in-data-popup-open:rotate-180"
+          />
+        </span>
       </PopoverTrigger>
 
       <PopoverContent

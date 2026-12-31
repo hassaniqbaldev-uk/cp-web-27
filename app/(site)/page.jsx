@@ -26,7 +26,7 @@ const Home = () => {
       <WhoWeHelp />
       <About />
       <Work />
-      <Testimonials />
+      <Testimonials bannerHref="/services/growth-support#growth-pricing" />
       <Faqs />
       <Footer />
     </>

@@ -2873,12 +2873,11 @@ export const ecommerceFeaturedWork = {
 
 export const ecommerceWork = [
   {
-    id: "trend-furnishings",
-    image: "/images/services/trend-furnishing-custom-app-casestudy.png",
-    imageAlt: "The Trend Furnishings website on a laptop",
-    title: "Trend Furnishings",
-    subtitle:
-      "Made-to-measure curtains, priced live as customers enter their sizes.",
+    id: "ndifo-safari",
+    image: "/images/services/ndifo-custom-app-casestudy.png",
+    imageAlt: "The Ndifo Safari website on a laptop",
+    title: "Ndifo Safari",
+    subtitle: "Luxury safari website redesigned.",
     cta: { label: "Visit live site", href: "/work" },
   },
   {
@@ -2890,6 +2889,19 @@ export const ecommerceWork = [
     cta: { label: "Visit live site", href: "/work" },
   },
   {
+    // Not in the Figma section for now; remove draft to show it again.
+    draft: true,
+    id: "trend-furnishings",
+    image: "/images/services/trend-furnishing-custom-app-casestudy.png",
+    imageAlt: "The Trend Furnishings website on a laptop",
+    title: "Trend Furnishings",
+    subtitle:
+      "Made-to-measure curtains, priced live as customers enter their sizes.",
+    cta: { label: "Visit live site", href: "/work" },
+  },
+  {
+    // Not in the Figma section for now; remove draft to show it again.
+    draft: true,
     id: "smokey-carter",
     image: "/images/services/smokey-carter-custom-app-casestudy.png",
     imageAlt: "The Smokey Carter website on a laptop",
@@ -2898,6 +2910,8 @@ export const ecommerceWork = [
     cta: { label: "Visit live site", href: "/work/smokey-carter" },
   },
   {
+    // Not in the Figma section for now; remove draft to show it again.
+    draft: true,
     id: "lola-blake",
     image: "/images/services/lola-blake-custom-app-casestudy.png",
     imageAlt: "The Lola + Blake website on a laptop",
@@ -2905,7 +2919,7 @@ export const ecommerceWork = [
     subtitle: "Faster nightwear shop, with speed and checkout work.",
     cta: { label: "Visit live site", href: "/work" },
   },
-];
+].filter(({ draft }) => !draft);
 
 export const ecommerceFormServices = [
   "Launch store",
@@ -4757,7 +4771,6 @@ export const brandingCaseStudies = [
       name: "Alex, Founder, Loop Asset Management",
       text: "CreativePixels did an incredible job helping us to create branding material from scratch. They were extremely flexible, and exceeded our expectations.",
     },
-    ctaLabel: "See the full project",
     href: "/work",
   },
   {
@@ -4774,7 +4787,6 @@ export const brandingCaseStudies = [
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
-    ctaLabel: "See the full project",
     href: "/work",
   },
   {
@@ -4791,7 +4803,6 @@ export const brandingCaseStudies = [
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
-    ctaLabel: "See the full project",
     href: "/work",
   },
   {
@@ -4808,7 +4819,6 @@ export const brandingCaseStudies = [
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
-    ctaLabel: "See the full project",
     href: "/work",
   },
   {
@@ -4825,7 +4835,6 @@ export const brandingCaseStudies = [
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
     },
-    ctaLabel: "See the full project",
     href: "/work",
   },
   {
@@ -4840,7 +4849,6 @@ export const brandingCaseStudies = [
     title: "Little Astro",
     description:
       "Brand material created from scratch, from the identity to print and social templates, so everything looks like one business.",
-    ctaLabel: "See the full project",
     href: "/work",
   },
   {
@@ -4855,7 +4863,6 @@ export const brandingCaseStudies = [
     title: "Drive UK",
     description:
       "A clear, consistent look across the driving school’s website, local area pages and printed materials.",
-    ctaLabel: "See the full project",
     href: "/work/drive-uk",
   },
   {
@@ -4870,7 +4877,6 @@ export const brandingCaseStudies = [
     title: "What we did and where it was rolled out.",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
-    ctaLabel: "See the full project",
     href: "/work",
   },
 ].filter(({ draft }) => !draft);

@@ -106,8 +106,10 @@ const EcommerceWork = () => {
                     key={label}
                     className="flex items-center gap-[10px] rounded-full bg-white px-[20px] py-[12px] text-[14px] leading-[20px] tracking-[-0.02em] max-sm:gap-[6px] max-sm:px-[14px] max-sm:py-[8px] max-sm:text-[13px]"
                   >
-                    <dt className="text-black/50 uppercase">{label}</dt>
-                    <dd className="font-bold text-black">{value}</dd>
+                    <dt className="text-text-body font-extrabold uppercase">
+                      {label}
+                    </dt>
+                    <dd className="text-text-body">{value}</dd>
                   </div>
                 ))}
               </dl>

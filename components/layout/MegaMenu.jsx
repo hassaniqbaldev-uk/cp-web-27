@@ -26,8 +26,7 @@ const CLOSE_SCROLL = 10;
 // A desktop header link that opens a large panel: groups on the left, the
 // active group's pages on the right, and a booking box underneath. Used for
 // Services and Industries; `menu` is their config from config/navigation.js.
-// The label links to `href` and the panel opens on hover, or by tapping the
-// arrow on touch screens.
+// The panel opens on hover, or by tapping the label on touch screens.
 const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
   const { categories, cta } = menu;
   const [open, setOpen] = useState(false);
@@ -36,8 +35,7 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
 
   const labelRef = useRef(null);
   const popupRef = useRef(null);
-  const arrowRef = useRef(null);
-  const clickedRef = useRef(false);
+  const mouseRef = useRef(false);
 
   const active = categories.find(({ id }) => id === activeId);
 
@@ -84,61 +82,36 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
   return (
     <Popover
       open={open}
-      onOpenChange={(nextOpen, { reason }) => {
-        // After a click the pointer is still on the label while the new page
-        // loads; don't let that count as a fresh hover.
-        if (nextOpen && reason === "trigger-hover" && clickedRef.current) {
-          return;
-        }
-
+      onOpenChange={(nextOpen) => {
         setOpen(nextOpen);
 
         // Start from the first group each time the panel opens.
         if (nextOpen) setActiveId(categories[0].id);
       }}
     >
+      {/* A button, not a link: hovering opens the panel, and tapping it
+          opens or closes it on touch screens. The panel links to `href`. */}
       <PopoverTrigger
         openOnHover
         delay={100}
         closeDelay={150}
-        nativeButton={false}
-        render={<Link href={href} />}
-        // Clicking the label follows the link; skip Base UI's toggle so the
-        // panel closes instead of staying pinned open. Tapping the arrow
-        // toggles the panel instead, for touch screens with no hover (iPad).
-        onClick={(event) => {
-          event.preventBaseUIHandler();
-
-          if (arrowRef.current?.contains(event.target)) {
-            event.preventDefault();
-
-            if (!open) setActiveId(categories[0].id);
-            setOpen(!open);
-
-            return;
-          }
-
-          clickedRef.current = true;
-          close();
+        // With a mouse the panel is already open from hovering, so a click
+        // keeps it open instead of closing it. Taps still toggle it.
+        onPointerDown={(event) => {
+          mouseRef.current = event.pointerType === "mouse";
         }}
-        onPointerLeave={() => {
-          clickedRef.current = false;
+        onClick={(event) => {
+          if (mouseRef.current && open) event.preventBaseUIHandler();
         }}
         className={`inline-flex cursor-pointer items-center gap-[10px] ${triggerClassName}`}
       >
         <span ref={labelRef}>{label}</span>
 
-        {/* A bigger tap area round the arrow, without moving it. */}
-        <span
-          ref={arrowRef}
-          className="m-[-12px] flex items-center justify-center p-[12px]"
-        >
-          <ChevronDown
-            size={16}
-            strokeWidth={2.5}
-            className="shrink-0 in-data-popup-open:rotate-180"
-          />
-        </span>
+        <ChevronDown
+          size={16}
+          strokeWidth={2.5}
+          className="shrink-0 in-data-popup-open:rotate-180"
+        />
       </PopoverTrigger>
 
       <PopoverContent

@@ -1,33 +1,29 @@
 import { paidMediaWaste } from "@/config/common";
 import Image from "next/image";
 import { FaInstagram, FaLinkedin, FaMeta } from "react-icons/fa6";
-import { FcComboChart, FcDoughnutChart, FcGoogle } from "react-icons/fc";
-import {
-  HiChartBar,
-  HiCurrencyEuro,
-  HiFolder,
-  HiWindow,
-} from "react-icons/hi2";
-import { SiGoogleanalytics } from "react-icons/si";
+import { FcGoogle } from "react-icons/fc";
+import { HiFolder } from "react-icons/hi2";
 import { Container } from "../ui/Container";
 import GoogleAdsLogo from "../ui/GoogleAdsLogo";
 import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
+// Brand logos keep their own colours; the rest use the theme icons from
+// /images/common/stat-icons, tinted with a theme colour (the file is a mask).
 const icons = {
   google: { icon: FcGoogle },
-  searchConsole: { icon: FcComboChart },
+  searchConsole: { src: "search.svg", colorClassName: "bg-blue" },
   meta: { icon: FaMeta, className: "text-[#0081FB]" },
   instagram: { icon: FaInstagram, className: "text-[#E1306C]" },
   linkedin: { icon: FaLinkedin, className: "text-[#0A66C2]" },
   folder: { icon: HiFolder, className: "text-orange" },
-  page: { icon: HiWindow, className: "text-blue" },
+  page: { src: "layout.svg", colorClassName: "bg-orange" },
   googleAds: { icon: GoogleAdsLogo },
-  campaign: { icon: FcDoughnutChart },
-  analytics: { icon: SiGoogleanalytics, className: "text-[#F9AB00]" },
-  chart: { icon: HiChartBar, className: "text-dark-pink" },
-  budget: { icon: HiCurrencyEuro, className: "text-blue" },
+  campaign: { src: "database.svg", colorClassName: "bg-dark-pink" },
+  analytics: { src: "chart-up.svg", colorClassName: "bg-blue" },
+  chart: { src: "target.svg", colorClassName: "bg-orange" },
+  budget: { src: "pound-coin.svg", colorClassName: "bg-dark-pink" },
 };
 
 const cards = paidMediaWaste.map(({ id, icons: names, title, description }) => (
@@ -37,14 +33,24 @@ const cards = paidMediaWaste.map(({ id, icons: names, title, description }) => (
   >
     <div className="flex gap-[11px] max-sm:gap-[10px]">
       {names.map((name) => {
-        const { icon: Icon, className = "" } = icons[name];
+        const { icon: Icon, src, colorClassName, className = "" } = icons[name];
 
         return (
           <span
             key={name}
             className="bg-grey/50 flex size-[59px] items-center justify-center rounded-full max-sm:size-[52px]"
           >
-            <Icon size={32} className={`max-sm:size-[28px] ${className}`} />
+            {src ? (
+              <span
+                aria-hidden="true"
+                style={{
+                  maskImage: `url(/images/common/stat-icons/${src})`,
+                }}
+                className={`size-[30px] mask-contain mask-center mask-no-repeat max-sm:size-[26px] ${colorClassName}`}
+              />
+            ) : (
+              <Icon size={32} className={`max-sm:size-[28px] ${className}`} />
+            )}
           </span>
         );
       })}

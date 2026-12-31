@@ -39,7 +39,7 @@ const WebDesignPlatforms = () => {
             }
             titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]"
             subtitle="We recommend the platform that suits your team, your content and your budget, not the one we happen to prefer."
-            subtitleClassName="mx-auto mt-[25px] max-w-[760px] max-xl:max-w-[640px] max-xl:text-balance text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
+            subtitleClassName="mx-auto mt-[30px] max-w-[760px] max-xl:max-w-[640px] max-xl:text-balance text-[22px] leading-[33px] tracking-[-0.02em] text-white max-sm:mt-[16px] max-sm:text-[16px] max-sm:leading-[24px]"
           />
 
           <Tabs.Root value={activeId} onValueChange={setActiveId}>
@@ -73,9 +73,9 @@ const WebDesignPlatforms = () => {
                 <Tabs.Panel
                   key={id}
                   value={id}
-                  className="mx-auto flex min-h-[363px] w-[1068px] items-stretch rounded-[30px] bg-white py-[58px] pr-[65px] pl-[68px] max-xl:min-h-0 max-xl:w-full max-xl:flex-col max-xl:gap-[35px] max-xl:p-[50px] max-sm:gap-[24px] max-sm:rounded-[20px] max-sm:p-[24px]"
+                  className="mx-auto flex min-h-[361px] w-[1063px] items-stretch rounded-[30px] bg-white px-[68px] py-[57px] max-xl:min-h-0 max-xl:w-full max-xl:flex-col max-xl:gap-[35px] max-xl:p-[50px] max-sm:gap-[24px] max-sm:rounded-[20px] max-sm:p-[24px]"
                 >
-                  <div className="flex flex-1 flex-col justify-between gap-[30px] max-xl:gap-[20px] max-sm:gap-[12px]">
+                  <div className="flex w-[393px] shrink-0 flex-col justify-between gap-[30px] max-xl:w-full max-xl:gap-[20px] max-sm:gap-[12px]">
                     <h3 className="mt-[10px] text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:mt-0 max-sm:text-[36px] max-sm:leading-[38px]">
                       {name}
                     </h3>
@@ -85,9 +85,9 @@ const WebDesignPlatforms = () => {
                     </p>
                   </div>
 
-                  <span className="w-px shrink-0 bg-black/20 max-xl:h-px max-xl:w-full" />
+                  <span className="ml-[50px] w-px shrink-0 bg-black/20 max-xl:ml-0 max-xl:h-px max-xl:w-full" />
 
-                  <div className="flex w-[460px] shrink-0 flex-col items-start justify-between gap-[30px] pl-[128px] max-xl:w-full max-xl:pl-0 max-sm:gap-[24px]">
+                  <div className="ml-[50px] flex min-w-0 flex-1 flex-col items-stretch justify-between gap-[30px] max-xl:ml-0 max-xl:w-full max-xl:items-start max-sm:gap-[24px]">
                     <div>
                       <p className="text-[22px] leading-[28px] font-bold tracking-[-0.02em] text-black uppercase max-sm:text-[16px] max-sm:leading-[22px]">
                         Best for:
@@ -106,10 +106,11 @@ const WebDesignPlatforms = () => {
                       </ul>
                     </div>
 
+                    {/* Spans the column with the label on the left and the arrow on the right, as in Figma. */}
                     <div className="flex">
                       <Button
                         href={cta.href}
-                        className="rounded-full bg-black px-[25px] py-[14px] text-[16px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-white uppercase max-sm:px-[20px] max-sm:py-[12px] max-sm:text-[15px]"
+                        className="min-h-[53px] w-full justify-between! rounded-full bg-black px-[26px] py-[12px] text-left text-[18px] leading-[1.2] font-extrabold tracking-[-0.02em] whitespace-nowrap text-white uppercase max-xl:w-auto max-xl:justify-center! max-sm:px-[20px] max-sm:text-[15px] max-sm:whitespace-normal"
                       >
                         {cta.label}
                       </Button>

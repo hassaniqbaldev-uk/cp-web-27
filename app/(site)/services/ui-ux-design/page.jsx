@@ -1,8 +1,4 @@
-import {
-  customAppCaseStudies,
-  uiUxFaqs,
-  uiUxPricingPlans,
-} from "@/config/common";
+import { uiUxCaseStudies, uiUxFaqs, uiUxPricingPlans } from "@/config/common";
 import ServiceFooterCta from "@/components/layout/ServiceFooterCta";
 import Footer from "@/components/layout/Footer";
 import Faqs from "@/components/sections/Faqs";
@@ -39,7 +35,7 @@ const UiUxDesign = () => {
             <span className="text-black/50">design projects</span>
           </>
         }
-        items={customAppCaseStudies}
+        items={uiUxCaseStudies}
         outlinedDots
       />
 

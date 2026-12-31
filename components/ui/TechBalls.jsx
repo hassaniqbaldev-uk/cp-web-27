@@ -13,6 +13,11 @@ const FLOOR_WIDTH = 20000;
 
 const PHONE_QUERY = "(max-width: 479.98px)";
 
+// How far a click or tap nudges a ball: a small hop with a little spin.
+const NUDGE_LIFT = 6;
+const NUDGE_SIDE = 1.5;
+const NUDGE_SPIN = 0.04;
+
 const TechBalls = ({
   items,
   ballSize: desktopBallSize = 178,
@@ -24,6 +29,8 @@ const TechBalls = ({
 }) => {
   const containerRef = useRef(null);
   const ballRefs = useRef([]);
+  const bodiesRef = useRef([]);
+  const lastNudgeRef = useRef([]);
   const [isPhone, setIsPhone] = useState(false);
 
   useEffect(() => {
@@ -95,6 +102,7 @@ const TechBalls = ({
     );
 
     Composite.add(engine.world, [...walls, ...balls]);
+    bodiesRef.current = balls;
 
     // Keeps the floor and right wall on the section edges when it resizes.
     const onResize = () => {
@@ -156,10 +164,34 @@ const TechBalls = ({
       Runner.stop(runner);
       Events.off(engine, "afterUpdate", sync);
       window.removeEventListener("resize", onResize);
+      bodiesRef.current = [];
       Composite.clear(engine.world, false);
       Engine.clear(engine);
     };
   }, [items, ballSize, spawnWidth, floorOffset]);
+
+  // Hovering, clicking or tapping a ball gives it a light hop away from where
+  // it was touched; it then settles again. A short wait between hops stops
+  // a resting mouse from bouncing it non-stop.
+  const nudge = (event, index) => {
+    const ball = bodiesRef.current[index];
+
+    if (!ball) return;
+    if (event.timeStamp - (lastNudgeRef.current[index] ?? -Infinity) < 500) {
+      return;
+    }
+
+    lastNudgeRef.current[index] = event.timeStamp;
+
+    const rect = event.currentTarget.getBoundingClientRect();
+    const side = event.clientX < rect.left + rect.width / 2 ? 1 : -1;
+
+    Matter.Body.setVelocity(ball, {
+      x: ball.velocity.x + side * NUDGE_SIDE,
+      y: -NUDGE_LIFT * Math.sqrt(logoScale),
+    });
+    Matter.Body.setAngularVelocity(ball, side * NUDGE_SPIN);
+  };
 
   return (
     <ul
@@ -172,8 +204,12 @@ const TechBalls = ({
           ref={(node) => {
             ballRefs.current[index] = node;
           }}
+          onPointerEnter={(event) => {
+            if (event.pointerType === "mouse") nudge(event, index);
+          }}
+          onPointerDown={(event) => nudge(event, index)}
           style={{ width: ballSize, height: ballSize }}
-          className="absolute top-0 left-0 flex items-center justify-center rounded-full bg-white/20 backdrop-blur-[10px] will-change-transform"
+          className="absolute top-0 left-0 flex cursor-pointer touch-manipulation items-center justify-center rounded-full bg-white/20 backdrop-blur-[10px] will-change-transform"
         >
           <Image
             src={logo}

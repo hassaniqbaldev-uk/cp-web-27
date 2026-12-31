@@ -140,9 +140,12 @@ const GrowthNeeds = () => {
             className="text-center"
             title={
               <>
-                Three plans, <br />
+                <span className="max-xl:inline-block max-xl:text-balance">
+                  Three plans, depending on
+                </span>{" "}
+                <br />
                 <span className="text-black/50 max-xl:inline-block max-xl:text-balance">
-                  depending on how much you want to change
+                  how much you want to change
                 </span>
               </>
             }

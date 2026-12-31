@@ -16,7 +16,7 @@ import TiltOnCursor from "../ui/TiltOnCursor";
 // contactLinks icons.
 const contactIcons = {
   email: "/icons/email-icon.svg",
-  phone: "/icons/phone-icon.svg",
+  phone: "/icons/phone-call-icon.svg",
   schedule: "/icons/schedule-icon.svg",
 };
 

@@ -45,23 +45,14 @@ const ServicePricing = ({
       priceNote,
       ctaLabel,
       ctaHref,
-      featured,
     } = plan;
 
     return (
       <div
         key={planId}
-        className={`flex h-full flex-col rounded-[20px] p-[15px] max-sm:p-[12px] ${
-          featured ? "bg-black" : "bg-white"
-        }`}
+        className="group flex h-full flex-col rounded-[20px] bg-white p-[15px] transition-colors duration-300 hover:bg-black max-sm:p-[12px]"
       >
-        <div
-          className={`flex h-[250px] flex-col justify-between rounded-[15px] p-[30px] max-xl:h-auto max-xl:gap-[40px] max-sm:gap-[36px] max-sm:p-[22px] ${
-            featured
-              ? "bg-[linear-gradient(135deg,#FFFFFF_45%,var(--color-blue)_100%)]"
-              : "bg-grey/60"
-          }`}
-        >
+        <div className="flex h-[250px] flex-col justify-between rounded-[15px] bg-[linear-gradient(135deg,#FFFFFF_45%,var(--color-blue)_100%)] p-[30px] max-xl:h-auto max-xl:gap-[40px] max-sm:gap-[36px] max-sm:p-[22px]">
           <div className="flex items-center justify-between gap-[10px]">
             <h3 className="text-[25px] leading-[27px] font-bold tracking-[-0.07em] whitespace-pre-line text-black max-sm:text-[22px] max-sm:leading-[25px]">
               {name}
@@ -104,11 +95,7 @@ const ServicePricing = ({
               key={key}
               className="grid grid-cols-[130px_1fr] items-start gap-[15px] max-sm:grid-cols-[105px_1fr] max-sm:gap-[10px]"
             >
-              <dt
-                className={`flex items-start gap-[10px] text-[16px] font-bold tracking-[-0.02em] max-sm:gap-[8px] max-sm:text-[15px] ${
-                  featured ? "text-white" : "text-black"
-                }`}
-              >
+              <dt className="flex items-start gap-[10px] text-[16px] font-bold tracking-[-0.02em] text-black transition-colors duration-300 group-hover:text-white max-sm:gap-[8px] max-sm:text-[15px]">
                 {/* Most rows use the pricing icon files; a few pages pass a react-icon. */}
                 {typeof Icon === "string" ? (
                   <Image
@@ -124,11 +111,7 @@ const ServicePricing = ({
                 {label}
               </dt>
 
-              <dd
-                className={`text-[14px] leading-[20px] tracking-[-0.02em] ${
-                  featured ? "text-white/80" : "text-text-body"
-                }`}
-              >
+              <dd className="text-text-body text-[14px] leading-[20px] tracking-[-0.02em] transition-colors duration-300 group-hover:text-white/80">
                 {plan[key]}
               </dd>
             </div>
@@ -138,9 +121,7 @@ const ServicePricing = ({
         <div className="mt-auto flex pt-[30px] max-sm:pt-[24px]">
           <Button
             href={ctaHref}
-            className={`w-full rounded-full px-[20px] py-[15px] text-[16px] font-extrabold tracking-[-0.02em] uppercase max-sm:py-[13px] max-sm:text-[15px] ${
-              featured ? "bg-white text-black" : "bg-black text-white"
-            }`}
+            className="w-full rounded-full bg-black px-[20px] py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase transition-colors duration-300 group-hover:bg-white group-hover:text-black max-sm:py-[13px] max-sm:text-[15px]"
           >
             {ctaLabel}
           </Button>

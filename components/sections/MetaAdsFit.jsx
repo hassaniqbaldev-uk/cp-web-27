@@ -36,7 +36,7 @@ const MetaAdsFit = () => {
                     {title}
                   </h3>
 
-                  <ul className="mt-[12px] list-disc pl-[27px] text-[18px] leading-[39px] tracking-[-0.02em] max-xl:leading-[28px] max-sm:pl-[20px] max-sm:text-[16px] max-sm:leading-[24px] max-xl:[&>li]:mt-[10px]">
+                  <ul className="mt-[12px] list-disc pl-[27px] text-[18px] leading-[28px] tracking-[-0.02em] max-sm:pl-[20px] max-sm:text-[16px] max-sm:leading-[24px] [&>li]:mt-[10px]">
                     {points.map((point) => (
                       <li key={point}>{point}</li>
                     ))}

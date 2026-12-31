@@ -18,7 +18,7 @@ const cards = printEventsPricing.map(({ id, piece, price, suffix, notes }) => (
 
     <div className="px-[20px] pt-[20px] pb-[24px]">
       <p className="text-[24px] leading-[30px] tracking-[-0.02em] text-black">
-        From <span className="text-blue">{price}</span> {suffix}
+        From <span className="text-blue font-bold">{price}</span> {suffix}
       </p>
 
       <p className="text-text-body mt-[8px] text-[16px] leading-[24px] tracking-[-0.02em]">
@@ -89,7 +89,9 @@ const PrintEventsPricing = () => {
                       </th>
 
                       <td className="border-r border-b border-black/20 px-[30px] text-[22px] leading-[30px] tracking-[-0.02em] text-black group-last:border-b-0">
-                        From <span className="text-blue">{price}</span> {suffix}
+                        From{" "}
+                        <span className="text-blue font-bold">{price}</span>{" "}
+                        {suffix}
                       </td>
 
                       <td className="text-text-body border-b border-black/20 pr-[20px] pl-[54px] text-[16px] leading-[23px] tracking-[-0.02em] group-last:border-b-0">

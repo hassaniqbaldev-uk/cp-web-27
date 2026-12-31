@@ -53,11 +53,12 @@ const chunkRows = (items) =>
     return rows;
   }, []);
 
-// Tabs with no projects yet are left out; they appear once a project uses them.
+// Hidden tabs and tabs with no projects yet are left out.
 const FILTER_TABS = workListingFilters.filter(
-  ({ id }) =>
-    id === "all" ||
-    workListingProjects.some((project) => project.category === id),
+  ({ id, hidden }) =>
+    !hidden &&
+    (id === "all" ||
+      workListingProjects.some((project) => project.category === id)),
 );
 
 const ProjectsGrid = ({ query = "" }) => {

@@ -5,11 +5,6 @@ import CircularTextButton from "../ui/CircularTextButton";
 import Starfield from "../ui/Starfield";
 import CaseStudy from "./CaseStudy";
 
-const labelClassName =
-  "bg-blue absolute z-10 rounded-[60px] px-[22px] py-[9px] text-[16px] leading-[24px] font-bold tracking-[-0.02em] text-white uppercase max-sm:px-[14px] max-sm:py-[6px] max-sm:text-[13px] max-sm:leading-[18px]";
-
-const phoneClassName = "h-auto w-[187px] max-sm:w-[130px]";
-
 const CroCaseStudy = () => {
   return (
     <div id="cro-case-study">
@@ -53,46 +48,11 @@ const CroCaseStudy = () => {
       </div>
 
       <CaseStudy
-        className="relative overflow-hidden bg-[#0D0B10] bg-[radial-gradient(90%_60%_at_50%_100%,#77757A_0%,rgba(119,117,122,0)_100%)] pt-[60px] pb-[190px] max-sm:pt-[50px] max-sm:pb-[100px]"
+        className="relative overflow-hidden bg-[#0D0B10] bg-[radial-gradient(90%_60%_at_50%_100%,#77757A_0%,rgba(119,117,122,0)_100%)] pt-[120px] pb-[190px] max-sm:pt-[80px] max-sm:pb-[100px]"
         background={
           <Starfield className="absolute bottom-[-50px] left-1/2 z-0 h-[260px] w-[1100px] -translate-x-1/2 mask-[radial-gradient(ellipse_at_center,#000_25%,transparent_72%)] max-sm:w-[500px]" />
         }
         stats={croCaseStudyStats}
-        media={
-          <div className="flex w-[585px] shrink-0 justify-center gap-[62px] max-sm:w-full max-sm:gap-[28px]">
-            <div className="relative">
-              <span
-                className={`top-[40px] left-[-70px] max-sm:top-[24px] max-sm:left-[-22px] ${labelClassName}`}
-              >
-                Before
-              </span>
-
-              <Image
-                src="/images/services/phone-before-cro-case-study.png"
-                alt="Product page on a phone before the changes"
-                width={187}
-                height={406}
-                className={phoneClassName}
-              />
-            </div>
-
-            <div className="relative">
-              <Image
-                src="/images/services/phone-after-cro-case-study.png"
-                alt="Product page on a phone after the changes"
-                width={187}
-                height={406}
-                className={phoneClassName}
-              />
-
-              <span
-                className={`right-[-70px] bottom-[35px] max-sm:right-[-22px] max-sm:bottom-[24px] ${labelClassName}`}
-              >
-                After
-              </span>
-            </div>
-          </div>
-        }
       />
     </div>
   );

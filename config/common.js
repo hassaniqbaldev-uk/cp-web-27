@@ -4795,6 +4795,40 @@ export const brandingCaseStudies = [
     href: "/work",
   },
   {
+    id: "homecare-living",
+    image: "/images/services/homecare-living-branding-case-study.png",
+    imageWidth: 1099,
+    imageHeight: 916,
+    imageAlt: "Homecare Living brand guidelines",
+    accent: "#B6A587",
+    title: "What we did and where it was rolled out.",
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+    quote: {
+      name: "John Smith",
+      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
+    },
+    ctaLabel: "See the full project",
+    href: "/work",
+  },
+  {
+    id: "chloes-cleaning-crew",
+    image: "/images/services/chloes-cleaning-crew-branding-case-study.png",
+    imageWidth: 1099,
+    imageHeight: 916,
+    imageAlt: "Chloe’s Cleaning Crew brand guidelines",
+    accent: "#3497FF",
+    title: "What we did and where it was rolled out.",
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+    quote: {
+      name: "John Smith",
+      text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
+    },
+    ctaLabel: "See the full project",
+    href: "/work",
+  },
+  {
     // Not in the Figma slider for now; remove draft to show it again.
     draft: true,
     id: "little-astro",

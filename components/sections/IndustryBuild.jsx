@@ -12,19 +12,19 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const BuildCard = ({ icon, title, description }) => (
-  <div className="group hover:bg-blue flex h-full min-h-[311px] flex-col rounded-[20px] bg-white p-[40px] transition-colors duration-300 ease-out max-xl:min-h-[260px] max-sm:min-h-0 max-sm:p-[30px]">
+  <div className="group hover:bg-blue active:bg-blue flex h-full min-h-[311px] flex-col rounded-[20px] bg-white p-[40px] transition-colors duration-300 ease-out max-xl:min-h-[260px] max-sm:min-h-0 max-sm:p-[30px]">
     <ColorIcon
       src={icon}
-      className="size-[60px] text-black transition-colors duration-300 ease-out group-hover:text-white max-sm:size-[48px]"
+      className="size-[60px] text-black transition-colors duration-300 ease-out group-hover:text-white group-active:text-white max-sm:size-[48px]"
     />
 
     {/* Pinned to the bottom so the text lines up across a row. */}
     <div className="mt-auto pt-[40px] max-sm:pt-[30px]">
-      <h3 className="text-[35px] leading-[46px] font-bold tracking-[-0.07em] text-black transition-colors duration-300 ease-out group-hover:text-white max-sm:text-[28px] max-sm:leading-[34px]">
+      <h3 className="text-[35px] leading-[46px] font-bold tracking-[-0.07em] text-black transition-colors duration-300 ease-out group-hover:text-white group-active:text-white max-sm:text-[28px] max-sm:leading-[34px]">
         {title}
       </h3>
 
-      <p className="text-text-body mt-[15px] text-[18px] leading-[23px] tracking-[-0.02em] transition-colors duration-300 ease-out group-hover:text-white max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[22px]">
+      <p className="text-text-body mt-[15px] text-[18px] leading-[23px] tracking-[-0.02em] transition-colors duration-300 ease-out group-hover:text-white group-active:text-white max-sm:mt-[10px] max-sm:text-[16px] max-sm:leading-[22px]">
         {description}
       </p>
     </div>

@@ -52,6 +52,7 @@ const WhoWeHelp = () => {
               icon,
               iconWidth,
               iconHeight,
+              iconClassName = "",
               title,
               description,
               hoverClassName,
@@ -68,11 +69,11 @@ const WhoWeHelp = () => {
                   width={iconWidth}
                   height={iconHeight}
                   draggable={false}
-                  className="shrink-0 max-sm:h-[46px] max-sm:w-auto max-sm:self-start"
+                  className={`shrink-0 max-sm:h-[46px] max-sm:w-auto max-sm:self-start ${iconClassName}`}
                 />
 
                 <div className="flex flex-col items-start max-sm:mt-[30px]">
-                  <h3 className="text-[35px] font-bold tracking-[-0.07em] text-white max-sm:text-[26px] max-sm:leading-[30px]">
+                  <h3 className="text-[35px] leading-[45px] font-bold tracking-[-0.07em] text-white max-sm:text-[26px] max-sm:leading-[35px]">
                     {title}
                   </h3>
 

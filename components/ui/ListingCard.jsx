@@ -21,14 +21,14 @@ const ListingCard = ({
 }) => (
   <Link
     href={href}
-    className={`group bg-grey hover:bg-blue flex h-full flex-col rounded-[20px] p-[40px] text-black transition-colors duration-300 ease-out select-none hover:text-white max-sm:p-[30px] ${className}`}
+    className={`group bg-grey hover:bg-blue active:bg-blue flex h-full flex-col rounded-[20px] p-[40px] text-black transition-colors duration-300 ease-out select-none hover:text-white active:text-white max-sm:p-[30px] ${className}`}
   >
     {/* Fixed-height slot, icons sit on its bottom edge as in the design. */}
     <span className="flex h-[55px] shrink-0 items-end">
       <ColorIcon
         src={icon}
         style={iconSize}
-        className={`text-black transition-colors duration-300 ease-out group-hover:text-white ${iconSize ? "" : "size-[50px]"}`}
+        className={`text-black transition-colors duration-300 ease-out group-hover:text-white group-active:text-white ${iconSize ? "" : "size-[50px]"}`}
       />
     </span>
 
@@ -53,7 +53,7 @@ const ListingCard = ({
     {/* Pinned to the bottom so the rules line up across a row. */}
     <div className="mt-auto pt-[24px]">
       <div
-        className={`flex gap-[15px] border-t border-black/20 pt-[21px] transition-colors duration-300 ease-out group-hover:border-white/20 ${
+        className={`flex gap-[15px] border-t border-black/20 pt-[21px] transition-colors duration-300 ease-out group-hover:border-white/20 group-active:border-white/20 ${
           footerText || ctaLabel ? "justify-between" : "justify-end"
         } ${ctaLabel ? "items-center" : "items-start"}`}
       >
@@ -73,11 +73,11 @@ const ListingCard = ({
           </div>
         )}
 
-        <span className="group-hover:text-blue flex size-[45px] shrink-0 items-center justify-center rounded-full bg-white text-black transition-colors duration-300 ease-out">
+        <span className="group-hover:text-blue group-active:text-blue flex size-[45px] shrink-0 items-center justify-center rounded-full bg-white text-black transition-colors duration-300 ease-out">
           <ArrowUpRight
             size={18}
             strokeWidth={2.5}
-            className="transition-[rotate] duration-300 ease-out group-hover:rotate-45"
+            className="transition-[rotate] duration-300 ease-out group-hover:rotate-45 group-active:rotate-45"
           />
         </span>
       </div>

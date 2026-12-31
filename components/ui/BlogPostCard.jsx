@@ -110,14 +110,14 @@ const BlogPostCard = ({
         )}
 
         {readLabel && (
-          <span className="group-hover:bg-dark-pink mt-[35px] inline-flex items-center justify-center gap-[10px] rounded-[60px] bg-white px-[30px] py-[15px] text-[18px] leading-[23px] font-extrabold tracking-[-0.02em] text-black uppercase transition-colors duration-300 ease-out group-hover:text-white max-sm:mt-[24px] max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[16px]">
+          <span className="group-hover:bg-dark-pink group-active:bg-dark-pink mt-[35px] inline-flex items-center justify-center gap-[10px] rounded-[60px] bg-white px-[30px] py-[15px] text-[18px] leading-[23px] font-extrabold tracking-[-0.02em] text-black uppercase transition-colors duration-300 ease-out group-hover:text-white group-active:text-white max-sm:mt-[24px] max-sm:px-[24px] max-sm:py-[12px] max-sm:text-[16px]">
             {readLabel}
             <Image
               src="/icons/arrow-load-more-work.svg"
               alt=""
               width={9.71}
               height={9.71}
-              className="shrink-0 rotate-180 transition-[filter] duration-300 group-hover:invert"
+              className="shrink-0 rotate-180 transition-[filter] duration-300 group-hover:invert group-active:invert"
             />
           </span>
         )}

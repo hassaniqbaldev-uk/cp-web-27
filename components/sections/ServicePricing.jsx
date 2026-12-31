@@ -50,7 +50,7 @@ const ServicePricing = ({
     return (
       <div
         key={planId}
-        className="group flex h-full flex-col rounded-[20px] bg-white p-[15px] transition-colors duration-300 hover:bg-black max-sm:p-[12px]"
+        className="group flex h-full flex-col rounded-[20px] bg-white p-[15px] transition-colors duration-300 hover:bg-black active:bg-black max-sm:p-[12px]"
       >
         <div className="flex h-[250px] flex-col justify-between rounded-[15px] bg-[linear-gradient(135deg,#FFFFFF_45%,var(--color-blue)_100%)] p-[30px] max-xl:h-auto max-xl:gap-[40px] max-sm:gap-[36px] max-sm:p-[22px]">
           <div className="flex items-center justify-between gap-[10px]">
@@ -95,7 +95,7 @@ const ServicePricing = ({
               key={key}
               className="grid grid-cols-[130px_1fr] items-start gap-[15px] max-sm:grid-cols-[105px_1fr] max-sm:gap-[10px]"
             >
-              <dt className="flex items-start gap-[10px] text-[16px] font-bold tracking-[-0.02em] text-black transition-colors duration-300 group-hover:text-white max-sm:gap-[8px] max-sm:text-[15px]">
+              <dt className="flex items-start gap-[10px] text-[16px] font-bold tracking-[-0.02em] text-black transition-colors duration-300 group-hover:text-white group-active:text-white max-sm:gap-[8px] max-sm:text-[15px]">
                 {/* Most rows use the pricing icon files; a few pages pass a react-icon. */}
                 {typeof Icon === "string" ? (
                   <Image
@@ -111,7 +111,7 @@ const ServicePricing = ({
                 {label}
               </dt>
 
-              <dd className="text-text-body text-[14px] leading-[20px] tracking-[-0.02em] transition-colors duration-300 group-hover:text-white/80">
+              <dd className="text-text-body text-[14px] leading-[20px] tracking-[-0.02em] transition-colors duration-300 group-hover:text-white/80 group-active:text-white/80">
                 {plan[key]}
               </dd>
             </div>
@@ -121,7 +121,7 @@ const ServicePricing = ({
         <div className="mt-auto flex pt-[30px] max-sm:pt-[24px]">
           <Button
             href={ctaHref}
-            className="w-full rounded-full bg-black px-[20px] py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase transition-colors duration-300 group-hover:bg-white group-hover:text-black max-sm:py-[13px] max-sm:text-[15px]"
+            className="w-full rounded-full bg-black px-[20px] py-[15px] text-[16px] font-extrabold tracking-[-0.02em] text-white uppercase transition-colors duration-300 group-hover:bg-white group-hover:text-black group-active:bg-white group-active:text-black max-sm:py-[13px] max-sm:text-[15px]"
           >
             {ctaLabel}
           </Button>

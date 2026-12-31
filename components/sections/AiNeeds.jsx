@@ -12,7 +12,7 @@ const AiNeeds = () => {
   const cards = aiNeeds.map(({ id, icon, title, description, cta }) => (
     <div
       key={id}
-      className="group/card bg-grey/60 hover:bg-blue mt-[60px] flex min-h-[376px] w-[380px] flex-col items-start rounded-[20px] p-[30px] text-black transition-[background-color,color,translate] duration-500 ease-out hover:text-white max-xl:mt-0 max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[22px] xl:hover:-translate-y-[60px]"
+      className="group/card bg-grey/60 hover:bg-blue active:bg-blue mt-[60px] flex min-h-[376px] w-[380px] flex-col items-start rounded-[20px] p-[30px] text-black transition-[background-color,color,translate] duration-500 ease-out hover:text-white active:text-white max-xl:mt-0 max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[22px] xl:hover:-translate-y-[60px]"
     >
       <span className="flex size-[76px] shrink-0 items-center justify-center rounded-full bg-white max-sm:size-[60px]">
         <ColorIcon

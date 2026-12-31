@@ -612,62 +612,138 @@ export const serviceDisciplines = [
   },
 ];
 
+// One card per industry page. Hover colours cycle pink, blue, orange so no
+// two neighbours match, even where the marquee loops back to the start.
 export const whoWeHelpCards = [
   {
-    id: "sme-founders",
-    // No single industry page fits, so this goes to the industries listing.
-    href: "/industries",
-    icon: "/images/home/sme-founders-icon.svg",
-    iconWidth: 59,
-    iconHeight: 59,
+    id: "recruitment-staffing",
+    href: "/industries/recruitment-staffing",
+    icon: "/images/common/stat-icons/team.svg",
+    iconWidth: 54,
+    iconHeight: 54,
     title: (
       <>
-        SME <br /> Founders
+        Recruitment <br /> and staffing
       </>
     ),
-    description: "A website that brings in enquiries, not just compliments.",
-    hoverClassName: "hover:bg-orange active:bg-orange",
-  },
-  {
-    id: "ecommerce-brands",
-    href: "/industries/ecommerce-retail",
-    icon: "/images/home/ecommerce-brands-icon.svg",
-    iconWidth: 53,
-    iconHeight: 60,
-    title: (
-      <>
-        Ecommerce <br /> brands
-      </>
-    ),
-    description: "Shopify and WooCommerce stores built around the checkout.",
+    description:
+      "Sites that win clients and candidates, with jobs that are easy to find.",
     hoverClassName: "hover:bg-dark-pink active:bg-dark-pink",
   },
   {
-    id: "non-profit-charity",
-    href: "/industries/charities-non-profits",
-    icon: "/images/home/non-profits-icon.svg",
-    iconWidth: 59,
-    iconHeight: 51,
-    title: (
-      <>
-        Non-profit <br /> and charity
-      </>
-    ),
-    description: "Accessible sites and campaigns that help you raise more.",
-    hoverClassName: "hover:bg-blue active:bg-blue",
-  },
-  {
-    id: "b2b-services",
-    href: "/industries/tech-b2b",
-    icon: "/images/home/b2b-services-icon.svg",
+    id: "ecommerce-retail",
+    href: "/industries/ecommerce-retail",
+    icon: "/images/common/stat-icons/basket.svg",
     iconWidth: 48,
     iconHeight: 54,
     title: (
       <>
-        B2B <br /> services
+        Ecommerce <br /> and retail
       </>
     ),
-    description: "Sites that turn expertise into qualified leads.",
+    description: "Shopify and WooCommerce shops built around the checkout.",
+    hoverClassName: "hover:bg-blue active:bg-blue",
+  },
+  {
+    id: "trades-home-services",
+    href: "/industries/trades-home-services",
+    icon: "/images/industries/house.svg",
+    iconWidth: 49,
+    iconHeight: 50,
+    // Only a black version exists, so it is inverted to white.
+    iconClassName: "invert",
+    title: (
+      <>
+        Trades and <br /> home services
+      </>
+    ),
+    description: "Quote forms and local pages that get the phone ringing.",
+    hoverClassName: "hover:bg-orange active:bg-orange",
+  },
+  {
+    id: "health-wellbeing",
+    href: "/industries/health-wellbeing",
+    icon: "/images/common/stat-icons/heart.svg",
+    iconWidth: 54,
+    iconHeight: 54,
+    title: (
+      <>
+        Health and <br /> wellbeing
+      </>
+    ),
+    description: "Calm, clear sites with booking that works on any phone.",
+    hoverClassName: "hover:bg-dark-pink active:bg-dark-pink",
+  },
+  {
+    id: "consultants-professional-services",
+    href: "/industries/consultants-professional-services",
+    icon: "/images/common/stat-icons/chat.svg",
+    iconWidth: 54,
+    iconHeight: 54,
+    title: (
+      <>
+        Professional <br /> services
+      </>
+    ),
+    description: "Clear, compliant sites with every enquiry sent to your CRM.",
+    hoverClassName: "hover:bg-blue active:bg-blue",
+  },
+  {
+    id: "tech-b2b",
+    href: "/industries/tech-b2b",
+    icon: "/images/common/stat-icons/gear.svg",
+    iconWidth: 54,
+    iconHeight: 54,
+    title: (
+      <>
+        Tech <br /> and B2B
+      </>
+    ),
+    description: "Complex products explained simply, and better demo requests.",
+    hoverClassName: "hover:bg-orange active:bg-orange",
+  },
+  {
+    id: "charities-non-profits",
+    href: "/industries/charities-non-profits",
+    icon: "/images/common/stat-icons/care.svg",
+    iconWidth: 60,
+    iconHeight: 52,
+    title: (
+      <>
+        Charities and <br /> non-profits
+      </>
+    ),
+    description: "Accessible sites that grow sign-ups, donations and support.",
+    hoverClassName: "hover:bg-dark-pink active:bg-dark-pink",
+  },
+  {
+    id: "travel-hospitality",
+    href: "/industries/travel-hospitality",
+    icon: "/images/industries/plane.svg",
+    iconWidth: 61,
+    iconHeight: 45,
+    // Only a black version exists, so it is inverted to white.
+    iconClassName: "invert",
+    title: (
+      <>
+        Travel and <br /> hospitality
+      </>
+    ),
+    description: "More direct bookings and less paid to booking sites.",
+    hoverClassName: "hover:bg-blue active:bg-blue",
+  },
+  {
+    id: "driving-schools",
+    href: "/industries/driving-schools",
+    icon: "/images/common/stat-icons/car.svg",
+    iconWidth: 54,
+    iconHeight: 54,
+    title: (
+      <>
+        Driving <br /> schools
+      </>
+    ),
+    description: "Price checks and area pages that fill the diary.",
     hoverClassName: "hover:bg-orange active:bg-orange",
   },
 ];

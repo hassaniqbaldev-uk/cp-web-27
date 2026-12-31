@@ -8,19 +8,19 @@ import ColorIcon from "../ui/ColorIcon";
 const cards = croNeeds.map(({ id, icon, title, description, className }) => (
   <div
     key={id}
-    className={`group bg-grey/60 hover:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white ${className} max-xl:mt-0! max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[26px]`}
+    className={`group bg-grey/60 hover:bg-dark-pink active:bg-dark-pink flex min-h-[347px] w-[380px] flex-col items-start rounded-[20px] p-[45px] text-black transition-colors duration-300 ease-out hover:text-white active:text-white ${className} max-xl:mt-0! max-xl:h-full max-xl:min-h-0 max-xl:w-full max-sm:p-[26px]`}
   >
     <ColorIcon
       soft
       src={icon}
-      className="size-[50px] text-black transition-colors duration-300 ease-out group-hover:text-white max-sm:size-[40px]"
+      className="size-[50px] text-black transition-colors duration-300 ease-out group-hover:text-white group-active:text-white max-sm:size-[40px]"
     />
 
     <h3 className="mt-[50px] text-[35px] leading-[35px] font-bold tracking-[-0.07em] whitespace-pre-line max-sm:mt-[30px] max-sm:text-[28px] max-sm:leading-[30px]">
       {title}
     </h3>
 
-    <p className="text-text-body mt-[20px] text-[18px] leading-[23px] tracking-[-0.02em] transition-colors duration-300 ease-out group-hover:text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[22px]">
+    <p className="text-text-body mt-[20px] text-[18px] leading-[23px] tracking-[-0.02em] transition-colors duration-300 ease-out group-hover:text-white group-active:text-white max-sm:mt-[14px] max-sm:text-[16px] max-sm:leading-[22px]">
       {description}
     </p>
   </div>

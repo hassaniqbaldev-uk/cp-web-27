@@ -120,7 +120,6 @@ export default function VerticalDragMarquee({
 
       const onPointerDown = (event) => {
         if (pointerId !== null || !event.isPrimary) return;
-        if (event.pointerType === "touch") return;
 
         pointerId = event.pointerId;
         lastY = event.clientY;
@@ -224,7 +223,9 @@ export default function VerticalDragMarquee({
       ref={viewportRef}
       className={
         [
-          "cursor-ns-resize touch-pan-y overflow-hidden select-none [&_a]:cursor-pointer",
+          // touch-none so a finger drags the cards instead of scrolling the
+          // page (the page still scrolls from either side of the column).
+          "cursor-ns-resize touch-none overflow-hidden select-none [&_a]:cursor-pointer",
           className,
         ]
           .filter(Boolean)

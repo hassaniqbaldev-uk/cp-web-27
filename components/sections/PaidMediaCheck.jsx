@@ -43,7 +43,7 @@ const PaidMediaCheck = () => {
             </div>
 
             <Image
-              src="/images/services/mismatch-paid-media-check.png"
+              src="/images/services/mismatch-ad-store-paid-media-check.png"
               alt="An ad and a homepage that don’t match on visuals or message"
               width={646}
               height={309}

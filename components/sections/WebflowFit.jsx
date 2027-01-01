@@ -7,12 +7,15 @@ import PhoneSlider from "../ui/PhoneSlider";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
+// Images are hidden for now; set to true to bring them back.
+const showImages = false;
+
 // Tablets and phones drop the big shadows, since the slider would clip them.
 const cards = webflowFit.map(
   ({ id, title, points, image, imageAlt, className, iconClassName }) => (
     <div
       key={id}
-      className={`relative flex min-h-[671px] flex-col rounded-[20px] px-[60px] pt-[70px] pb-[62px] before:absolute before:inset-0 before:-z-10 before:rounded-[20px] ${className} max-xl:h-full max-xl:min-h-0 max-xl:px-[45px] max-xl:pt-[50px] max-xl:pb-[45px] max-xl:before:shadow-none max-sm:px-[22px] max-sm:pt-[36px] max-sm:pb-[24px]`}
+      className={`relative flex ${showImages ? "min-h-[671px]" : "flex-1"} flex-col rounded-[20px] px-[60px] pt-[70px] pb-[62px] before:absolute before:inset-0 before:-z-10 before:rounded-[20px] ${className} max-xl:h-full max-xl:min-h-0 max-xl:px-[45px] max-xl:pt-[50px] max-xl:pb-[45px] max-xl:before:shadow-none max-sm:px-[22px] max-sm:pt-[36px] max-sm:pb-[24px]`}
     >
       <h3 className="text-[45px] leading-[50px] font-bold tracking-[-0.06em] whitespace-nowrap max-xl:whitespace-normal max-sm:text-[28px] max-sm:leading-[32px]">
         {title}
@@ -47,13 +50,15 @@ const cards = webflowFit.map(
         ))}
       </ul>
 
-      <Image
-        src={image}
-        alt={imageAlt}
-        width={464}
-        height={253}
-        className="mt-auto h-auto w-[464px] max-w-full max-xl:self-center max-xl:pt-[35px] max-sm:w-full max-sm:pt-[24px]"
-      />
+      {showImages && (
+        <Image
+          src={image}
+          alt={imageAlt}
+          width={464}
+          height={253}
+          className="mt-auto h-auto w-[464px] max-w-full max-xl:self-center max-xl:pt-[35px] max-sm:w-full max-sm:pt-[24px]"
+        />
+      )}
     </div>
   ),
 );

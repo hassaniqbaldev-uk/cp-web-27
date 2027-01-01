@@ -27,7 +27,7 @@ const WoocommerceCheck = () => {
 
               <div className="flex items-start max-sm:flex-col max-sm:items-stretch max-sm:gap-[20px]">
                 <Image
-                  src="/images/services/browser-woocommerce-check.png"
+                  src="/images/services/browser-footcare-product-woocommerce-check.png"
                   alt="Example made-to-measure product page in a browser"
                   width={362}
                   height={303}
@@ -42,14 +42,14 @@ const WoocommerceCheck = () => {
 
                         <span className="z-10 mr-[-4px] ml-[-4px] size-[8px] shrink-0 rounded-full bg-white max-sm:hidden" />
 
-                        <div className="flex h-[76px] w-[192px] items-center gap-[13px] rounded-[15px] bg-white px-[14px] max-sm:h-[60px] max-sm:w-full max-sm:gap-[12px] max-sm:rounded-[12px] max-sm:px-[10px]">
+                        <div className="flex h-[76px] w-[192px] items-center gap-[13px] rounded-[16.5px] bg-white px-[14px] max-sm:h-[60px] max-sm:w-full max-sm:gap-[12px] max-sm:rounded-[12px] max-sm:px-[10px]">
                           <span
-                            className={`flex size-[48px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[40px] ${iconClassName}`}
+                            className={`flex size-[47px] shrink-0 items-center justify-center rounded-full text-white max-sm:size-[40px] ${iconClassName}`}
                           >
-                            <Icon size={22} />
+                            <Icon className="size-[16px] max-sm:size-[20px]" />
                           </span>
 
-                          <span className="text-[14px] leading-[17px] font-medium tracking-[-0.02em] whitespace-pre-line text-black max-sm:text-[15px] max-sm:leading-[18px] max-sm:whitespace-normal">
+                          <span className="text-[15px] leading-[17.67px] font-medium tracking-[-0.03em] whitespace-pre-line text-black max-sm:text-[15px] max-sm:leading-[18px] max-sm:whitespace-normal">
                             {title}
                           </span>
                         </div>

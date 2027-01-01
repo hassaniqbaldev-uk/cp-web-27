@@ -66,8 +66,8 @@ const GrowthCheck = () => {
                 </svg>
 
                 <Image
-                  src="/images/services/browser-store-growth-check.png"
-                  alt="Example online store page in a browser"
+                  src="/images/services/browser-safari-growth-check.png"
+                  alt="Ndifo safari website shown in a browser"
                   width={269}
                   height={299}
                   className="col-start-1 row-start-1 mt-[49px] ml-[178px] h-[299px] w-[269px] object-contain max-lg:col-span-2 max-lg:mx-auto max-lg:mt-0 max-lg:mb-[10px] max-lg:h-auto max-sm:w-[230px]"
@@ -82,15 +82,15 @@ const GrowthCheck = () => {
                       ({ id: itemId, icon: Icon, iconClassName, title }) => (
                         <li
                           key={itemId}
-                          className="flex h-[55px] items-center gap-[10px] rounded-[15px] bg-white px-[11px] max-sm:h-[52px] max-sm:gap-[8px] max-sm:rounded-[12px] max-sm:px-[8px]"
+                          className="flex h-[54px] items-center gap-[10px] rounded-[11.73px] bg-white px-[11px] max-sm:h-[52px] max-sm:gap-[8px] max-sm:rounded-[12px] max-sm:px-[8px]"
                         >
                           <span
                             className={`flex size-[34px] shrink-0 items-center justify-center rounded-full text-white ${iconClassName}`}
                           >
-                            <Icon size={17} />
+                            <Icon size={18} />
                           </span>
 
-                          <span className="text-[12px] leading-[13px] font-medium tracking-[-0.02em] text-black max-sm:text-[13px] max-sm:leading-[15px]">
+                          <span className="text-[11.73px] leading-[12.57px] font-medium tracking-[-0.03em] text-black max-sm:text-[13px] max-sm:leading-[15px]">
                             {title}
                           </span>
                         </li>

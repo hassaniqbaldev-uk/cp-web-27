@@ -10,11 +10,13 @@ const ItemCard = ({ title, description, className = "" }) => (
   <div
     className={`border-grey flex flex-col rounded-[20px] border p-[30px] max-sm:p-[24px] ${className}`}
   >
-    <h3 className="text-[22px] font-bold tracking-[-0.02em] text-black">
+    {/* Titles take two lines' height and wrap evenly, so every description
+        starts on the same line across the row. */}
+    <h3 className="min-h-[56px] text-[22px] leading-[28px] font-bold tracking-[-0.02em] text-balance text-black max-sm:min-h-0">
       {title}
     </h3>
 
-    <p className="text-text-body mt-[20px] text-[16px] leading-[24px] tracking-[-0.02em] max-sm:mt-[12px]">
+    <p className="text-text-body mt-[16px] text-[16px] leading-[24px] tracking-[-0.02em] text-pretty max-sm:mt-[12px]">
       {description}
     </p>
   </div>

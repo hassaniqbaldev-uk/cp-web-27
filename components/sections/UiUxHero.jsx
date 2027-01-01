@@ -99,7 +99,10 @@ const UiUxHero = () => {
             <div className="relative h-[487px] w-[652px] shrink-0 max-xl:mx-auto max-sm:aspect-[652/487] max-sm:h-auto max-sm:w-full">
               <span className="pointer-events-none absolute top-[-130px] left-[60px] size-[450px] rounded-full bg-white/30 blur-[100px] max-sm:top-[-60px] max-sm:left-[30px] max-sm:size-[230px] max-sm:blur-[60px]" />
 
-              <ul className="gradient-border absolute top-[-8px] left-[488px] flex w-[76px] flex-col items-center gap-[7px] rounded-[15px] bg-white/15 py-[11px] backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] max-sm:top-[-4%] max-sm:left-[74.8%] max-sm:z-10 max-sm:w-[42px] max-sm:gap-[4px] max-sm:rounded-[10px] max-sm:py-[6px]">
+              {/* Sits behind the laptop, as in Figma. The mockup fades out
+                  slightly, so the rail is cut along the edge of the deck and
+                  hand; otherwise the Canva tile shows through the fingers. */}
+              <ul className="gradient-border absolute top-[-8px] left-[488px] flex w-[76px] flex-col items-center gap-[7px] rounded-[15px] bg-white/15 py-[11px] backdrop-blur-[20px] [--gradient-border-image:linear-gradient(148.35deg,rgba(255,255,255,0)_11.97%,rgba(255,255,255,0.5)_39.82%,rgba(255,255,255,0)_59.85%)] [--gradient-border-width:1.24px] [clip-path:polygon(0_0,100%_0,100%_92.3%,97.4%_92.3%,94.7%_92.3%,92.1%_92.3%,89.5%_92.3%,86.8%_92.3%,84.2%_92.6%,81.6%_92.6%,78.9%_92.9%,76.3%_92.9%,73.7%_92.9%,71.1%_93.2%,68.4%_93.2%,65.8%_93.2%,63.2%_93.2%,60.5%_92.9%,57.9%_92.9%,55.3%_92.9%,52.6%_92.9%,50%_92.9%,47.4%_92.9%,44.7%_93.2%,42.1%_94.8%,39.5%_94.8%,36.8%_94.8%,34.2%_94.5%,31.6%_94.2%,28.9%_94.2%,26.3%_93.9%,23.7%_93.5%,21.1%_93.2%,18.4%_92.9%,15.8%_92.9%,13.2%_92.6%,10.5%_92.3%,7.9%_91.9%,5.3%_91.6%,2.6%_91.6%,0%_91.3%)] max-sm:top-[-4%] max-sm:left-[74.8%] max-sm:z-10 max-sm:w-[42px] max-sm:gap-[4px] max-sm:rounded-[10px] max-sm:py-[6px]">
                 {uiUxHeroTools.map(({ id, icon, iconAlt }) => (
                   <li
                     key={id}

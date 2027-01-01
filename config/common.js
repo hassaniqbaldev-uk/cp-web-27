@@ -3412,6 +3412,8 @@ export const shopifyProjects = [
     href: "/work",
   },
   {
+    // Hidden for now; remove draft to show it.
+    draft: true,
     id: "project-2",
     image: "/images/services/project-2-shopify-projects.png",
     imageWidth: 1120,

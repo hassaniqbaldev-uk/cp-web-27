@@ -29,9 +29,9 @@ const MetaAdsOffer = () => {
                 so the image sits inside the panel. Tablets and phones put it
                 under the text. */}
             <Image
-              src="/images/services/posts-meta-ads-offer.png"
+              src="/images/services/posts-driveuk-meta-ads-offer.png"
               alt="Example Drive UK ads as Instagram posts"
-              width={1080}
+              width={1081}
               height={796}
               className="h-auto w-[540px] shrink-0 max-xl:max-w-full max-xl:self-center"
             />

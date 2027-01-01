@@ -1,4 +1,4 @@
-import { woocommerceIncluded } from "@/config/common";
+import { woocommerceIncluded, smokeyCarterHero } from "@/config/common";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import CircularTextButton from "../ui/CircularTextButton";
@@ -91,7 +91,10 @@ const WoocommerceIncluded = () => {
 
           <div className="absolute top-[85px] left-1/2 ml-[395px] max-xl:top-[0px] max-xl:right-[40px] max-xl:left-auto max-xl:ml-0 max-lg:right-[24px] max-sm:top-[-24px] max-sm:right-[20px]">
             <CircularTextButton
-              href="/work"
+              href={smokeyCarterHero.ctaHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit The Smokey Carter live site"
               image="/images/services/circular-text-live-site-ui-ux-process.png"
               imageWidth={130}
               imageHeight={130}

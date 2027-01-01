@@ -41,6 +41,99 @@ html {
   scroll-padding-top: 120px;
 }
 
+/* Mega menu icons that build part by part when the panel opens (see
+   components/ui/MenuIconBuild.jsx). --part orders the pieces inside an icon,
+   --turn ripples the icons down the list. Skipped for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  [class*="menu-build-"] {
+    transform-box: fill-box;
+    animation: 0.9s cubic-bezier(0.22, 1, 0.36, 1)
+      calc(var(--part, 0) * 0.09s + var(--turn, 0) * 0.08s) backwards;
+  }
+
+  /* Grows up from its bottom edge. */
+  .menu-build-rise {
+    animation-name: menu-build-rise;
+    transform-origin: 50% 100%;
+  }
+
+  /* Swings up from its bottom-left corner. */
+  .menu-build-swing {
+    animation-name: menu-build-swing;
+    transform-origin: 0 100%;
+  }
+
+  /* Grows from its centre. */
+  .menu-build-grow {
+    animation-name: menu-build-grow;
+    transform-origin: 50% 50%;
+  }
+
+  /* Spins in from its centre. */
+  .menu-build-turn {
+    animation-name: menu-build-turn;
+    transform-origin: 50% 50%;
+  }
+
+  /* Drops in from just above. */
+  .menu-build-drop {
+    animation-name: menu-build-drop;
+  }
+
+  /* Comes up from just below. */
+  .menu-build-lift {
+    animation-name: menu-build-lift;
+  }
+
+  /* Draws a line like a pen (the path has pathLength="1"). */
+  .menu-build-draw {
+    animation-name: menu-build-draw;
+    stroke-dasharray: 1;
+  }
+}
+
+@keyframes menu-build-rise {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes menu-build-swing {
+  from {
+    transform: rotate(40deg) scale(0.2);
+  }
+}
+
+@keyframes menu-build-grow {
+  from {
+    transform: scale(0);
+  }
+}
+
+@keyframes menu-build-turn {
+  from {
+    transform: rotate(-120deg) scale(0);
+  }
+}
+
+@keyframes menu-build-drop {
+  from {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes menu-build-lift {
+  from {
+    transform: translateY(8px);
+  }
+}
+
+@keyframes menu-build-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
 body {
   font-family: var(--font-body);
   color: var(--color-text-body);

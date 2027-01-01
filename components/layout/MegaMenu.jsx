@@ -2,6 +2,11 @@
 
 import BookCallButton from "@/components/ui/BookCallButton";
 import ColorIcon from "@/components/ui/ColorIcon";
+import MenuIconBuild, {
+  BuildIcon,
+  hasBuildIcon,
+  preloadBuildIcons,
+} from "@/components/ui/MenuIconBuild";
 import {
   Popover,
   PopoverContent,
@@ -19,6 +24,9 @@ const POINTER_WIDTH = 29.584;
 // Items per row in the right-hand panel.
 const COLUMNS = 2;
 
+const TICK_ICON = "/icons/menu-circle-tick.svg";
+const ALL_INDUSTRIES_ICON = "/images/common/stat-icons/layout.svg";
+
 // How far the page may move (a smooth-scroll glide finishing, say) before
 // an open panel closes.
 const CLOSE_SCROLL = 10;
@@ -32,6 +40,12 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
   const [open, setOpen] = useState(false);
   const [activeId, setActiveId] = useState(categories[0].id);
   const [pointerLeft, setPointerLeft] = useState(null);
+  // Bumped on hover so that group's icons remount and build again. Keyed by
+  // group id, or by page link for a single page icon.
+  const [replays, setReplays] = useState({});
+
+  const replay = (id) =>
+    setReplays((counts) => ({ ...counts, [id]: (counts[id] ?? 0) + 1 }));
 
   const labelRef = useRef(null);
   const popupRef = useRef(null);
@@ -48,6 +62,22 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
   }, []);
 
   const active = categories.find(({ id }) => id === activeId);
+
+  // Load the icons in the background so they build the first time it opens.
+  useEffect(() => {
+    const icons = categories.flatMap(({ icon, items }) =>
+      menu.layout === "sectors"
+        ? [{ src: icon }]
+        : (items ?? []).map((item) => ({ src: item.icon, tint: true })),
+    );
+
+    if (menu.layout === "sectors")
+      icons.push({ src: TICK_ICON }, { src: ALL_INDUSTRIES_ICON, tint: true });
+
+    const timer = setTimeout(() => preloadBuildIcons(icons), 1000);
+
+    return () => clearTimeout(timer);
+  }, [categories, menu.layout]);
 
   // The panel is centred under the header, so point the pointer at the
   // Services label. Work out the panel's left edge from the header and the
@@ -144,13 +174,18 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
               cta={cta}
               activeId={activeId}
               setActiveId={setActiveId}
+              replays={replays}
+              replay={replay}
               close={close}
             />
           ) : (
             <>
               <ul className="flex w-[414px] shrink-0 flex-col gap-[20px] pt-[10px]">
                 {categories.map(
-                  ({ id, title, description, icon, iconWidth, iconHeight }) => {
+                  (
+                    { id, title, description, icon, iconWidth, iconHeight },
+                    index,
+                  ) => {
                     const isActive = id === activeId;
 
                     return (
@@ -158,8 +193,14 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                         <button
                           type="button"
                           aria-pressed={isActive}
-                          onClick={() => setActiveId(id)}
-                          onMouseEnter={() => setActiveId(id)}
+                          onClick={() => {
+                            setActiveId(id);
+                            replay(id);
+                          }}
+                          onMouseEnter={() => {
+                            setActiveId(id);
+                            replay(id);
+                          }}
                           onFocus={() => setActiveId(id)}
                           className={`flex h-[104px] w-full cursor-pointer items-center gap-[15px] rounded-[20px] p-[20px] text-left transition-colors duration-300 ${
                             isActive
@@ -168,7 +209,15 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                           }`}
                         >
                           <span className="relative isolate flex size-[64px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white">
-                            {typeof icon === "string" ? (
+                            {hasBuildIcon(icon) ? (
+                              <MenuIconBuild
+                                key={replays[id] ?? 0}
+                                src={icon}
+                                width={iconWidth}
+                                height={iconHeight}
+                                turn={index}
+                              />
+                            ) : typeof icon === "string" ? (
                               <Image
                                 src={icon}
                                 alt=""
@@ -260,12 +309,24 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
                                 <Link
                                   href={href}
                                   onClick={close}
+                                  onMouseEnter={() => replay(href)}
                                   className="group/item flex items-start gap-[15px]"
                                 >
                                   <span className="group-hover/item:bg-blue flex size-[47.621px] shrink-0 items-center justify-center rounded-full bg-white transition-colors duration-300 group-hover/item:text-white">
-                                    <ColorIcon
+                                    {/* Builds again when its group or the
+                                        page itself is hovered. */}
+                                    <BuildIcon
+                                      key={`${replays[id] ?? 0}-${replays[href] ?? 0}`}
                                       src={itemIcon}
+                                      tint
+                                      turn={index}
                                       className="size-[22px]"
+                                      fallback={
+                                        <ColorIcon
+                                          src={itemIcon}
+                                          className="size-[22px]"
+                                        />
+                                      }
                                     />
                                   </span>
 
@@ -330,13 +391,19 @@ const SectorsPanel = ({
   cta,
   activeId,
   setActiveId,
+  replays,
+  replay,
   close,
 }) => (
   <>
     <ul className="flex w-[414px] shrink-0 flex-col gap-[12px] py-[10px]">
       {categories.map(
-        ({ id, title, href, icon, iconWidth, iconHeight, iconInvert }) => {
+        (
+          { id, title, href, icon, iconWidth, iconHeight, iconInvert },
+          index,
+        ) => {
           const isActive = id === activeId;
+          const iconClassName = `w-auto max-w-[24px] object-contain ${iconInvert ? "invert" : ""}`;
 
           return (
             <li key={id}>
@@ -344,20 +411,32 @@ const SectorsPanel = ({
               <Link
                 href={href}
                 onClick={close}
-                onMouseEnter={() => setActiveId(id)}
+                onMouseEnter={() => {
+                  setActiveId(id);
+                  replay(id);
+                }}
                 onFocus={() => setActiveId(id)}
                 className={`flex h-[56.393px] w-full cursor-pointer items-center gap-[13px] rounded-[15px] px-[10px] text-left text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] transition-colors duration-300 ${
                   isActive ? "bg-blue text-white" : "bg-[#F3F3F3] text-black"
                 }`}
               >
                 <span className="relative isolate flex size-[36.393px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white">
-                  <Image
+                  <BuildIcon
+                    key={replays[id] ?? 0}
                     src={icon}
-                    alt=""
-                    width={iconWidth}
-                    height={iconHeight}
+                    turn={index}
                     style={{ height: 18 }}
-                    className={`w-auto max-w-[24px] object-contain ${iconInvert ? "invert" : ""}`}
+                    className={iconClassName}
+                    fallback={
+                      <Image
+                        src={icon}
+                        alt=""
+                        width={iconWidth}
+                        height={iconHeight}
+                        style={{ height: 18 }}
+                        className={iconClassName}
+                      />
+                    }
                   />
 
                   <ActiveIconTint isActive={isActive} />
@@ -374,12 +453,19 @@ const SectorsPanel = ({
         <Link
           href={allHref}
           onClick={close}
+          onMouseEnter={() => replay(allHref)}
           className="group hover:bg-blue flex h-[56.393px] w-full items-center gap-[13px] rounded-[15px] bg-[#F3F3F3] px-[10px] text-[20px] leading-[1.1] font-extrabold tracking-[-0.04em] text-black transition-colors duration-300 hover:text-white"
         >
           <span className="group-hover:text-blue flex size-[36.393px] shrink-0 items-center justify-center rounded-full bg-white text-black transition-colors duration-300">
-            <ColorIcon
-              src="/images/common/stat-icons/layout.svg"
+            <BuildIcon
+              key={replays[allHref] ?? 0}
+              src={ALL_INDUSTRIES_ICON}
+              tint
+              turn={categories.length}
               className="size-[20px]"
+              fallback={
+                <ColorIcon src={ALL_INDUSTRIES_ICON} className="size-[20px]" />
+              }
             />
           </span>
           View all industries
@@ -436,17 +522,27 @@ const SectorsPanel = ({
                             : ""
                         }`}
                       >
-                        {column.map((item) => (
+                        {column.map((item, itemIndex) => (
                           <li
                             key={item}
                             className="flex items-center gap-[10px] text-[16px] leading-[20px] font-medium text-[#111114]"
                           >
                             <span className="flex size-[16px] shrink-0 items-center justify-center">
-                              <Image
-                                src="/icons/menu-circle-tick.svg"
-                                alt=""
-                                width={14}
-                                height={14}
+                              {/* Ticks draw in down the list, again each
+                                  time the sector is hovered. */}
+                              <BuildIcon
+                                key={replays[id] ?? 0}
+                                src={TICK_ICON}
+                                turn={columnIndex * half + itemIndex}
+                                className="size-[14px]"
+                                fallback={
+                                  <Image
+                                    src={TICK_ICON}
+                                    alt=""
+                                    width={14}
+                                    height={14}
+                                  />
+                                }
                               />
                             </span>
                             {item}

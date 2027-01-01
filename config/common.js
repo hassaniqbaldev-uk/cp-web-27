@@ -1695,34 +1695,6 @@ export const seoHeroStats = [
   },
 ];
 
-export const seoHeroPopovers = [
-  {
-    id: "aeo",
-    title: "AEO",
-    href: "/contact",
-    image: "/images/services/aeo-popover-seo-hero.png",
-    className: "top-[55px] left-[28px] max-sm:top-[11.3%] max-sm:left-[4.4%]",
-    orientation: "bottom",
-  },
-  {
-    id: "geo",
-    title: "GEO",
-    href: "/contact",
-    image: "/images/services/geo-popover-seo-hero.png",
-    className:
-      "top-[198px] left-[559px] max-sm:top-[40.7%] max-sm:left-[87.9%]",
-    orientation: "bottom",
-  },
-  {
-    id: "seo",
-    title: "SEO",
-    href: "/contact",
-    image: "/images/services/seo-popover-seo-hero.png",
-    className: "top-[458px] left-[552px] max-sm:top-[94%] max-sm:left-[86.8%]",
-    orientation: "top",
-  },
-];
-
 export const seoHeroCards = [
   {
     id: "monthly",

@@ -288,6 +288,23 @@ const prepare = (text, src, tint) => {
   ordered.forEach((shape, index) => {
     const move = moveFor(shape, ordered.length);
 
+    // The build classes set transform-box, which would move a shape's own
+    // transform (like the rotated handle on search.svg). Keep that transform
+    // on a wrapper group, so only the shape inside it animates.
+    const ownTransform = shape.getAttribute("transform");
+
+    if (ownTransform) {
+      const group = svg.ownerDocument.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "g",
+      );
+
+      group.setAttribute("transform", ownTransform);
+      shape.removeAttribute("transform");
+      shape.replaceWith(group);
+      group.append(shape);
+    }
+
     shape.setAttribute("class", `menu-build-${move}`);
     shape.setAttribute(
       "style",

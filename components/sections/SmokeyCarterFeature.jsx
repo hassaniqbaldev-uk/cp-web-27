@@ -12,7 +12,7 @@ const SmokeyCarterFeature = () => {
       >
         <div className="relative h-[720px] w-[1203px] shrink-0 max-xl:h-auto max-xl:w-full">
           <div className="relative h-full overflow-hidden rounded-[20px] bg-[url(/images/work/smokey-carter/feature-card.svg)] bg-size-[100%_100%] bg-no-repeat max-xl:flex max-xl:flex-col max-xl:bg-[linear-gradient(153deg,#fff8d6_25%,#f15723_95%)]">
-            {/* A faint flame and star behind the laptop. */}
+            {/* A faint flame behind the laptop. */}
             <Image
               src="/images/work/smokey-carter/flame.png"
               alt=""
@@ -20,16 +20,6 @@ const SmokeyCarterFeature = () => {
               height={222.828}
               className="pointer-events-none absolute top-[34.56px] left-[975.06px] h-[222.828px] w-[200.856px] max-w-none opacity-15 max-xl:hidden"
             />
-
-            <div className="pointer-events-none absolute top-[56.43px] left-[684.14px] size-[63.467px] rotate-[-21.13deg] max-xl:hidden">
-              <Image
-                src="/images/work/smokey-carter/feature-star.svg"
-                alt=""
-                width={60.3604}
-                height={57.4062}
-                className="absolute top-0 left-[2.45%] h-[90.45%] w-[95.1%] max-w-none"
-              />
-            </div>
 
             <Image
               src={image}

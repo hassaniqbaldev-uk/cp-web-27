@@ -2,16 +2,14 @@ import {
   customAppHeroHighlights,
   showHeroHighlights,
   seoHeroCards,
-  seoHeroPopovers,
   seoHeroStats,
 } from "@/config/common";
-import { ArrowUpRight, Plus } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import Button from "../ui/Button";
 import { Container } from "../ui/Container";
 import DragMarquee from "../ui/DragMarquee";
-import HeroPopover from "../ui/HeroPopover";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
@@ -101,14 +99,6 @@ const SeoHero = () => {
 
             <div className="relative h-[487px] w-[636px] shrink-0 max-xl:mx-auto max-sm:aspect-[636/487] max-sm:h-auto max-sm:w-full">
               <span className="pointer-events-none absolute top-[0px] left-[90px] size-[450px] rounded-full bg-white/30 blur-[100px] max-sm:left-[40px] max-sm:size-[240px] max-sm:blur-[60px]" />
-
-              {seoHeroPopovers.map(({ id, ...popover }) => (
-                <HeroPopover key={id} {...popover}>
-                  <span className="relative flex size-[20px] items-center justify-center rounded-full bg-white/25 text-white">
-                    <Plus size={12} strokeWidth={2} />
-                  </span>
-                </HeroPopover>
-              ))}
 
               <Image
                 src="/images/services/puzzle-seo-hero.png"

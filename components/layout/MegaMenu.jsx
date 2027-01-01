@@ -35,7 +35,17 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
 
   const labelRef = useRef(null);
   const popupRef = useRef(null);
-  const mouseRef = useRef(false);
+  const [canHover, setCanHover] = useState(true);
+
+  useEffect(() => {
+    const query = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const update = () => setCanHover(query.matches);
+
+    update();
+    query.addEventListener("change", update);
+
+    return () => query.removeEventListener("change", update);
+  }, []);
 
   const active = categories.find(({ id }) => id === activeId);
 
@@ -92,17 +102,11 @@ const MegaMenu = ({ label, href, menu, triggerClassName, anchor }) => {
       {/* A button, not a link: hovering opens the panel, and tapping it
           opens or closes it on touch screens. The panel links to `href`. */}
       <PopoverTrigger
-        openOnHover
+        // Hover only where there's a real mouse: touch screens fire fake
+        // hover events after a tap, which would reopen the panel.
+        openOnHover={canHover}
         delay={100}
         closeDelay={150}
-        // With a mouse the panel is already open from hovering, so a click
-        // keeps it open instead of closing it. Taps still toggle it.
-        onPointerDown={(event) => {
-          mouseRef.current = event.pointerType === "mouse";
-        }}
-        onClick={(event) => {
-          if (mouseRef.current && open) event.preventBaseUIHandler();
-        }}
         className={`inline-flex cursor-pointer items-center gap-[10px] ${triggerClassName}`}
       >
         <span ref={labelRef}>{label}</span>

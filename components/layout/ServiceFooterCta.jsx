@@ -42,7 +42,7 @@ const ServiceFooterCta = ({
             </p>
           </div>
 
-          <div className="w-[600px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:p-[20px]">
+          <div className="w-[600px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:px-[20px]">
             <ServiceContactForm submitLabel={submitLabel} services={services} />
           </div>
         </div>

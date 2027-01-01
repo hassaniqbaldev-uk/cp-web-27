@@ -39,7 +39,7 @@ const IndustryProblems = ({ title, intro, items }) => {
           <div className="flex items-center justify-between gap-[40px] max-xl:flex-col max-xl:gap-[20px] max-xl:text-center">
             <SectionHeading
               title={title}
-              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[40px]"
+              titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
             />
 
             <p className="text-text-body w-[560px] text-[22px] leading-[29px] font-medium tracking-[-0.02em] max-xl:w-auto max-xl:max-w-[560px] max-sm:text-[16px] max-sm:leading-[24px]">

@@ -23,7 +23,7 @@ const Contact = () => {
                   </>
                 }
                 subtitle="Got questions or ready to start your design project? Let's bring your ideas to life!"
-                titleClassName="text-[65px] mt-[10px] leading-[80px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[40px]"
+                titleClassName="text-[65px] mt-[10px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
                 subtitleClassName="text-[18px] text-text-body mt-[20px] max-w-[450px] leading-[28px] tracking-[-0.02em] max-xl:mx-auto max-sm:text-[16px] max-sm:leading-[24px]"
               />
 

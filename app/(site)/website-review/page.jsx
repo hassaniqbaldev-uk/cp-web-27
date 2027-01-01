@@ -11,8 +11,15 @@ const WebsiteReview = () => {
     <>
       <WebsiteReviewHero />
       <WebsiteReviewProcess />
-      <BookCall id="website-review-book-call" />
-      <Footer cta={null} gradient={false} />
+      {/* Book a call is the footer CTA here, so it sits on the footer glow. */}
+      <Footer
+        cta={
+          <BookCall
+            id="website-review-book-call"
+            className="relative z-10 pt-[120px] pb-[150px] max-sm:pt-[80px] max-sm:pb-[100px]"
+          />
+        }
+      />
     </>
   );
 };

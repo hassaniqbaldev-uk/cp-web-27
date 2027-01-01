@@ -24,7 +24,7 @@ const IndustryProof = ({ proof }) => {
                 Proof from the <span className="text-orange">sector</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[40px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
           <div className="mt-[80px] flex items-center gap-[84px] rounded-[20px] bg-white p-[30px] shadow-[16px_16px_124px_0px_#00000017] max-xl:mt-[50px] max-xl:flex-col max-xl:items-stretch max-xl:gap-[40px] max-sm:mt-[30px] max-sm:gap-[30px] max-sm:p-[16px] max-sm:pb-[30px]">

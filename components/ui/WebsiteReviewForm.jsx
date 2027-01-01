@@ -96,7 +96,7 @@ const WebsiteReviewForm = () => {
       <div className="relative">
         <label
           htmlFor="review-website"
-          className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
+          className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:text-[12px]"
         >
           Your website{" "}
           <span className="text-text-body font-medium">(required)</span>
@@ -114,11 +114,11 @@ const WebsiteReviewForm = () => {
         />
       </div>
 
-      <div className="grid grid-cols-2 gap-[20px]">
+      <div className="grid grid-cols-2 gap-[20px] max-sm:grid-cols-1 max-sm:gap-[30px]">
         <div className="relative">
           <label
             htmlFor="review-name"
-            className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
+            className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:text-[12px]"
           >
             Your name{" "}
             <span className="text-text-body font-medium">(required)</span>
@@ -138,7 +138,7 @@ const WebsiteReviewForm = () => {
         <div className="relative">
           <label
             htmlFor="review-email"
-            className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
+            className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:text-[12px]"
           >
             Your email{" "}
             <span className="text-text-body font-medium">(required)</span>
@@ -159,7 +159,7 @@ const WebsiteReviewForm = () => {
       <div className="relative">
         <label
           htmlFor="review-concern"
-          className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] text-black uppercase"
+          className="absolute -top-[8px] left-[14px] bg-white px-[6px] text-[14px] font-bold tracking-[-0.02em] whitespace-nowrap text-black uppercase max-sm:text-[12px]"
         >
           What are you most concerned about?
         </label>
@@ -169,7 +169,7 @@ const WebsiteReviewForm = () => {
           name="concern"
           rows={5}
           placeholder="Optional. e.g. traffic but no enquiries, slow on mobile, checkout drop-off"
-          className="placeholder:text-text-body/60 w-full resize-none rounded-[10px] border border-black/15 p-[20px] text-[18px] tracking-[-0.02em] text-black focus:border-black focus:outline-none"
+          className="placeholder:text-text-body/60 w-full resize-none rounded-[10px] border border-black/15 p-[20px] text-[18px] tracking-[-0.02em] text-black focus:border-black focus:outline-none max-sm:pt-[30px] max-sm:text-[16px]"
         />
       </div>
 
@@ -191,11 +191,11 @@ const WebsiteReviewForm = () => {
         <ArrowUpRight size={18} strokeWidth={2.5} />
       </button>
 
-      <ul className="grid grid-cols-2 gap-[30px] divide-x divide-black/15">
+      <ul className="grid grid-cols-2 gap-[30px] divide-x divide-black/15 max-sm:grid-cols-1 max-sm:gap-[16px] max-sm:divide-x-0">
         {assurances.map(({ id, icon: Icon, text }) => (
           <li
             key={id}
-            className="flex items-start gap-[10px] first:pr-[30px] last:pl-[30px]"
+            className="flex items-start gap-[10px] first:pr-[30px] last:pl-[30px] max-sm:first:pr-0 max-sm:last:pl-0"
           >
             <Icon
               size={30}

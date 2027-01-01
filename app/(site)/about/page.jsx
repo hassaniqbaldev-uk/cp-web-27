@@ -21,8 +21,8 @@ const About = () => {
       <AboutStory />
       <AboutJourney />
       {/* <AboutTeam /> */}
-      <AboutBehaviours />
       <AboutReach />
+      <AboutBehaviours />
       <WorkReviews />
       <Footer cta={<AboutFooterCta />} />
     </>

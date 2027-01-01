@@ -60,7 +60,7 @@ const AboutBehaviours = () => {
                 Behaviours, <span className="text-white/50">not values.</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] text-center font-extrabold tracking-[-0.07em] text-white max-sm:text-[32px] max-sm:leading-[36px]"
+            titleClassName="text-[65px] leading-[65px] text-center font-extrabold tracking-[-0.07em] text-white max-sm:text-[32px] max-sm:leading-[34px]"
           />
 
           <ul className="mt-[65px] grid grid-cols-2 items-start gap-[30px] max-xl:hidden">

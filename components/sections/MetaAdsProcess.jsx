@@ -17,7 +17,7 @@ const steps = metaAdsProcess.map(({ id, title, description }, index) => {
       className="group/step flex items-center max-sm:h-full max-sm:flex-col"
     >
       <span
-        className={`flex size-[138px] shrink-0 items-center justify-center rounded-full text-[65px] leading-[65px] font-bold tracking-[-0.06em] text-white max-sm:size-[80px] max-sm:text-[36px] max-sm:leading-[36px] ${colour}`}
+        className={`flex size-[138px] shrink-0 items-center justify-center rounded-full text-[65px] leading-[65px] font-bold tracking-[-0.06em] text-white max-sm:size-[80px] max-sm:text-[36px] max-sm:leading-[38px] ${colour}`}
       >
         {String(index + 1).padStart(2, "0")}
       </span>

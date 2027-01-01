@@ -49,7 +49,7 @@ const IndustryBuild = ({ title, cta, items }) => {
           <SectionHeading
             className="text-center"
             title={title}
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[40px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-sm:text-[36px] max-sm:leading-[38px]"
           />
 
           <ul className="mt-[60px] grid w-full grid-cols-3 gap-[33px] max-xl:hidden">

@@ -69,30 +69,31 @@ const BookCall = ({
 }) => {
   return (
     <>
-      <Section id={id} className={className}>
-        <Container>
-          <div className="grid grid-cols-2 items-center gap-[45px]">
-            <div className="flex flex-col items-start">
+      <Section id={id} className={`overflow-hidden ${className}`}>
+        <Container className="max-xl:px-[40px] max-sm:px-[20px]">
+          <div className="grid grid-cols-2 items-center gap-[45px] max-xl:grid-cols-1 max-xl:gap-[30px]">
+            <div className="flex flex-col items-start max-xl:items-center">
               <SectionHeading
+                className="max-xl:text-center"
                 label={label}
                 title={title}
                 subtitle={subtitle}
-                labelClassName="text-[22px] font-medium tracking-[-0.02em] text-white uppercase"
-                titleClassName="text-[65px] mt-[10px] leading-[80px] font-extrabold tracking-[-0.06em] text-white"
-                subtitleClassName="text-[18px] text-grey mt-[20px] max-w-[450px] leading-[28px] tracking-[-0.02em]"
+                labelClassName="text-[22px] font-medium tracking-[-0.02em] text-white uppercase max-sm:text-[16px]"
+                titleClassName="text-[65px] mt-[10px] leading-[65px] font-extrabold tracking-[-0.06em] text-white max-sm:text-[36px] max-sm:leading-[38px]"
+                subtitleClassName="text-[18px] text-grey mt-[20px] max-w-[450px] leading-[28px] tracking-[-0.02em] max-xl:mx-auto max-sm:text-[16px] max-sm:leading-[24px]"
               />
 
               <div className="flex">
                 <Button
                   href={ctaHref}
-                  className="mt-[45px] rounded-full bg-white px-[20px] py-[10px] text-[16px] font-extrabold tracking-[-0.02em] text-black uppercase"
+                  className="mt-[45px] rounded-full bg-white px-[20px] py-[10px] text-[16px] font-extrabold tracking-[-0.02em] text-black uppercase max-sm:mt-[30px]"
                 >
                   {ctaLabel}
                 </Button>
               </div>
             </div>
 
-            <div className="relative w-full">
+            <div className="relative w-full max-xl:mx-auto max-xl:max-w-[520px]">
               {aside}
 
               {!aside && (

@@ -1,9 +1,4 @@
 import Image from "next/image";
-import {
-  HiOutlineChatBubbleLeftRight,
-  HiOutlineClipboardDocumentCheck,
-  HiOutlineMagnifyingGlass,
-} from "react-icons/hi2";
 import CalInline from "../ui/CalInline";
 import { Container } from "../ui/Container";
 import Section from "../ui/Section";
@@ -14,17 +9,17 @@ import Starfield from "../ui/Starfield";
 const callPoints = [
   {
     id: "look",
-    icon: HiOutlineMagnifyingGlass,
+    icon: "/images/common/stat-icons/search.svg",
     text: "A quick look at your site and what you want it to do.",
   },
   {
     id: "advice",
-    icon: HiOutlineChatBubbleLeftRight,
+    icon: "/images/common/stat-icons/chat.svg",
     text: "Honest advice on what to fix or build first.",
   },
   {
     id: "next",
-    icon: HiOutlineClipboardDocumentCheck,
+    icon: "/images/common/stat-icons/document.svg",
     text: "A clear next step, and a fixed-price quote if it’s a fit.",
   },
 ];
@@ -70,12 +65,18 @@ const CallHero = () => {
 
           {/* Desktop only; hidden on tablets and phones. */}
           <ul className="mt-[20px] grid w-full grid-cols-3 gap-[30px] max-xl:hidden">
-            {callPoints.map(({ id, icon: Icon, text }) => (
+            {callPoints.map(({ id, icon, text }) => (
               <li
                 key={id}
                 className="flex items-center gap-[15px] border-t border-white/20 pt-[20px] text-left"
               >
-                <Icon size={28} className="shrink-0 text-white" />
+                <Image
+                  src={icon}
+                  alt=""
+                  width={28}
+                  height={28}
+                  className="size-[28px] shrink-0"
+                />
 
                 <span className="text-[16px] leading-[22px] font-medium tracking-[-0.02em] text-white">
                   {text}

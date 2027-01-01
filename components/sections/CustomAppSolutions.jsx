@@ -35,7 +35,7 @@ const CustomAppSolutions = () => {
                 <span className="text-black/50">and tools we build</span>
               </>
             }
-            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[28px] max-sm:leading-[32px]"
+            titleClassName="text-[65px] leading-[65px] font-extrabold tracking-[-0.06em] text-black max-xl:text-balance max-sm:text-[28px] max-sm:leading-[30px]"
           />
 
           <div className="mt-[70px] flex items-stretch justify-between gap-[45px] max-xl:mt-[50px] max-xl:flex-col max-xl:gap-[20px] max-sm:mt-[30px] max-sm:gap-[16px]">

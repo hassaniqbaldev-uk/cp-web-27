@@ -46,7 +46,7 @@ const BrandingBrandCheck = () => {
               </p>
             </div>
 
-            <div className="w-[585px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:p-[20px]">
+            <div className="w-[585px] rounded-[20px] bg-white p-[45px] max-xl:w-full max-sm:px-[20px]">
               <BrandCheckForm />
             </div>
           </div>

@@ -33,7 +33,7 @@ const TycoonCta = () => {
           />
 
           <div className="relative z-10 w-[442px] max-xl:w-full max-xl:text-center">
-            <h2 className="max-w-[427px] text-[65px] leading-[67px] font-extrabold tracking-[-0.07em] text-white max-xl:max-w-none max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]">
+            <h2 className="max-w-[427px] text-[65px] leading-[70px] font-extrabold tracking-[-0.07em] text-white max-xl:max-w-none max-xl:text-balance max-sm:text-[36px] max-sm:leading-[38px]">
               {title} <span className="text-[#B2EE7B]">{titleHighlight}</span>
             </h2>
 

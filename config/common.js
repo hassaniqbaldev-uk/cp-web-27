@@ -4764,9 +4764,9 @@ export const brandingCaseStudies = [
     imageHeight: 766,
     imageAlt: "Loop Asset Management brand identity",
     accent: "#62DCC3",
-    title: "What we did and where it was rolled out.",
+    title: "Loop Asset Management",
     description:
-      "Brand material created from scratch, from the identity to print and social templates, so everything looks like one business.",
+      "A full identity built from scratch: the Loop wordmark, a fresh mint and deep navy palette, and a brand guide that keeps every document, deck and social post looking like one business.",
     quote: {
       name: "Alex, Founder, Loop Asset Management",
       text: "CreativePixels did an incredible job helping us to create branding material from scratch. They were extremely flexible, and exceeded our expectations.",
@@ -4780,9 +4780,9 @@ export const brandingCaseStudies = [
     imageHeight: 916,
     imageAlt: "Custodia brand guidelines",
     accent: "#1980C3",
-    title: "What we did and where it was rolled out.",
+    title: "Custodia",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+      "A brand guide for a technology company working in security, cloud and governance. A strong mark, a deep navy and bright blue palette, and a set of service icons that make technical services easy to tell apart.",
     quote: {
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
@@ -4796,9 +4796,9 @@ export const brandingCaseStudies = [
     imageHeight: 916,
     imageAlt: "KJ Golf Academy brand guidelines",
     accent: "#518D00",
-    title: "What we did and where it was rolled out.",
+    title: "KJ Golf Academy",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+      "A sporty identity for a golf academy: a KJ monogram with a golf ball and club built in, a fresh green palette, and a brand pattern made from the mark for kit, signage and social.",
     quote: {
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
@@ -4812,9 +4812,9 @@ export const brandingCaseStudies = [
     imageHeight: 916,
     imageAlt: "Homecare Living brand guidelines",
     accent: "#B6A587",
-    title: "What we did and where it was rolled out.",
+    title: "Homecare Living",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+      "A warm, calm identity for a homecare business. A classic serif wordmark with an HL monogram, the line “Crafted with care”, and soft natural tones with deep green, so it feels like home, not a clinic.",
     quote: {
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
@@ -4828,9 +4828,9 @@ export const brandingCaseStudies = [
     imageHeight: 916,
     imageAlt: "Chloe’s Cleaning Crew brand guidelines",
     accent: "#3497FF",
-    title: "What we did and where it was rolled out.",
+    title: "Chloe’s Cleaning Crew",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus.",
+      "A bright, friendly identity for a cleaning company: a sparkle mark, a navy and fresh green palette, and clear rules so every leaflet, post and page looks like the same team.",
     quote: {
       name: "John Smith",
       text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In in nisl erat. Mauris ac condimentum risus. Vivamus libero diam, hendrerit et elit sit amet, pulvinar blandit",
@@ -9169,13 +9169,13 @@ export const classTo5kHero = {
   titleHighlight: "a 5K finish line.",
   title: "From the classroom to",
   description:
-    "We designed and built the Class to 5K site for Coach Jules: a 10-week running challenge for primary schools, with a clear route for schools, a plan for parents and a simple way to sign up and pay.",
+    "We redesigned and rebuilt the Class to 5K website for Coach Jules, a 10-week running challenge for primary schools. Schools get a simple plan they can run from day one, parents get the reassurance they need, and both can sign up and pay online without picking up the phone.",
   ctaLabel: "visit live site",
   ctaHref: "https://classto5k.co.uk/",
   client: "Class to 5K, running challenge for primary schools",
   services: [
-    "Website design in Figma",
-    "WordPress & Elementor build",
+    "Complete website redesign in Figma",
+    "WordPress & Elementor development",
     "Sign-up & payment flow",
     "Welcome email design",
   ],
@@ -9310,16 +9310,14 @@ export const driveUkHero = {
   titleHighlight: "Rochdale's driving school,",
   title: "built to be found.",
   description:
-    "We built Drive UK's brand, website and marketing from the ground up: a new look, a site with a page for every area and lesson type, local SEO, social posts and Meta Ads for lessons across Rochdale and Oldham.",
-  ctaLabel: "visit live site",
+    "We redesigned and rebuilt Drive UK’s website from the ground up, then made sure learners could find it. Every area and lesson type has its own page, learners see a price in seconds, and local SEO and Meta Ads bring in new bookings across Rochdale and Oldham.",
   // Add the live site URL here.
   ctaHref: "#",
   client: "Drive UK Driving School, Rochdale",
   services: [
-    "Branding & social posts",
-    "Website design & build",
-    "Local SEO landing pages",
-    "Meta Ads & tracking",
+    "Complete website redesign & development",
+    "Local SEO & area landing pages",
+    "Meta Ads & conversion tracking",
   ],
   platform: "WordPress, Elementor, Meta Ads",
   // Add the video and poster here when they're ready; a grey placeholder shows until then.

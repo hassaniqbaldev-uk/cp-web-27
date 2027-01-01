@@ -242,14 +242,14 @@ export const pageSeo = {
       "How we designed and built the 3D CAD Visuals WordPress site so developers, architects and estate agents can see the work, pick a package and get in touch.",
   },
   "/work/class-to-5k": {
-    title: "Class to 5K: School Running Challenge Website | CreativePixels",
+    title: "Class to 5K: Running Challenge Website | CreativePixels",
     description:
-      "How we designed and built the Class to 5K site so schools and parents each get a clear route, then sign up and pay online in one form.",
+      "How we redesigned and built the Class to 5K website, with clear routes for schools and parents and online sign-up for a 10-week running plan.",
   },
   "/work/drive-uk": {
-    title: "Drive UK: Driving School Website & Brand | CreativePixels",
+    title: "Drive UK: Driving School Website, SEO & Ads | CreativePixels",
     description:
-      "How we built Drive UK's brand, website and marketing, with a page for every area and lesson type and lesson prices learners can see in seconds.",
+      "A complete redesign for Drive UK, a Rochdale driving school, with a page for every area and lesson, instant prices, local SEO and Meta Ads.",
   },
   "/work/ivy-duke": {
     title: "Ivy & Duke: Dog Bed Shop Website | CreativePixels",

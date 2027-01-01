@@ -41,6 +41,8 @@ const Branding = () => {
         }
         items={brandingCaseStudies}
         showProjectsLink
+        // Quotes hidden for now; set back to true to show them again.
+        showQuotes={false}
       />
 
       <BrandingBrandCheck />

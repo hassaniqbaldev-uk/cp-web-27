@@ -89,8 +89,9 @@ const AboutStory = () => {
                 />
 
                 <blockquote className="text-text-body my-[20px] text-[22px] tracking-[-0.02em] max-sm:my-[14px] max-sm:text-[18px] max-sm:leading-[26px]">
-                  &ldquo;a new line with something specific, not a repeat of the
-                  body&rdquo;
+                  &ldquo;I work with every client myself, so you&rsquo;re not
+                  handed off inside an agency. The director owns your project
+                  from start to finish.&rdquo;
                 </blockquote>
 
                 <figcaption className="text-text-body text-[16px] font-medium tracking-[-0.02em] max-sm:text-[14px]">
